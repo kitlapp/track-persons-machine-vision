@@ -9,6 +9,9 @@ dependencies = [
     "pandas",
     "matplotlib",
     "opencv-python",
+    "ultralytics",
+    "torch",
+    "torchvision",
 ]
 
 # Notebook development environment.
@@ -26,11 +29,22 @@ exclude-newer = "7 days"
 # Prevent third-party packages from being built from source.
 no-build = true
 
-# Do not search alternative indexes for better package versions.
+# Reduce dependency confusion risks.
 index-strategy = "first-index"
 
-# Use the official Python Package Index.
+# Official PyTorch CPU-only package index.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# Official Python Package Index.
 [[tool.uv.index]]
 name = "pypi"
 url = "https://pypi.org/simple/"
 default = true
+
+# Restrict PyTorch packages to the CPU-only index.
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }

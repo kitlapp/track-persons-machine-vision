@@ -1,0 +1,8 @@
+approach,method,frames,MAE,RMSE,bias
+Deep learning,YOLO26n,400,2.4525,3.1555506650979317,0.3225
+Classical computer vision,dual_vertical_split,400,5.385,6.962758074211684,-0.815
+Classical computer vision,dual_vertical,400,5.73,7.503665770808292,-2.72
+Classical computer vision,pooled_vertical_split,400,5.79,7.2725511342306834,0.685
+Classical computer vision,pooled_vertical,400,5.81,7.471278337741139,-1.335
+Classical computer vision,dual_square,400,5.9275,7.661103053738411,-2.2725
+Classical computer vision,pooled_square,400,6.0975,7.694965886863956,-0.4025
