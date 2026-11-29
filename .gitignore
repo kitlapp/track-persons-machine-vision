@@ -1,0 +1,97 @@
+# --------------------------------------------------
+# Python virtual environments
+# --------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --------------------------------------------------
+# Environment variables and local secrets
+# --------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.asc
+
+# Local credential files
+credentials.json
+secrets.json
+service-account*.json
+
+# --------------------------------------------------
+# Python caches and compiled files
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --------------------------------------------------
+# Test, coverage, and analysis artifacts
+# --------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+
+# --------------------------------------------------
+# Build and packaging artifacts
+# --------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --------------------------------------------------
+# IDE and editor configuration
+# --------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --------------------------------------------------
+# Jupyter checkpoints
+# --------------------------------------------------
+.ipynb_checkpoints/
+
+# --------------------------------------------------
+# Local application files
+# --------------------------------------------------
+*.log
+logs/
+*.pid
+*.pid.lock
+
+# --------------------------------------------------
+# Operating system files
+# --------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --------------------------------------------------
+# Important project files intentionally tracked
+# --------------------------------------------------
+# pyproject.toml
+# uv.lock
+# .python-version
