@@ -1,0 +1,29 @@
+{
+  "version": "V6 team handoff",
+  "run_utc": "2026-11-29T13:16:44.054817+00:00",
+  "stable_reference": "dual_vertical",
+  "experimental_methods": [
+    "dual_vertical_split",
+    "pooled_vertical_split"
+  ],
+  "split_rules": {
+    "upper_fraction": 0.6,
+    "valley_ratio": 0.35,
+    "minimum_side_width": 12
+  },
+  "development_range": [
+    401,
+    800
+  ],
+  "final_test_enabled": false,
+  "controls_reproduced": true,
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "decision": "No automatic promotion. Review measured errors and boxes."
+}
