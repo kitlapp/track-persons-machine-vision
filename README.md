@@ -109,3 +109,17 @@ The `mall_dataset/` directory is excluded from Git using `.gitignore`.
 
 **IMPORTANT: The same directory structure must be maintained to ensure consistent dataset access across all project 
 components. There is no need to manually download or extract the dataset.**
+
+### 2.3 Dataset attribution and usage
+
+The Mall Dataset was developed by Ke Chen, Chen Change Loy, Shaogang Gong and Tao Xiang for crowd counting and 
+profiling research.
+
+The dataset is used for academic purposes only, following the usage restrictions defined by its creators.
+
+**Reference:**
+
+Chen, K., Loy, C. C., Gong, S., & Xiang, T. (2012). *Feature Mining for Localised Crowd Counting*. British Machine 
+Vision Conference (BMVC).
+
+**Official dataset source:** [Mall Dataset](https://personal.ie.cuhk.edu.hk/~ccloy/downloads_mall_dataset.html)
