@@ -1,0 +1,26 @@
+{
+  "image_points": [
+    [
+      206,
+      80
+    ],
+    [
+      433,
+      80
+    ],
+    [
+      634,
+      472
+    ],
+    [
+      5,
+      472
+    ]
+  ],
+  "floor_size": [
+    300,
+    1181
+  ],
+  "order": "top-left, top-right, bottom-right, bottom-left",
+  "notes": "All four corners inside the camera frame, on the walkway floor. The rectangle comes from a fitted ground-plane model: horizon y=-141.6 from perspective_roi.mat (pMapN), sideways scale from the large floor circle. Sides point to the vanishing point (320,-142). Holds about 55% of the dev head dots; the wider rectangle (95%, corners outside the frame) is in floor_points_wide.json."
+}

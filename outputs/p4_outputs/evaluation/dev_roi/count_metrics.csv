@@ -1,0 +1,2 @@
+method,family,frames,MAE,MSE,RMSE,bias,mean_predicted,mean_true
+YOLO26n,Deep learning (benchmark),400,2.3775,9.5525,3.0907118921051184,-0.1075,33.0875,33.195

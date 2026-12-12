@@ -1,0 +1,1201 @@
+frame,predicted,true,method,error,crowd,TP,FP,FN
+401,28,48,Blobs (dual_vertical),-20,crowded,,,
+402,22,47,Blobs (dual_vertical),-25,crowded,,,
+403,16,46,Blobs (dual_vertical),-30,crowded,,,
+404,29,47,Blobs (dual_vertical),-18,crowded,,,
+405,23,44,Blobs (dual_vertical),-21,crowded,,,
+406,24,43,Blobs (dual_vertical),-19,crowded,,,
+407,21,42,Blobs (dual_vertical),-21,crowded,,,
+408,23,42,Blobs (dual_vertical),-19,crowded,,,
+409,39,37,Blobs (dual_vertical),2,crowded,,,
+410,32,38,Blobs (dual_vertical),-6,crowded,,,
+411,40,33,Blobs (dual_vertical),7,medium,,,
+412,32,33,Blobs (dual_vertical),-1,medium,,,
+413,39,33,Blobs (dual_vertical),6,medium,,,
+414,34,35,Blobs (dual_vertical),-1,medium,,,
+415,28,33,Blobs (dual_vertical),-5,medium,,,
+416,33,34,Blobs (dual_vertical),-1,medium,,,
+417,40,34,Blobs (dual_vertical),6,medium,,,
+418,30,36,Blobs (dual_vertical),-6,crowded,,,
+419,34,37,Blobs (dual_vertical),-3,crowded,,,
+420,24,32,Blobs (dual_vertical),-8,medium,,,
+421,31,33,Blobs (dual_vertical),-2,medium,,,
+422,25,40,Blobs (dual_vertical),-15,crowded,,,
+423,26,35,Blobs (dual_vertical),-9,medium,,,
+424,21,35,Blobs (dual_vertical),-14,medium,,,
+425,29,34,Blobs (dual_vertical),-5,medium,,,
+426,29,32,Blobs (dual_vertical),-3,medium,,,
+427,29,33,Blobs (dual_vertical),-4,medium,,,
+428,33,34,Blobs (dual_vertical),-1,medium,,,
+429,33,34,Blobs (dual_vertical),-1,medium,,,
+430,34,31,Blobs (dual_vertical),3,medium,,,
+431,38,35,Blobs (dual_vertical),3,medium,,,
+432,41,36,Blobs (dual_vertical),5,crowded,,,
+433,40,35,Blobs (dual_vertical),5,medium,,,
+434,48,41,Blobs (dual_vertical),7,crowded,,,
+435,37,43,Blobs (dual_vertical),-6,crowded,,,
+436,32,39,Blobs (dual_vertical),-7,crowded,,,
+437,37,39,Blobs (dual_vertical),-2,crowded,,,
+438,27,43,Blobs (dual_vertical),-16,crowded,,,
+439,33,45,Blobs (dual_vertical),-12,crowded,,,
+440,34,46,Blobs (dual_vertical),-12,crowded,,,
+441,39,48,Blobs (dual_vertical),-9,crowded,,,
+442,42,43,Blobs (dual_vertical),-1,crowded,,,
+443,41,44,Blobs (dual_vertical),-3,crowded,,,
+444,35,43,Blobs (dual_vertical),-8,crowded,,,
+445,36,45,Blobs (dual_vertical),-9,crowded,,,
+446,35,48,Blobs (dual_vertical),-13,crowded,,,
+447,31,49,Blobs (dual_vertical),-18,crowded,,,
+448,36,49,Blobs (dual_vertical),-13,crowded,,,
+449,40,50,Blobs (dual_vertical),-10,crowded,,,
+450,34,46,Blobs (dual_vertical),-12,crowded,,,
+451,27,47,Blobs (dual_vertical),-20,crowded,,,
+452,40,49,Blobs (dual_vertical),-9,crowded,,,
+453,37,42,Blobs (dual_vertical),-5,crowded,,,
+454,31,35,Blobs (dual_vertical),-4,medium,,,
+455,34,33,Blobs (dual_vertical),1,medium,,,
+456,27,32,Blobs (dual_vertical),-5,medium,,,
+457,33,31,Blobs (dual_vertical),2,medium,,,
+458,26,34,Blobs (dual_vertical),-8,medium,,,
+459,26,31,Blobs (dual_vertical),-5,medium,,,
+460,31,34,Blobs (dual_vertical),-3,medium,,,
+461,27,34,Blobs (dual_vertical),-7,medium,,,
+462,28,37,Blobs (dual_vertical),-9,crowded,,,
+463,33,37,Blobs (dual_vertical),-4,crowded,,,
+464,28,31,Blobs (dual_vertical),-3,medium,,,
+465,40,31,Blobs (dual_vertical),9,medium,,,
+466,39,33,Blobs (dual_vertical),6,medium,,,
+467,40,31,Blobs (dual_vertical),9,medium,,,
+468,39,29,Blobs (dual_vertical),10,medium,,,
+469,35,32,Blobs (dual_vertical),3,medium,,,
+470,34,29,Blobs (dual_vertical),5,medium,,,
+471,36,27,Blobs (dual_vertical),9,medium,,,
+472,36,28,Blobs (dual_vertical),8,medium,,,
+473,31,28,Blobs (dual_vertical),3,medium,,,
+474,22,28,Blobs (dual_vertical),-6,medium,,,
+475,30,28,Blobs (dual_vertical),2,medium,,,
+476,27,27,Blobs (dual_vertical),0,medium,,,
+477,23,28,Blobs (dual_vertical),-5,medium,,,
+478,29,27,Blobs (dual_vertical),2,medium,,,
+479,30,29,Blobs (dual_vertical),1,medium,,,
+480,28,29,Blobs (dual_vertical),-1,medium,,,
+481,30,30,Blobs (dual_vertical),0,medium,,,
+482,32,32,Blobs (dual_vertical),0,medium,,,
+483,35,31,Blobs (dual_vertical),4,medium,,,
+484,38,30,Blobs (dual_vertical),8,medium,,,
+485,29,28,Blobs (dual_vertical),1,medium,,,
+486,29,28,Blobs (dual_vertical),1,medium,,,
+487,32,27,Blobs (dual_vertical),5,medium,,,
+488,32,26,Blobs (dual_vertical),6,medium,,,
+489,36,28,Blobs (dual_vertical),8,medium,,,
+490,37,33,Blobs (dual_vertical),4,medium,,,
+491,35,34,Blobs (dual_vertical),1,medium,,,
+492,35,34,Blobs (dual_vertical),1,medium,,,
+493,30,30,Blobs (dual_vertical),0,medium,,,
+494,36,29,Blobs (dual_vertical),7,medium,,,
+495,39,30,Blobs (dual_vertical),9,medium,,,
+496,36,33,Blobs (dual_vertical),3,medium,,,
+497,30,30,Blobs (dual_vertical),0,medium,,,
+498,29,27,Blobs (dual_vertical),2,medium,,,
+499,28,26,Blobs (dual_vertical),2,medium,,,
+500,30,28,Blobs (dual_vertical),2,medium,,,
+501,26,26,Blobs (dual_vertical),0,medium,,,
+502,24,26,Blobs (dual_vertical),-2,medium,,,
+503,24,26,Blobs (dual_vertical),-2,medium,,,
+504,23,27,Blobs (dual_vertical),-4,medium,,,
+505,22,28,Blobs (dual_vertical),-6,medium,,,
+506,22,30,Blobs (dual_vertical),-8,medium,,,
+507,24,30,Blobs (dual_vertical),-6,medium,,,
+508,32,26,Blobs (dual_vertical),6,medium,,,
+509,28,29,Blobs (dual_vertical),-1,medium,,,
+510,27,26,Blobs (dual_vertical),1,medium,,,
+511,27,27,Blobs (dual_vertical),0,medium,,,
+512,24,26,Blobs (dual_vertical),-2,medium,,,
+513,35,30,Blobs (dual_vertical),5,medium,,,
+514,32,33,Blobs (dual_vertical),-1,medium,,,
+515,36,37,Blobs (dual_vertical),-1,crowded,,,
+516,29,34,Blobs (dual_vertical),-5,medium,,,
+517,30,36,Blobs (dual_vertical),-6,crowded,,,
+518,30,34,Blobs (dual_vertical),-4,medium,,,
+519,33,33,Blobs (dual_vertical),0,medium,,,
+520,32,32,Blobs (dual_vertical),0,medium,,,
+521,25,32,Blobs (dual_vertical),-7,medium,,,
+522,28,33,Blobs (dual_vertical),-5,medium,,,
+523,33,33,Blobs (dual_vertical),0,medium,,,
+524,27,31,Blobs (dual_vertical),-4,medium,,,
+525,33,33,Blobs (dual_vertical),0,medium,,,
+526,23,34,Blobs (dual_vertical),-11,medium,,,
+527,22,35,Blobs (dual_vertical),-13,medium,,,
+528,28,32,Blobs (dual_vertical),-4,medium,,,
+529,21,28,Blobs (dual_vertical),-7,medium,,,
+530,25,22,Blobs (dual_vertical),3,quiet,,,
+531,24,25,Blobs (dual_vertical),-1,medium,,,
+532,24,26,Blobs (dual_vertical),-2,medium,,,
+533,31,25,Blobs (dual_vertical),6,medium,,,
+534,25,28,Blobs (dual_vertical),-3,medium,,,
+535,27,30,Blobs (dual_vertical),-3,medium,,,
+536,28,31,Blobs (dual_vertical),-3,medium,,,
+537,30,32,Blobs (dual_vertical),-2,medium,,,
+538,27,32,Blobs (dual_vertical),-5,medium,,,
+539,28,31,Blobs (dual_vertical),-3,medium,,,
+540,28,32,Blobs (dual_vertical),-4,medium,,,
+541,33,32,Blobs (dual_vertical),1,medium,,,
+542,28,32,Blobs (dual_vertical),-4,medium,,,
+543,26,28,Blobs (dual_vertical),-2,medium,,,
+544,31,26,Blobs (dual_vertical),5,medium,,,
+545,28,27,Blobs (dual_vertical),1,medium,,,
+546,24,27,Blobs (dual_vertical),-3,medium,,,
+547,26,25,Blobs (dual_vertical),1,medium,,,
+548,25,23,Blobs (dual_vertical),2,quiet,,,
+549,21,21,Blobs (dual_vertical),0,quiet,,,
+550,24,23,Blobs (dual_vertical),1,quiet,,,
+551,23,23,Blobs (dual_vertical),0,quiet,,,
+552,26,25,Blobs (dual_vertical),1,medium,,,
+553,28,24,Blobs (dual_vertical),4,quiet,,,
+554,27,24,Blobs (dual_vertical),3,quiet,,,
+555,25,24,Blobs (dual_vertical),1,quiet,,,
+556,26,21,Blobs (dual_vertical),5,quiet,,,
+557,25,22,Blobs (dual_vertical),3,quiet,,,
+558,25,21,Blobs (dual_vertical),4,quiet,,,
+559,22,22,Blobs (dual_vertical),0,quiet,,,
+560,19,22,Blobs (dual_vertical),-3,quiet,,,
+561,20,21,Blobs (dual_vertical),-1,quiet,,,
+562,25,20,Blobs (dual_vertical),5,quiet,,,
+563,21,23,Blobs (dual_vertical),-2,quiet,,,
+564,29,25,Blobs (dual_vertical),4,medium,,,
+565,32,23,Blobs (dual_vertical),9,quiet,,,
+566,27,21,Blobs (dual_vertical),6,quiet,,,
+567,26,23,Blobs (dual_vertical),3,quiet,,,
+568,25,25,Blobs (dual_vertical),0,medium,,,
+569,24,25,Blobs (dual_vertical),-1,medium,,,
+570,22,24,Blobs (dual_vertical),-2,quiet,,,
+571,25,21,Blobs (dual_vertical),4,quiet,,,
+572,26,21,Blobs (dual_vertical),5,quiet,,,
+573,22,22,Blobs (dual_vertical),0,quiet,,,
+574,23,22,Blobs (dual_vertical),1,quiet,,,
+575,25,23,Blobs (dual_vertical),2,quiet,,,
+576,23,21,Blobs (dual_vertical),2,quiet,,,
+577,26,23,Blobs (dual_vertical),3,quiet,,,
+578,34,23,Blobs (dual_vertical),11,quiet,,,
+579,30,27,Blobs (dual_vertical),3,medium,,,
+580,28,29,Blobs (dual_vertical),-1,medium,,,
+581,26,27,Blobs (dual_vertical),-1,medium,,,
+582,26,28,Blobs (dual_vertical),-2,medium,,,
+583,26,28,Blobs (dual_vertical),-2,medium,,,
+584,27,30,Blobs (dual_vertical),-3,medium,,,
+585,22,31,Blobs (dual_vertical),-9,medium,,,
+586,17,28,Blobs (dual_vertical),-11,medium,,,
+587,26,32,Blobs (dual_vertical),-6,medium,,,
+588,23,32,Blobs (dual_vertical),-9,medium,,,
+589,24,29,Blobs (dual_vertical),-5,medium,,,
+590,30,28,Blobs (dual_vertical),2,medium,,,
+591,27,29,Blobs (dual_vertical),-2,medium,,,
+592,28,28,Blobs (dual_vertical),0,medium,,,
+593,26,26,Blobs (dual_vertical),0,medium,,,
+594,26,24,Blobs (dual_vertical),2,quiet,,,
+595,28,25,Blobs (dual_vertical),3,medium,,,
+596,24,25,Blobs (dual_vertical),-1,medium,,,
+597,29,22,Blobs (dual_vertical),7,quiet,,,
+598,28,24,Blobs (dual_vertical),4,quiet,,,
+599,28,22,Blobs (dual_vertical),6,quiet,,,
+600,26,22,Blobs (dual_vertical),4,quiet,,,
+601,24,23,Blobs (dual_vertical),1,quiet,,,
+602,29,25,Blobs (dual_vertical),4,medium,,,
+603,32,27,Blobs (dual_vertical),5,medium,,,
+604,29,27,Blobs (dual_vertical),2,medium,,,
+605,30,30,Blobs (dual_vertical),0,medium,,,
+606,26,29,Blobs (dual_vertical),-3,medium,,,
+607,34,32,Blobs (dual_vertical),2,medium,,,
+608,28,36,Blobs (dual_vertical),-8,crowded,,,
+609,33,40,Blobs (dual_vertical),-7,crowded,,,
+610,34,40,Blobs (dual_vertical),-6,crowded,,,
+611,34,41,Blobs (dual_vertical),-7,crowded,,,
+612,38,42,Blobs (dual_vertical),-4,crowded,,,
+613,33,41,Blobs (dual_vertical),-8,crowded,,,
+614,30,45,Blobs (dual_vertical),-15,crowded,,,
+615,30,46,Blobs (dual_vertical),-16,crowded,,,
+616,29,46,Blobs (dual_vertical),-17,crowded,,,
+617,33,45,Blobs (dual_vertical),-12,crowded,,,
+618,34,45,Blobs (dual_vertical),-11,crowded,,,
+619,36,43,Blobs (dual_vertical),-7,crowded,,,
+620,39,42,Blobs (dual_vertical),-3,crowded,,,
+621,35,41,Blobs (dual_vertical),-6,crowded,,,
+622,35,41,Blobs (dual_vertical),-6,crowded,,,
+623,29,42,Blobs (dual_vertical),-13,crowded,,,
+624,27,41,Blobs (dual_vertical),-14,crowded,,,
+625,31,42,Blobs (dual_vertical),-11,crowded,,,
+626,33,42,Blobs (dual_vertical),-9,crowded,,,
+627,39,42,Blobs (dual_vertical),-3,crowded,,,
+628,36,41,Blobs (dual_vertical),-5,crowded,,,
+629,32,36,Blobs (dual_vertical),-4,crowded,,,
+630,39,32,Blobs (dual_vertical),7,medium,,,
+631,42,31,Blobs (dual_vertical),11,medium,,,
+632,38,35,Blobs (dual_vertical),3,medium,,,
+633,37,38,Blobs (dual_vertical),-1,crowded,,,
+634,38,35,Blobs (dual_vertical),3,medium,,,
+635,44,33,Blobs (dual_vertical),11,medium,,,
+636,38,30,Blobs (dual_vertical),8,medium,,,
+637,37,32,Blobs (dual_vertical),5,medium,,,
+638,33,34,Blobs (dual_vertical),-1,medium,,,
+639,38,38,Blobs (dual_vertical),0,crowded,,,
+640,32,37,Blobs (dual_vertical),-5,crowded,,,
+641,31,40,Blobs (dual_vertical),-9,crowded,,,
+642,33,40,Blobs (dual_vertical),-7,crowded,,,
+643,26,40,Blobs (dual_vertical),-14,crowded,,,
+644,30,43,Blobs (dual_vertical),-13,crowded,,,
+645,33,41,Blobs (dual_vertical),-8,crowded,,,
+646,35,38,Blobs (dual_vertical),-3,crowded,,,
+647,34,40,Blobs (dual_vertical),-6,crowded,,,
+648,35,42,Blobs (dual_vertical),-7,crowded,,,
+649,32,42,Blobs (dual_vertical),-10,crowded,,,
+650,34,37,Blobs (dual_vertical),-3,crowded,,,
+651,38,36,Blobs (dual_vertical),2,crowded,,,
+652,31,34,Blobs (dual_vertical),-3,medium,,,
+653,39,33,Blobs (dual_vertical),6,medium,,,
+654,37,32,Blobs (dual_vertical),5,medium,,,
+655,29,35,Blobs (dual_vertical),-6,medium,,,
+656,28,36,Blobs (dual_vertical),-8,crowded,,,
+657,32,34,Blobs (dual_vertical),-2,medium,,,
+658,27,29,Blobs (dual_vertical),-2,medium,,,
+659,23,31,Blobs (dual_vertical),-8,medium,,,
+660,31,31,Blobs (dual_vertical),0,medium,,,
+661,38,33,Blobs (dual_vertical),5,medium,,,
+662,29,28,Blobs (dual_vertical),1,medium,,,
+663,29,26,Blobs (dual_vertical),3,medium,,,
+664,29,25,Blobs (dual_vertical),4,medium,,,
+665,32,25,Blobs (dual_vertical),7,medium,,,
+666,34,26,Blobs (dual_vertical),8,medium,,,
+667,26,31,Blobs (dual_vertical),-5,medium,,,
+668,25,26,Blobs (dual_vertical),-1,medium,,,
+669,30,30,Blobs (dual_vertical),0,medium,,,
+670,28,30,Blobs (dual_vertical),-2,medium,,,
+671,32,32,Blobs (dual_vertical),0,medium,,,
+672,36,33,Blobs (dual_vertical),3,medium,,,
+673,25,32,Blobs (dual_vertical),-7,medium,,,
+674,30,34,Blobs (dual_vertical),-4,medium,,,
+675,29,36,Blobs (dual_vertical),-7,crowded,,,
+676,31,37,Blobs (dual_vertical),-6,crowded,,,
+677,30,34,Blobs (dual_vertical),-4,medium,,,
+678,26,33,Blobs (dual_vertical),-7,medium,,,
+679,30,32,Blobs (dual_vertical),-2,medium,,,
+680,30,32,Blobs (dual_vertical),-2,medium,,,
+681,28,33,Blobs (dual_vertical),-5,medium,,,
+682,26,31,Blobs (dual_vertical),-5,medium,,,
+683,25,30,Blobs (dual_vertical),-5,medium,,,
+684,20,31,Blobs (dual_vertical),-11,medium,,,
+685,21,34,Blobs (dual_vertical),-13,medium,,,
+686,26,31,Blobs (dual_vertical),-5,medium,,,
+687,22,31,Blobs (dual_vertical),-9,medium,,,
+688,23,31,Blobs (dual_vertical),-8,medium,,,
+689,22,28,Blobs (dual_vertical),-6,medium,,,
+690,25,29,Blobs (dual_vertical),-4,medium,,,
+691,30,30,Blobs (dual_vertical),0,medium,,,
+692,36,29,Blobs (dual_vertical),7,medium,,,
+693,34,28,Blobs (dual_vertical),6,medium,,,
+694,37,32,Blobs (dual_vertical),5,medium,,,
+695,31,30,Blobs (dual_vertical),1,medium,,,
+696,35,32,Blobs (dual_vertical),3,medium,,,
+697,32,31,Blobs (dual_vertical),1,medium,,,
+698,26,32,Blobs (dual_vertical),-6,medium,,,
+699,31,32,Blobs (dual_vertical),-1,medium,,,
+700,34,34,Blobs (dual_vertical),0,medium,,,
+701,39,35,Blobs (dual_vertical),4,medium,,,
+702,34,35,Blobs (dual_vertical),-1,medium,,,
+703,35,32,Blobs (dual_vertical),3,medium,,,
+704,38,32,Blobs (dual_vertical),6,medium,,,
+705,39,34,Blobs (dual_vertical),5,medium,,,
+706,37,35,Blobs (dual_vertical),2,medium,,,
+707,30,37,Blobs (dual_vertical),-7,crowded,,,
+708,30,37,Blobs (dual_vertical),-7,crowded,,,
+709,25,38,Blobs (dual_vertical),-13,crowded,,,
+710,25,41,Blobs (dual_vertical),-16,crowded,,,
+711,23,39,Blobs (dual_vertical),-16,crowded,,,
+712,24,35,Blobs (dual_vertical),-11,medium,,,
+713,21,38,Blobs (dual_vertical),-17,crowded,,,
+714,24,39,Blobs (dual_vertical),-15,crowded,,,
+715,21,36,Blobs (dual_vertical),-15,crowded,,,
+716,36,38,Blobs (dual_vertical),-2,crowded,,,
+717,37,43,Blobs (dual_vertical),-6,crowded,,,
+718,39,40,Blobs (dual_vertical),-1,crowded,,,
+719,34,45,Blobs (dual_vertical),-11,crowded,,,
+720,42,42,Blobs (dual_vertical),0,crowded,,,
+721,31,48,Blobs (dual_vertical),-17,crowded,,,
+722,28,46,Blobs (dual_vertical),-18,crowded,,,
+723,29,46,Blobs (dual_vertical),-17,crowded,,,
+724,28,43,Blobs (dual_vertical),-15,crowded,,,
+725,30,42,Blobs (dual_vertical),-12,crowded,,,
+726,35,42,Blobs (dual_vertical),-7,crowded,,,
+727,26,44,Blobs (dual_vertical),-18,crowded,,,
+728,34,44,Blobs (dual_vertical),-10,crowded,,,
+729,30,45,Blobs (dual_vertical),-15,crowded,,,
+730,31,43,Blobs (dual_vertical),-12,crowded,,,
+731,27,39,Blobs (dual_vertical),-12,crowded,,,
+732,27,41,Blobs (dual_vertical),-14,crowded,,,
+733,33,42,Blobs (dual_vertical),-9,crowded,,,
+734,31,41,Blobs (dual_vertical),-10,crowded,,,
+735,37,39,Blobs (dual_vertical),-2,crowded,,,
+736,27,39,Blobs (dual_vertical),-12,crowded,,,
+737,36,40,Blobs (dual_vertical),-4,crowded,,,
+738,39,36,Blobs (dual_vertical),3,crowded,,,
+739,34,37,Blobs (dual_vertical),-3,crowded,,,
+740,34,38,Blobs (dual_vertical),-4,crowded,,,
+741,35,33,Blobs (dual_vertical),2,medium,,,
+742,34,35,Blobs (dual_vertical),-1,medium,,,
+743,35,36,Blobs (dual_vertical),-1,crowded,,,
+744,31,38,Blobs (dual_vertical),-7,crowded,,,
+745,31,38,Blobs (dual_vertical),-7,crowded,,,
+746,37,40,Blobs (dual_vertical),-3,crowded,,,
+747,33,41,Blobs (dual_vertical),-8,crowded,,,
+748,29,40,Blobs (dual_vertical),-11,crowded,,,
+749,35,42,Blobs (dual_vertical),-7,crowded,,,
+750,27,42,Blobs (dual_vertical),-15,crowded,,,
+751,33,43,Blobs (dual_vertical),-10,crowded,,,
+752,26,42,Blobs (dual_vertical),-16,crowded,,,
+753,30,41,Blobs (dual_vertical),-11,crowded,,,
+754,37,41,Blobs (dual_vertical),-4,crowded,,,
+755,31,41,Blobs (dual_vertical),-10,crowded,,,
+756,31,43,Blobs (dual_vertical),-12,crowded,,,
+757,32,44,Blobs (dual_vertical),-12,crowded,,,
+758,34,41,Blobs (dual_vertical),-7,crowded,,,
+759,35,38,Blobs (dual_vertical),-3,crowded,,,
+760,29,41,Blobs (dual_vertical),-12,crowded,,,
+761,36,39,Blobs (dual_vertical),-3,crowded,,,
+762,31,38,Blobs (dual_vertical),-7,crowded,,,
+763,31,34,Blobs (dual_vertical),-3,medium,,,
+764,35,32,Blobs (dual_vertical),3,medium,,,
+765,33,33,Blobs (dual_vertical),0,medium,,,
+766,31,30,Blobs (dual_vertical),1,medium,,,
+767,32,30,Blobs (dual_vertical),2,medium,,,
+768,38,29,Blobs (dual_vertical),9,medium,,,
+769,29,26,Blobs (dual_vertical),3,medium,,,
+770,27,26,Blobs (dual_vertical),1,medium,,,
+771,26,29,Blobs (dual_vertical),-3,medium,,,
+772,24,32,Blobs (dual_vertical),-8,medium,,,
+773,27,33,Blobs (dual_vertical),-6,medium,,,
+774,31,34,Blobs (dual_vertical),-3,medium,,,
+775,37,34,Blobs (dual_vertical),3,medium,,,
+776,34,36,Blobs (dual_vertical),-2,crowded,,,
+777,36,36,Blobs (dual_vertical),0,crowded,,,
+778,32,35,Blobs (dual_vertical),-3,medium,,,
+779,36,34,Blobs (dual_vertical),2,medium,,,
+780,29,33,Blobs (dual_vertical),-4,medium,,,
+781,32,35,Blobs (dual_vertical),-3,medium,,,
+782,34,36,Blobs (dual_vertical),-2,crowded,,,
+783,43,36,Blobs (dual_vertical),7,crowded,,,
+784,38,33,Blobs (dual_vertical),5,medium,,,
+785,36,27,Blobs (dual_vertical),9,medium,,,
+786,39,26,Blobs (dual_vertical),13,medium,,,
+787,32,27,Blobs (dual_vertical),5,medium,,,
+788,32,25,Blobs (dual_vertical),7,medium,,,
+789,27,23,Blobs (dual_vertical),4,quiet,,,
+790,23,22,Blobs (dual_vertical),1,quiet,,,
+791,21,22,Blobs (dual_vertical),-1,quiet,,,
+792,30,22,Blobs (dual_vertical),8,quiet,,,
+793,30,22,Blobs (dual_vertical),8,quiet,,,
+794,30,24,Blobs (dual_vertical),6,quiet,,,
+795,32,24,Blobs (dual_vertical),8,quiet,,,
+796,36,26,Blobs (dual_vertical),10,medium,,,
+797,33,26,Blobs (dual_vertical),7,medium,,,
+798,31,26,Blobs (dual_vertical),5,medium,,,
+799,28,30,Blobs (dual_vertical),-2,medium,,,
+800,33,29,Blobs (dual_vertical),4,medium,,,
+401,29,48,Blobs + split (dual_vertical_split),-19,crowded,,,
+402,24,47,Blobs + split (dual_vertical_split),-23,crowded,,,
+403,17,46,Blobs + split (dual_vertical_split),-29,crowded,,,
+404,31,47,Blobs + split (dual_vertical_split),-16,crowded,,,
+405,24,44,Blobs + split (dual_vertical_split),-20,crowded,,,
+406,24,43,Blobs + split (dual_vertical_split),-19,crowded,,,
+407,22,42,Blobs + split (dual_vertical_split),-20,crowded,,,
+408,25,42,Blobs + split (dual_vertical_split),-17,crowded,,,
+409,40,37,Blobs + split (dual_vertical_split),3,crowded,,,
+410,34,38,Blobs + split (dual_vertical_split),-4,crowded,,,
+411,41,33,Blobs + split (dual_vertical_split),8,medium,,,
+412,33,33,Blobs + split (dual_vertical_split),0,medium,,,
+413,40,33,Blobs + split (dual_vertical_split),7,medium,,,
+414,35,35,Blobs + split (dual_vertical_split),0,medium,,,
+415,29,33,Blobs + split (dual_vertical_split),-4,medium,,,
+416,35,34,Blobs + split (dual_vertical_split),1,medium,,,
+417,40,34,Blobs + split (dual_vertical_split),6,medium,,,
+418,31,36,Blobs + split (dual_vertical_split),-5,crowded,,,
+419,35,37,Blobs + split (dual_vertical_split),-2,crowded,,,
+420,26,32,Blobs + split (dual_vertical_split),-6,medium,,,
+421,33,33,Blobs + split (dual_vertical_split),0,medium,,,
+422,26,40,Blobs + split (dual_vertical_split),-14,crowded,,,
+423,26,35,Blobs + split (dual_vertical_split),-9,medium,,,
+424,23,35,Blobs + split (dual_vertical_split),-12,medium,,,
+425,31,34,Blobs + split (dual_vertical_split),-3,medium,,,
+426,30,32,Blobs + split (dual_vertical_split),-2,medium,,,
+427,31,33,Blobs + split (dual_vertical_split),-2,medium,,,
+428,33,34,Blobs + split (dual_vertical_split),-1,medium,,,
+429,35,34,Blobs + split (dual_vertical_split),1,medium,,,
+430,37,31,Blobs + split (dual_vertical_split),6,medium,,,
+431,38,35,Blobs + split (dual_vertical_split),3,medium,,,
+432,42,36,Blobs + split (dual_vertical_split),6,crowded,,,
+433,41,35,Blobs + split (dual_vertical_split),6,medium,,,
+434,52,41,Blobs + split (dual_vertical_split),11,crowded,,,
+435,37,43,Blobs + split (dual_vertical_split),-6,crowded,,,
+436,32,39,Blobs + split (dual_vertical_split),-7,crowded,,,
+437,39,39,Blobs + split (dual_vertical_split),0,crowded,,,
+438,28,43,Blobs + split (dual_vertical_split),-15,crowded,,,
+439,34,45,Blobs + split (dual_vertical_split),-11,crowded,,,
+440,37,46,Blobs + split (dual_vertical_split),-9,crowded,,,
+441,43,48,Blobs + split (dual_vertical_split),-5,crowded,,,
+442,43,43,Blobs + split (dual_vertical_split),0,crowded,,,
+443,43,44,Blobs + split (dual_vertical_split),-1,crowded,,,
+444,37,43,Blobs + split (dual_vertical_split),-6,crowded,,,
+445,37,45,Blobs + split (dual_vertical_split),-8,crowded,,,
+446,36,48,Blobs + split (dual_vertical_split),-12,crowded,,,
+447,34,49,Blobs + split (dual_vertical_split),-15,crowded,,,
+448,37,49,Blobs + split (dual_vertical_split),-12,crowded,,,
+449,42,50,Blobs + split (dual_vertical_split),-8,crowded,,,
+450,35,46,Blobs + split (dual_vertical_split),-11,crowded,,,
+451,30,47,Blobs + split (dual_vertical_split),-17,crowded,,,
+452,42,49,Blobs + split (dual_vertical_split),-7,crowded,,,
+453,40,42,Blobs + split (dual_vertical_split),-2,crowded,,,
+454,32,35,Blobs + split (dual_vertical_split),-3,medium,,,
+455,35,33,Blobs + split (dual_vertical_split),2,medium,,,
+456,29,32,Blobs + split (dual_vertical_split),-3,medium,,,
+457,33,31,Blobs + split (dual_vertical_split),2,medium,,,
+458,27,34,Blobs + split (dual_vertical_split),-7,medium,,,
+459,28,31,Blobs + split (dual_vertical_split),-3,medium,,,
+460,32,34,Blobs + split (dual_vertical_split),-2,medium,,,
+461,31,34,Blobs + split (dual_vertical_split),-3,medium,,,
+462,32,37,Blobs + split (dual_vertical_split),-5,crowded,,,
+463,35,37,Blobs + split (dual_vertical_split),-2,crowded,,,
+464,28,31,Blobs + split (dual_vertical_split),-3,medium,,,
+465,43,31,Blobs + split (dual_vertical_split),12,medium,,,
+466,39,33,Blobs + split (dual_vertical_split),6,medium,,,
+467,41,31,Blobs + split (dual_vertical_split),10,medium,,,
+468,42,29,Blobs + split (dual_vertical_split),13,medium,,,
+469,38,32,Blobs + split (dual_vertical_split),6,medium,,,
+470,35,29,Blobs + split (dual_vertical_split),6,medium,,,
+471,37,27,Blobs + split (dual_vertical_split),10,medium,,,
+472,37,28,Blobs + split (dual_vertical_split),9,medium,,,
+473,31,28,Blobs + split (dual_vertical_split),3,medium,,,
+474,23,28,Blobs + split (dual_vertical_split),-5,medium,,,
+475,32,28,Blobs + split (dual_vertical_split),4,medium,,,
+476,31,27,Blobs + split (dual_vertical_split),4,medium,,,
+477,25,28,Blobs + split (dual_vertical_split),-3,medium,,,
+478,31,27,Blobs + split (dual_vertical_split),4,medium,,,
+479,31,29,Blobs + split (dual_vertical_split),2,medium,,,
+480,29,29,Blobs + split (dual_vertical_split),0,medium,,,
+481,32,30,Blobs + split (dual_vertical_split),2,medium,,,
+482,36,32,Blobs + split (dual_vertical_split),4,medium,,,
+483,38,31,Blobs + split (dual_vertical_split),7,medium,,,
+484,39,30,Blobs + split (dual_vertical_split),9,medium,,,
+485,30,28,Blobs + split (dual_vertical_split),2,medium,,,
+486,30,28,Blobs + split (dual_vertical_split),2,medium,,,
+487,33,27,Blobs + split (dual_vertical_split),6,medium,,,
+488,34,26,Blobs + split (dual_vertical_split),8,medium,,,
+489,38,28,Blobs + split (dual_vertical_split),10,medium,,,
+490,38,33,Blobs + split (dual_vertical_split),5,medium,,,
+491,37,34,Blobs + split (dual_vertical_split),3,medium,,,
+492,35,34,Blobs + split (dual_vertical_split),1,medium,,,
+493,33,30,Blobs + split (dual_vertical_split),3,medium,,,
+494,37,29,Blobs + split (dual_vertical_split),8,medium,,,
+495,40,30,Blobs + split (dual_vertical_split),10,medium,,,
+496,38,33,Blobs + split (dual_vertical_split),5,medium,,,
+497,32,30,Blobs + split (dual_vertical_split),2,medium,,,
+498,29,27,Blobs + split (dual_vertical_split),2,medium,,,
+499,29,26,Blobs + split (dual_vertical_split),3,medium,,,
+500,31,28,Blobs + split (dual_vertical_split),3,medium,,,
+501,27,26,Blobs + split (dual_vertical_split),1,medium,,,
+502,25,26,Blobs + split (dual_vertical_split),-1,medium,,,
+503,25,26,Blobs + split (dual_vertical_split),-1,medium,,,
+504,24,27,Blobs + split (dual_vertical_split),-3,medium,,,
+505,23,28,Blobs + split (dual_vertical_split),-5,medium,,,
+506,24,30,Blobs + split (dual_vertical_split),-6,medium,,,
+507,26,30,Blobs + split (dual_vertical_split),-4,medium,,,
+508,32,26,Blobs + split (dual_vertical_split),6,medium,,,
+509,29,29,Blobs + split (dual_vertical_split),0,medium,,,
+510,27,26,Blobs + split (dual_vertical_split),1,medium,,,
+511,28,27,Blobs + split (dual_vertical_split),1,medium,,,
+512,25,26,Blobs + split (dual_vertical_split),-1,medium,,,
+513,36,30,Blobs + split (dual_vertical_split),6,medium,,,
+514,34,33,Blobs + split (dual_vertical_split),1,medium,,,
+515,39,37,Blobs + split (dual_vertical_split),2,crowded,,,
+516,31,34,Blobs + split (dual_vertical_split),-3,medium,,,
+517,32,36,Blobs + split (dual_vertical_split),-4,crowded,,,
+518,31,34,Blobs + split (dual_vertical_split),-3,medium,,,
+519,37,33,Blobs + split (dual_vertical_split),4,medium,,,
+520,35,32,Blobs + split (dual_vertical_split),3,medium,,,
+521,26,32,Blobs + split (dual_vertical_split),-6,medium,,,
+522,28,33,Blobs + split (dual_vertical_split),-5,medium,,,
+523,35,33,Blobs + split (dual_vertical_split),2,medium,,,
+524,30,31,Blobs + split (dual_vertical_split),-1,medium,,,
+525,35,33,Blobs + split (dual_vertical_split),2,medium,,,
+526,23,34,Blobs + split (dual_vertical_split),-11,medium,,,
+527,22,35,Blobs + split (dual_vertical_split),-13,medium,,,
+528,29,32,Blobs + split (dual_vertical_split),-3,medium,,,
+529,22,28,Blobs + split (dual_vertical_split),-6,medium,,,
+530,26,22,Blobs + split (dual_vertical_split),4,quiet,,,
+531,24,25,Blobs + split (dual_vertical_split),-1,medium,,,
+532,25,26,Blobs + split (dual_vertical_split),-1,medium,,,
+533,33,25,Blobs + split (dual_vertical_split),8,medium,,,
+534,26,28,Blobs + split (dual_vertical_split),-2,medium,,,
+535,28,30,Blobs + split (dual_vertical_split),-2,medium,,,
+536,29,31,Blobs + split (dual_vertical_split),-2,medium,,,
+537,30,32,Blobs + split (dual_vertical_split),-2,medium,,,
+538,28,32,Blobs + split (dual_vertical_split),-4,medium,,,
+539,28,31,Blobs + split (dual_vertical_split),-3,medium,,,
+540,28,32,Blobs + split (dual_vertical_split),-4,medium,,,
+541,33,32,Blobs + split (dual_vertical_split),1,medium,,,
+542,28,32,Blobs + split (dual_vertical_split),-4,medium,,,
+543,28,28,Blobs + split (dual_vertical_split),0,medium,,,
+544,32,26,Blobs + split (dual_vertical_split),6,medium,,,
+545,29,27,Blobs + split (dual_vertical_split),2,medium,,,
+546,24,27,Blobs + split (dual_vertical_split),-3,medium,,,
+547,27,25,Blobs + split (dual_vertical_split),2,medium,,,
+548,26,23,Blobs + split (dual_vertical_split),3,quiet,,,
+549,21,21,Blobs + split (dual_vertical_split),0,quiet,,,
+550,25,23,Blobs + split (dual_vertical_split),2,quiet,,,
+551,24,23,Blobs + split (dual_vertical_split),1,quiet,,,
+552,26,25,Blobs + split (dual_vertical_split),1,medium,,,
+553,28,24,Blobs + split (dual_vertical_split),4,quiet,,,
+554,27,24,Blobs + split (dual_vertical_split),3,quiet,,,
+555,26,24,Blobs + split (dual_vertical_split),2,quiet,,,
+556,27,21,Blobs + split (dual_vertical_split),6,quiet,,,
+557,26,22,Blobs + split (dual_vertical_split),4,quiet,,,
+558,27,21,Blobs + split (dual_vertical_split),6,quiet,,,
+559,22,22,Blobs + split (dual_vertical_split),0,quiet,,,
+560,19,22,Blobs + split (dual_vertical_split),-3,quiet,,,
+561,22,21,Blobs + split (dual_vertical_split),1,quiet,,,
+562,25,20,Blobs + split (dual_vertical_split),5,quiet,,,
+563,24,23,Blobs + split (dual_vertical_split),1,quiet,,,
+564,31,25,Blobs + split (dual_vertical_split),6,medium,,,
+565,35,23,Blobs + split (dual_vertical_split),12,quiet,,,
+566,28,21,Blobs + split (dual_vertical_split),7,quiet,,,
+567,26,23,Blobs + split (dual_vertical_split),3,quiet,,,
+568,26,25,Blobs + split (dual_vertical_split),1,medium,,,
+569,25,25,Blobs + split (dual_vertical_split),0,medium,,,
+570,24,24,Blobs + split (dual_vertical_split),0,quiet,,,
+571,26,21,Blobs + split (dual_vertical_split),5,quiet,,,
+572,26,21,Blobs + split (dual_vertical_split),5,quiet,,,
+573,22,22,Blobs + split (dual_vertical_split),0,quiet,,,
+574,24,22,Blobs + split (dual_vertical_split),2,quiet,,,
+575,26,23,Blobs + split (dual_vertical_split),3,quiet,,,
+576,23,21,Blobs + split (dual_vertical_split),2,quiet,,,
+577,26,23,Blobs + split (dual_vertical_split),3,quiet,,,
+578,34,23,Blobs + split (dual_vertical_split),11,quiet,,,
+579,31,27,Blobs + split (dual_vertical_split),4,medium,,,
+580,29,29,Blobs + split (dual_vertical_split),0,medium,,,
+581,26,27,Blobs + split (dual_vertical_split),-1,medium,,,
+582,27,28,Blobs + split (dual_vertical_split),-1,medium,,,
+583,26,28,Blobs + split (dual_vertical_split),-2,medium,,,
+584,28,30,Blobs + split (dual_vertical_split),-2,medium,,,
+585,24,31,Blobs + split (dual_vertical_split),-7,medium,,,
+586,17,28,Blobs + split (dual_vertical_split),-11,medium,,,
+587,31,32,Blobs + split (dual_vertical_split),-1,medium,,,
+588,24,32,Blobs + split (dual_vertical_split),-8,medium,,,
+589,25,29,Blobs + split (dual_vertical_split),-4,medium,,,
+590,31,28,Blobs + split (dual_vertical_split),3,medium,,,
+591,27,29,Blobs + split (dual_vertical_split),-2,medium,,,
+592,28,28,Blobs + split (dual_vertical_split),0,medium,,,
+593,29,26,Blobs + split (dual_vertical_split),3,medium,,,
+594,26,24,Blobs + split (dual_vertical_split),2,quiet,,,
+595,28,25,Blobs + split (dual_vertical_split),3,medium,,,
+596,26,25,Blobs + split (dual_vertical_split),1,medium,,,
+597,29,22,Blobs + split (dual_vertical_split),7,quiet,,,
+598,29,24,Blobs + split (dual_vertical_split),5,quiet,,,
+599,29,22,Blobs + split (dual_vertical_split),7,quiet,,,
+600,26,22,Blobs + split (dual_vertical_split),4,quiet,,,
+601,25,23,Blobs + split (dual_vertical_split),2,quiet,,,
+602,29,25,Blobs + split (dual_vertical_split),4,medium,,,
+603,32,27,Blobs + split (dual_vertical_split),5,medium,,,
+604,30,27,Blobs + split (dual_vertical_split),3,medium,,,
+605,32,30,Blobs + split (dual_vertical_split),2,medium,,,
+606,29,29,Blobs + split (dual_vertical_split),0,medium,,,
+607,37,32,Blobs + split (dual_vertical_split),5,medium,,,
+608,31,36,Blobs + split (dual_vertical_split),-5,crowded,,,
+609,36,40,Blobs + split (dual_vertical_split),-4,crowded,,,
+610,35,40,Blobs + split (dual_vertical_split),-5,crowded,,,
+611,35,41,Blobs + split (dual_vertical_split),-6,crowded,,,
+612,40,42,Blobs + split (dual_vertical_split),-2,crowded,,,
+613,33,41,Blobs + split (dual_vertical_split),-8,crowded,,,
+614,34,45,Blobs + split (dual_vertical_split),-11,crowded,,,
+615,32,46,Blobs + split (dual_vertical_split),-14,crowded,,,
+616,31,46,Blobs + split (dual_vertical_split),-15,crowded,,,
+617,34,45,Blobs + split (dual_vertical_split),-11,crowded,,,
+618,36,45,Blobs + split (dual_vertical_split),-9,crowded,,,
+619,39,43,Blobs + split (dual_vertical_split),-4,crowded,,,
+620,41,42,Blobs + split (dual_vertical_split),-1,crowded,,,
+621,35,41,Blobs + split (dual_vertical_split),-6,crowded,,,
+622,37,41,Blobs + split (dual_vertical_split),-4,crowded,,,
+623,30,42,Blobs + split (dual_vertical_split),-12,crowded,,,
+624,28,41,Blobs + split (dual_vertical_split),-13,crowded,,,
+625,35,42,Blobs + split (dual_vertical_split),-7,crowded,,,
+626,34,42,Blobs + split (dual_vertical_split),-8,crowded,,,
+627,40,42,Blobs + split (dual_vertical_split),-2,crowded,,,
+628,37,41,Blobs + split (dual_vertical_split),-4,crowded,,,
+629,34,36,Blobs + split (dual_vertical_split),-2,crowded,,,
+630,42,32,Blobs + split (dual_vertical_split),10,medium,,,
+631,45,31,Blobs + split (dual_vertical_split),14,medium,,,
+632,42,35,Blobs + split (dual_vertical_split),7,medium,,,
+633,40,38,Blobs + split (dual_vertical_split),2,crowded,,,
+634,41,35,Blobs + split (dual_vertical_split),6,medium,,,
+635,46,33,Blobs + split (dual_vertical_split),13,medium,,,
+636,41,30,Blobs + split (dual_vertical_split),11,medium,,,
+637,40,32,Blobs + split (dual_vertical_split),8,medium,,,
+638,36,34,Blobs + split (dual_vertical_split),2,medium,,,
+639,42,38,Blobs + split (dual_vertical_split),4,crowded,,,
+640,35,37,Blobs + split (dual_vertical_split),-2,crowded,,,
+641,33,40,Blobs + split (dual_vertical_split),-7,crowded,,,
+642,34,40,Blobs + split (dual_vertical_split),-6,crowded,,,
+643,30,40,Blobs + split (dual_vertical_split),-10,crowded,,,
+644,36,43,Blobs + split (dual_vertical_split),-7,crowded,,,
+645,36,41,Blobs + split (dual_vertical_split),-5,crowded,,,
+646,39,38,Blobs + split (dual_vertical_split),1,crowded,,,
+647,37,40,Blobs + split (dual_vertical_split),-3,crowded,,,
+648,36,42,Blobs + split (dual_vertical_split),-6,crowded,,,
+649,35,42,Blobs + split (dual_vertical_split),-7,crowded,,,
+650,40,37,Blobs + split (dual_vertical_split),3,crowded,,,
+651,43,36,Blobs + split (dual_vertical_split),7,crowded,,,
+652,34,34,Blobs + split (dual_vertical_split),0,medium,,,
+653,41,33,Blobs + split (dual_vertical_split),8,medium,,,
+654,38,32,Blobs + split (dual_vertical_split),6,medium,,,
+655,29,35,Blobs + split (dual_vertical_split),-6,medium,,,
+656,29,36,Blobs + split (dual_vertical_split),-7,crowded,,,
+657,33,34,Blobs + split (dual_vertical_split),-1,medium,,,
+658,28,29,Blobs + split (dual_vertical_split),-1,medium,,,
+659,26,31,Blobs + split (dual_vertical_split),-5,medium,,,
+660,32,31,Blobs + split (dual_vertical_split),1,medium,,,
+661,39,33,Blobs + split (dual_vertical_split),6,medium,,,
+662,31,28,Blobs + split (dual_vertical_split),3,medium,,,
+663,31,26,Blobs + split (dual_vertical_split),5,medium,,,
+664,31,25,Blobs + split (dual_vertical_split),6,medium,,,
+665,32,25,Blobs + split (dual_vertical_split),7,medium,,,
+666,37,26,Blobs + split (dual_vertical_split),11,medium,,,
+667,29,31,Blobs + split (dual_vertical_split),-2,medium,,,
+668,27,26,Blobs + split (dual_vertical_split),1,medium,,,
+669,30,30,Blobs + split (dual_vertical_split),0,medium,,,
+670,29,30,Blobs + split (dual_vertical_split),-1,medium,,,
+671,35,32,Blobs + split (dual_vertical_split),3,medium,,,
+672,36,33,Blobs + split (dual_vertical_split),3,medium,,,
+673,29,32,Blobs + split (dual_vertical_split),-3,medium,,,
+674,34,34,Blobs + split (dual_vertical_split),0,medium,,,
+675,32,36,Blobs + split (dual_vertical_split),-4,crowded,,,
+676,34,37,Blobs + split (dual_vertical_split),-3,crowded,,,
+677,31,34,Blobs + split (dual_vertical_split),-3,medium,,,
+678,28,33,Blobs + split (dual_vertical_split),-5,medium,,,
+679,33,32,Blobs + split (dual_vertical_split),1,medium,,,
+680,33,32,Blobs + split (dual_vertical_split),1,medium,,,
+681,31,33,Blobs + split (dual_vertical_split),-2,medium,,,
+682,29,31,Blobs + split (dual_vertical_split),-2,medium,,,
+683,28,30,Blobs + split (dual_vertical_split),-2,medium,,,
+684,21,31,Blobs + split (dual_vertical_split),-10,medium,,,
+685,22,34,Blobs + split (dual_vertical_split),-12,medium,,,
+686,29,31,Blobs + split (dual_vertical_split),-2,medium,,,
+687,25,31,Blobs + split (dual_vertical_split),-6,medium,,,
+688,25,31,Blobs + split (dual_vertical_split),-6,medium,,,
+689,24,28,Blobs + split (dual_vertical_split),-4,medium,,,
+690,26,29,Blobs + split (dual_vertical_split),-3,medium,,,
+691,32,30,Blobs + split (dual_vertical_split),2,medium,,,
+692,38,29,Blobs + split (dual_vertical_split),9,medium,,,
+693,37,28,Blobs + split (dual_vertical_split),9,medium,,,
+694,39,32,Blobs + split (dual_vertical_split),7,medium,,,
+695,35,30,Blobs + split (dual_vertical_split),5,medium,,,
+696,36,32,Blobs + split (dual_vertical_split),4,medium,,,
+697,34,31,Blobs + split (dual_vertical_split),3,medium,,,
+698,31,32,Blobs + split (dual_vertical_split),-1,medium,,,
+699,32,32,Blobs + split (dual_vertical_split),0,medium,,,
+700,35,34,Blobs + split (dual_vertical_split),1,medium,,,
+701,40,35,Blobs + split (dual_vertical_split),5,medium,,,
+702,38,35,Blobs + split (dual_vertical_split),3,medium,,,
+703,39,32,Blobs + split (dual_vertical_split),7,medium,,,
+704,39,32,Blobs + split (dual_vertical_split),7,medium,,,
+705,40,34,Blobs + split (dual_vertical_split),6,medium,,,
+706,38,35,Blobs + split (dual_vertical_split),3,medium,,,
+707,32,37,Blobs + split (dual_vertical_split),-5,crowded,,,
+708,33,37,Blobs + split (dual_vertical_split),-4,crowded,,,
+709,27,38,Blobs + split (dual_vertical_split),-11,crowded,,,
+710,27,41,Blobs + split (dual_vertical_split),-14,crowded,,,
+711,26,39,Blobs + split (dual_vertical_split),-13,crowded,,,
+712,28,35,Blobs + split (dual_vertical_split),-7,medium,,,
+713,23,38,Blobs + split (dual_vertical_split),-15,crowded,,,
+714,26,39,Blobs + split (dual_vertical_split),-13,crowded,,,
+715,24,36,Blobs + split (dual_vertical_split),-12,crowded,,,
+716,37,38,Blobs + split (dual_vertical_split),-1,crowded,,,
+717,38,43,Blobs + split (dual_vertical_split),-5,crowded,,,
+718,45,40,Blobs + split (dual_vertical_split),5,crowded,,,
+719,36,45,Blobs + split (dual_vertical_split),-9,crowded,,,
+720,45,42,Blobs + split (dual_vertical_split),3,crowded,,,
+721,32,48,Blobs + split (dual_vertical_split),-16,crowded,,,
+722,32,46,Blobs + split (dual_vertical_split),-14,crowded,,,
+723,31,46,Blobs + split (dual_vertical_split),-15,crowded,,,
+724,31,43,Blobs + split (dual_vertical_split),-12,crowded,,,
+725,35,42,Blobs + split (dual_vertical_split),-7,crowded,,,
+726,37,42,Blobs + split (dual_vertical_split),-5,crowded,,,
+727,29,44,Blobs + split (dual_vertical_split),-15,crowded,,,
+728,36,44,Blobs + split (dual_vertical_split),-8,crowded,,,
+729,34,45,Blobs + split (dual_vertical_split),-11,crowded,,,
+730,36,43,Blobs + split (dual_vertical_split),-7,crowded,,,
+731,32,39,Blobs + split (dual_vertical_split),-7,crowded,,,
+732,33,41,Blobs + split (dual_vertical_split),-8,crowded,,,
+733,39,42,Blobs + split (dual_vertical_split),-3,crowded,,,
+734,35,41,Blobs + split (dual_vertical_split),-6,crowded,,,
+735,40,39,Blobs + split (dual_vertical_split),1,crowded,,,
+736,31,39,Blobs + split (dual_vertical_split),-8,crowded,,,
+737,40,40,Blobs + split (dual_vertical_split),0,crowded,,,
+738,43,36,Blobs + split (dual_vertical_split),7,crowded,,,
+739,36,37,Blobs + split (dual_vertical_split),-1,crowded,,,
+740,38,38,Blobs + split (dual_vertical_split),0,crowded,,,
+741,38,33,Blobs + split (dual_vertical_split),5,medium,,,
+742,36,35,Blobs + split (dual_vertical_split),1,medium,,,
+743,38,36,Blobs + split (dual_vertical_split),2,crowded,,,
+744,34,38,Blobs + split (dual_vertical_split),-4,crowded,,,
+745,32,38,Blobs + split (dual_vertical_split),-6,crowded,,,
+746,39,40,Blobs + split (dual_vertical_split),-1,crowded,,,
+747,36,41,Blobs + split (dual_vertical_split),-5,crowded,,,
+748,30,40,Blobs + split (dual_vertical_split),-10,crowded,,,
+749,36,42,Blobs + split (dual_vertical_split),-6,crowded,,,
+750,30,42,Blobs + split (dual_vertical_split),-12,crowded,,,
+751,38,43,Blobs + split (dual_vertical_split),-5,crowded,,,
+752,28,42,Blobs + split (dual_vertical_split),-14,crowded,,,
+753,30,41,Blobs + split (dual_vertical_split),-11,crowded,,,
+754,41,41,Blobs + split (dual_vertical_split),0,crowded,,,
+755,33,41,Blobs + split (dual_vertical_split),-8,crowded,,,
+756,32,43,Blobs + split (dual_vertical_split),-11,crowded,,,
+757,35,44,Blobs + split (dual_vertical_split),-9,crowded,,,
+758,39,41,Blobs + split (dual_vertical_split),-2,crowded,,,
+759,37,38,Blobs + split (dual_vertical_split),-1,crowded,,,
+760,32,41,Blobs + split (dual_vertical_split),-9,crowded,,,
+761,39,39,Blobs + split (dual_vertical_split),0,crowded,,,
+762,36,38,Blobs + split (dual_vertical_split),-2,crowded,,,
+763,33,34,Blobs + split (dual_vertical_split),-1,medium,,,
+764,36,32,Blobs + split (dual_vertical_split),4,medium,,,
+765,38,33,Blobs + split (dual_vertical_split),5,medium,,,
+766,34,30,Blobs + split (dual_vertical_split),4,medium,,,
+767,35,30,Blobs + split (dual_vertical_split),5,medium,,,
+768,40,29,Blobs + split (dual_vertical_split),11,medium,,,
+769,33,26,Blobs + split (dual_vertical_split),7,medium,,,
+770,31,26,Blobs + split (dual_vertical_split),5,medium,,,
+771,32,29,Blobs + split (dual_vertical_split),3,medium,,,
+772,28,32,Blobs + split (dual_vertical_split),-4,medium,,,
+773,30,33,Blobs + split (dual_vertical_split),-3,medium,,,
+774,34,34,Blobs + split (dual_vertical_split),0,medium,,,
+775,39,34,Blobs + split (dual_vertical_split),5,medium,,,
+776,39,36,Blobs + split (dual_vertical_split),3,crowded,,,
+777,38,36,Blobs + split (dual_vertical_split),2,crowded,,,
+778,37,35,Blobs + split (dual_vertical_split),2,medium,,,
+779,39,34,Blobs + split (dual_vertical_split),5,medium,,,
+780,31,33,Blobs + split (dual_vertical_split),-2,medium,,,
+781,37,35,Blobs + split (dual_vertical_split),2,medium,,,
+782,35,36,Blobs + split (dual_vertical_split),-1,crowded,,,
+783,45,36,Blobs + split (dual_vertical_split),9,crowded,,,
+784,42,33,Blobs + split (dual_vertical_split),9,medium,,,
+785,38,27,Blobs + split (dual_vertical_split),11,medium,,,
+786,41,26,Blobs + split (dual_vertical_split),15,medium,,,
+787,38,27,Blobs + split (dual_vertical_split),11,medium,,,
+788,33,25,Blobs + split (dual_vertical_split),8,medium,,,
+789,29,23,Blobs + split (dual_vertical_split),6,quiet,,,
+790,24,22,Blobs + split (dual_vertical_split),2,quiet,,,
+791,22,22,Blobs + split (dual_vertical_split),0,quiet,,,
+792,31,22,Blobs + split (dual_vertical_split),9,quiet,,,
+793,30,22,Blobs + split (dual_vertical_split),8,quiet,,,
+794,31,24,Blobs + split (dual_vertical_split),7,quiet,,,
+795,33,24,Blobs + split (dual_vertical_split),9,quiet,,,
+796,39,26,Blobs + split (dual_vertical_split),13,medium,,,
+797,38,26,Blobs + split (dual_vertical_split),12,medium,,,
+798,34,26,Blobs + split (dual_vertical_split),8,medium,,,
+799,34,30,Blobs + split (dual_vertical_split),4,medium,,,
+800,37,29,Blobs + split (dual_vertical_split),8,medium,,,
+401,40,48,YOLO26n,-8,crowded,33.0,7.0,15.0
+402,50,47,YOLO26n,3,crowded,39.0,11.0,8.0
+403,41,46,YOLO26n,-5,crowded,35.0,6.0,11.0
+404,38,47,YOLO26n,-9,crowded,32.0,6.0,15.0
+405,38,44,YOLO26n,-6,crowded,31.0,7.0,13.0
+406,34,43,YOLO26n,-9,crowded,28.0,6.0,15.0
+407,35,42,YOLO26n,-7,crowded,28.0,7.0,14.0
+408,36,42,YOLO26n,-6,crowded,29.0,7.0,13.0
+409,38,37,YOLO26n,1,crowded,32.0,6.0,5.0
+410,38,38,YOLO26n,0,crowded,29.0,9.0,9.0
+411,34,33,YOLO26n,1,medium,27.0,7.0,6.0
+412,32,33,YOLO26n,-1,medium,21.0,11.0,12.0
+413,33,33,YOLO26n,0,medium,25.0,8.0,8.0
+414,37,35,YOLO26n,2,medium,29.0,8.0,6.0
+415,36,33,YOLO26n,3,medium,27.0,9.0,6.0
+416,36,34,YOLO26n,2,medium,26.0,10.0,8.0
+417,35,34,YOLO26n,1,medium,28.0,7.0,6.0
+418,38,36,YOLO26n,2,crowded,29.0,9.0,7.0
+419,39,37,YOLO26n,2,crowded,27.0,12.0,10.0
+420,35,32,YOLO26n,3,medium,27.0,8.0,5.0
+421,36,33,YOLO26n,3,medium,28.0,8.0,5.0
+422,42,40,YOLO26n,2,crowded,30.0,12.0,10.0
+423,32,35,YOLO26n,-3,medium,24.0,8.0,11.0
+424,36,35,YOLO26n,1,medium,26.0,10.0,9.0
+425,38,34,YOLO26n,4,medium,28.0,10.0,6.0
+426,35,32,YOLO26n,3,medium,26.0,9.0,6.0
+427,38,33,YOLO26n,5,medium,25.0,13.0,8.0
+428,30,34,YOLO26n,-4,medium,24.0,6.0,10.0
+429,41,34,YOLO26n,7,medium,29.0,12.0,5.0
+430,38,31,YOLO26n,7,medium,24.0,14.0,7.0
+431,36,35,YOLO26n,1,medium,29.0,7.0,6.0
+432,38,36,YOLO26n,2,crowded,30.0,8.0,6.0
+433,38,35,YOLO26n,3,medium,30.0,8.0,5.0
+434,41,41,YOLO26n,0,crowded,33.0,8.0,8.0
+435,41,43,YOLO26n,-2,crowded,30.0,11.0,13.0
+436,35,39,YOLO26n,-4,crowded,26.0,9.0,13.0
+437,39,39,YOLO26n,0,crowded,33.0,6.0,6.0
+438,44,43,YOLO26n,1,crowded,36.0,8.0,7.0
+439,47,45,YOLO26n,2,crowded,34.0,13.0,11.0
+440,44,46,YOLO26n,-2,crowded,34.0,10.0,12.0
+441,45,48,YOLO26n,-3,crowded,34.0,11.0,14.0
+442,47,43,YOLO26n,4,crowded,36.0,11.0,7.0
+443,43,44,YOLO26n,-1,crowded,30.0,13.0,14.0
+444,46,43,YOLO26n,3,crowded,32.0,14.0,11.0
+445,41,45,YOLO26n,-4,crowded,34.0,7.0,11.0
+446,45,48,YOLO26n,-3,crowded,35.0,10.0,13.0
+447,48,49,YOLO26n,-1,crowded,40.0,8.0,9.0
+448,48,49,YOLO26n,-1,crowded,35.0,13.0,14.0
+449,48,50,YOLO26n,-2,crowded,35.0,13.0,15.0
+450,48,46,YOLO26n,2,crowded,35.0,13.0,11.0
+451,48,47,YOLO26n,1,crowded,36.0,12.0,11.0
+452,50,49,YOLO26n,1,crowded,38.0,12.0,11.0
+453,41,42,YOLO26n,-1,crowded,31.0,10.0,11.0
+454,39,35,YOLO26n,4,medium,28.0,11.0,7.0
+455,36,33,YOLO26n,3,medium,25.0,11.0,8.0
+456,34,32,YOLO26n,2,medium,25.0,9.0,7.0
+457,28,31,YOLO26n,-3,medium,23.0,5.0,8.0
+458,34,34,YOLO26n,0,medium,24.0,10.0,10.0
+459,35,31,YOLO26n,4,medium,24.0,11.0,7.0
+460,32,34,YOLO26n,-2,medium,24.0,8.0,10.0
+461,39,34,YOLO26n,5,medium,25.0,14.0,9.0
+462,33,37,YOLO26n,-4,crowded,29.0,4.0,8.0
+463,39,37,YOLO26n,2,crowded,28.0,11.0,9.0
+464,28,31,YOLO26n,-3,medium,20.0,8.0,11.0
+465,32,31,YOLO26n,1,medium,22.0,10.0,9.0
+466,38,33,YOLO26n,5,medium,26.0,12.0,7.0
+467,31,31,YOLO26n,0,medium,22.0,9.0,9.0
+468,34,29,YOLO26n,5,medium,25.0,9.0,4.0
+469,33,32,YOLO26n,1,medium,27.0,6.0,5.0
+470,26,29,YOLO26n,-3,medium,22.0,4.0,7.0
+471,28,27,YOLO26n,1,medium,20.0,8.0,7.0
+472,30,28,YOLO26n,2,medium,21.0,9.0,7.0
+473,32,28,YOLO26n,4,medium,23.0,9.0,5.0
+474,31,28,YOLO26n,3,medium,24.0,7.0,4.0
+475,28,28,YOLO26n,0,medium,22.0,6.0,6.0
+476,31,27,YOLO26n,4,medium,20.0,11.0,7.0
+477,25,28,YOLO26n,-3,medium,19.0,6.0,9.0
+478,27,27,YOLO26n,0,medium,22.0,5.0,5.0
+479,30,29,YOLO26n,1,medium,22.0,8.0,7.0
+480,29,29,YOLO26n,0,medium,23.0,6.0,6.0
+481,28,30,YOLO26n,-2,medium,22.0,6.0,8.0
+482,32,32,YOLO26n,0,medium,23.0,9.0,9.0
+483,36,31,YOLO26n,5,medium,23.0,13.0,8.0
+484,29,30,YOLO26n,-1,medium,22.0,7.0,8.0
+485,29,28,YOLO26n,1,medium,22.0,7.0,6.0
+486,27,28,YOLO26n,-1,medium,20.0,7.0,8.0
+487,24,27,YOLO26n,-3,medium,17.0,7.0,10.0
+488,21,26,YOLO26n,-5,medium,18.0,3.0,8.0
+489,22,28,YOLO26n,-6,medium,16.0,6.0,12.0
+490,31,33,YOLO26n,-2,medium,25.0,6.0,8.0
+491,38,34,YOLO26n,4,medium,28.0,10.0,6.0
+492,31,34,YOLO26n,-3,medium,25.0,6.0,9.0
+493,30,30,YOLO26n,0,medium,22.0,8.0,8.0
+494,32,29,YOLO26n,3,medium,23.0,9.0,6.0
+495,32,30,YOLO26n,2,medium,21.0,11.0,9.0
+496,28,33,YOLO26n,-5,medium,23.0,5.0,10.0
+497,27,30,YOLO26n,-3,medium,22.0,5.0,8.0
+498,26,27,YOLO26n,-1,medium,20.0,6.0,7.0
+499,26,26,YOLO26n,0,medium,17.0,9.0,9.0
+500,23,28,YOLO26n,-5,medium,19.0,4.0,9.0
+501,26,26,YOLO26n,0,medium,19.0,7.0,7.0
+502,22,26,YOLO26n,-4,medium,16.0,6.0,10.0
+503,26,26,YOLO26n,0,medium,17.0,9.0,9.0
+504,30,27,YOLO26n,3,medium,19.0,11.0,8.0
+505,26,28,YOLO26n,-2,medium,18.0,8.0,10.0
+506,24,30,YOLO26n,-6,medium,19.0,5.0,11.0
+507,29,30,YOLO26n,-1,medium,22.0,7.0,8.0
+508,28,26,YOLO26n,2,medium,20.0,8.0,6.0
+509,27,29,YOLO26n,-2,medium,22.0,5.0,7.0
+510,27,26,YOLO26n,1,medium,20.0,7.0,6.0
+511,27,27,YOLO26n,0,medium,19.0,8.0,8.0
+512,22,26,YOLO26n,-4,medium,18.0,4.0,8.0
+513,32,30,YOLO26n,2,medium,21.0,11.0,9.0
+514,32,33,YOLO26n,-1,medium,25.0,7.0,8.0
+515,41,37,YOLO26n,4,crowded,27.0,14.0,10.0
+516,33,34,YOLO26n,-1,medium,25.0,8.0,9.0
+517,38,36,YOLO26n,2,crowded,27.0,11.0,9.0
+518,38,34,YOLO26n,4,medium,27.0,11.0,7.0
+519,34,33,YOLO26n,1,medium,22.0,12.0,11.0
+520,33,32,YOLO26n,1,medium,24.0,9.0,8.0
+521,32,32,YOLO26n,0,medium,25.0,7.0,7.0
+522,31,33,YOLO26n,-2,medium,24.0,7.0,9.0
+523,30,33,YOLO26n,-3,medium,25.0,5.0,8.0
+524,32,31,YOLO26n,1,medium,24.0,8.0,7.0
+525,31,33,YOLO26n,-2,medium,23.0,8.0,10.0
+526,33,34,YOLO26n,-1,medium,26.0,7.0,8.0
+527,36,35,YOLO26n,1,medium,27.0,9.0,8.0
+528,27,32,YOLO26n,-5,medium,22.0,5.0,10.0
+529,26,28,YOLO26n,-2,medium,18.0,8.0,10.0
+530,21,22,YOLO26n,-1,quiet,15.0,6.0,7.0
+531,25,25,YOLO26n,0,medium,16.0,9.0,9.0
+532,26,26,YOLO26n,0,medium,18.0,8.0,8.0
+533,25,25,YOLO26n,0,medium,18.0,7.0,7.0
+534,28,28,YOLO26n,0,medium,22.0,6.0,6.0
+535,34,30,YOLO26n,4,medium,24.0,10.0,6.0
+536,33,31,YOLO26n,2,medium,24.0,9.0,7.0
+537,32,32,YOLO26n,0,medium,24.0,8.0,8.0
+538,33,32,YOLO26n,1,medium,24.0,9.0,8.0
+539,33,31,YOLO26n,2,medium,24.0,9.0,7.0
+540,32,32,YOLO26n,0,medium,25.0,7.0,7.0
+541,31,32,YOLO26n,-1,medium,24.0,7.0,8.0
+542,34,32,YOLO26n,2,medium,24.0,10.0,8.0
+543,27,28,YOLO26n,-1,medium,21.0,6.0,7.0
+544,29,26,YOLO26n,3,medium,20.0,9.0,6.0
+545,27,27,YOLO26n,0,medium,21.0,6.0,6.0
+546,26,27,YOLO26n,-1,medium,20.0,6.0,7.0
+547,26,25,YOLO26n,1,medium,17.0,9.0,8.0
+548,22,23,YOLO26n,-1,quiet,16.0,6.0,7.0
+549,19,21,YOLO26n,-2,quiet,14.0,5.0,7.0
+550,25,23,YOLO26n,2,quiet,16.0,9.0,7.0
+551,23,23,YOLO26n,0,quiet,17.0,6.0,6.0
+552,27,25,YOLO26n,2,medium,18.0,9.0,7.0
+553,24,24,YOLO26n,0,quiet,17.0,7.0,7.0
+554,30,24,YOLO26n,6,quiet,17.0,13.0,7.0
+555,24,24,YOLO26n,0,quiet,16.0,8.0,8.0
+556,23,21,YOLO26n,2,quiet,14.0,9.0,7.0
+557,26,22,YOLO26n,4,quiet,15.0,11.0,7.0
+558,21,21,YOLO26n,0,quiet,14.0,7.0,7.0
+559,23,22,YOLO26n,1,quiet,17.0,6.0,5.0
+560,23,22,YOLO26n,1,quiet,14.0,9.0,8.0
+561,23,21,YOLO26n,2,quiet,15.0,8.0,6.0
+562,24,20,YOLO26n,4,quiet,14.0,10.0,6.0
+563,31,23,YOLO26n,8,quiet,18.0,13.0,5.0
+564,26,25,YOLO26n,1,medium,17.0,9.0,8.0
+565,25,23,YOLO26n,2,quiet,15.0,10.0,8.0
+566,23,21,YOLO26n,2,quiet,15.0,8.0,6.0
+567,23,23,YOLO26n,0,quiet,16.0,7.0,7.0
+568,27,25,YOLO26n,2,medium,18.0,9.0,7.0
+569,25,25,YOLO26n,0,medium,18.0,7.0,7.0
+570,24,24,YOLO26n,0,quiet,16.0,8.0,8.0
+571,22,21,YOLO26n,1,quiet,15.0,7.0,6.0
+572,23,21,YOLO26n,2,quiet,14.0,9.0,7.0
+573,20,22,YOLO26n,-2,quiet,14.0,6.0,8.0
+574,21,22,YOLO26n,-1,quiet,14.0,7.0,8.0
+575,24,23,YOLO26n,1,quiet,16.0,8.0,7.0
+576,19,21,YOLO26n,-2,quiet,13.0,6.0,8.0
+577,26,23,YOLO26n,3,quiet,16.0,10.0,7.0
+578,21,23,YOLO26n,-2,quiet,16.0,5.0,7.0
+579,25,27,YOLO26n,-2,medium,20.0,5.0,7.0
+580,27,29,YOLO26n,-2,medium,21.0,6.0,8.0
+581,29,27,YOLO26n,2,medium,19.0,10.0,8.0
+582,26,28,YOLO26n,-2,medium,21.0,5.0,7.0
+583,25,28,YOLO26n,-3,medium,20.0,5.0,8.0
+584,30,30,YOLO26n,0,medium,23.0,7.0,7.0
+585,30,31,YOLO26n,-1,medium,25.0,5.0,6.0
+586,30,28,YOLO26n,2,medium,21.0,9.0,7.0
+587,28,32,YOLO26n,-4,medium,21.0,7.0,11.0
+588,30,32,YOLO26n,-2,medium,23.0,7.0,9.0
+589,29,29,YOLO26n,0,medium,21.0,8.0,8.0
+590,28,28,YOLO26n,0,medium,22.0,6.0,6.0
+591,28,29,YOLO26n,-1,medium,21.0,7.0,8.0
+592,29,28,YOLO26n,1,medium,17.0,12.0,11.0
+593,27,26,YOLO26n,1,medium,20.0,7.0,6.0
+594,24,24,YOLO26n,0,quiet,17.0,7.0,7.0
+595,23,25,YOLO26n,-2,medium,17.0,6.0,8.0
+596,24,25,YOLO26n,-1,medium,18.0,6.0,7.0
+597,20,22,YOLO26n,-2,quiet,14.0,6.0,8.0
+598,19,24,YOLO26n,-5,quiet,13.0,6.0,11.0
+599,24,22,YOLO26n,2,quiet,13.0,11.0,9.0
+600,18,22,YOLO26n,-4,quiet,12.0,6.0,10.0
+601,22,23,YOLO26n,-1,quiet,14.0,8.0,9.0
+602,24,25,YOLO26n,-1,medium,17.0,7.0,8.0
+603,26,27,YOLO26n,-1,medium,19.0,7.0,8.0
+604,30,27,YOLO26n,3,medium,21.0,9.0,6.0
+605,34,30,YOLO26n,4,medium,24.0,10.0,6.0
+606,33,29,YOLO26n,4,medium,23.0,10.0,6.0
+607,33,32,YOLO26n,1,medium,25.0,8.0,7.0
+608,40,36,YOLO26n,4,crowded,30.0,10.0,6.0
+609,39,40,YOLO26n,-1,crowded,31.0,8.0,9.0
+610,38,40,YOLO26n,-2,crowded,32.0,6.0,8.0
+611,38,41,YOLO26n,-3,crowded,31.0,7.0,10.0
+612,38,42,YOLO26n,-4,crowded,32.0,6.0,10.0
+613,41,41,YOLO26n,0,crowded,31.0,10.0,10.0
+614,42,45,YOLO26n,-3,crowded,33.0,9.0,12.0
+615,38,46,YOLO26n,-8,crowded,31.0,7.0,15.0
+616,49,46,YOLO26n,3,crowded,35.0,14.0,11.0
+617,45,45,YOLO26n,0,crowded,34.0,11.0,11.0
+618,42,45,YOLO26n,-3,crowded,35.0,7.0,10.0
+619,41,43,YOLO26n,-2,crowded,33.0,8.0,10.0
+620,42,42,YOLO26n,0,crowded,31.0,11.0,11.0
+621,41,41,YOLO26n,0,crowded,32.0,9.0,9.0
+622,37,41,YOLO26n,-4,crowded,30.0,7.0,11.0
+623,38,42,YOLO26n,-4,crowded,33.0,5.0,9.0
+624,37,41,YOLO26n,-4,crowded,31.0,6.0,10.0
+625,43,42,YOLO26n,1,crowded,34.0,9.0,8.0
+626,36,42,YOLO26n,-6,crowded,31.0,5.0,11.0
+627,46,42,YOLO26n,4,crowded,32.0,14.0,10.0
+628,35,41,YOLO26n,-6,crowded,28.0,7.0,13.0
+629,33,36,YOLO26n,-3,crowded,25.0,8.0,11.0
+630,30,32,YOLO26n,-2,medium,24.0,6.0,8.0
+631,34,31,YOLO26n,3,medium,24.0,10.0,7.0
+632,36,35,YOLO26n,1,medium,28.0,8.0,7.0
+633,42,38,YOLO26n,4,crowded,31.0,11.0,7.0
+634,35,35,YOLO26n,0,medium,27.0,8.0,8.0
+635,32,33,YOLO26n,-1,medium,24.0,8.0,9.0
+636,34,30,YOLO26n,4,medium,22.0,12.0,8.0
+637,30,32,YOLO26n,-2,medium,22.0,8.0,10.0
+638,36,34,YOLO26n,2,medium,24.0,12.0,10.0
+639,41,38,YOLO26n,3,crowded,31.0,10.0,7.0
+640,37,37,YOLO26n,0,crowded,29.0,8.0,8.0
+641,41,40,YOLO26n,1,crowded,32.0,9.0,8.0
+642,40,40,YOLO26n,0,crowded,30.0,10.0,10.0
+643,37,40,YOLO26n,-3,crowded,31.0,6.0,9.0
+644,43,43,YOLO26n,0,crowded,35.0,8.0,8.0
+645,43,41,YOLO26n,2,crowded,33.0,10.0,8.0
+646,42,38,YOLO26n,4,crowded,33.0,9.0,5.0
+647,39,40,YOLO26n,-1,crowded,31.0,8.0,9.0
+648,39,42,YOLO26n,-3,crowded,34.0,5.0,8.0
+649,45,42,YOLO26n,3,crowded,35.0,10.0,7.0
+650,44,37,YOLO26n,7,crowded,33.0,11.0,4.0
+651,42,36,YOLO26n,6,crowded,32.0,10.0,4.0
+652,37,34,YOLO26n,3,medium,29.0,8.0,5.0
+653,43,33,YOLO26n,10,medium,27.0,16.0,6.0
+654,32,32,YOLO26n,0,medium,24.0,8.0,8.0
+655,41,35,YOLO26n,6,medium,30.0,11.0,5.0
+656,40,36,YOLO26n,4,crowded,30.0,10.0,6.0
+657,37,34,YOLO26n,3,medium,29.0,8.0,5.0
+658,31,29,YOLO26n,2,medium,24.0,7.0,5.0
+659,36,31,YOLO26n,5,medium,24.0,12.0,7.0
+660,35,31,YOLO26n,4,medium,26.0,9.0,5.0
+661,33,33,YOLO26n,0,medium,29.0,4.0,4.0
+662,31,28,YOLO26n,3,medium,24.0,7.0,4.0
+663,32,26,YOLO26n,6,medium,23.0,9.0,3.0
+664,29,25,YOLO26n,4,medium,20.0,9.0,5.0
+665,32,25,YOLO26n,7,medium,20.0,12.0,5.0
+666,29,26,YOLO26n,3,medium,22.0,7.0,4.0
+667,39,31,YOLO26n,8,medium,26.0,13.0,5.0
+668,32,26,YOLO26n,6,medium,23.0,9.0,3.0
+669,32,30,YOLO26n,2,medium,25.0,7.0,5.0
+670,30,30,YOLO26n,0,medium,23.0,7.0,7.0
+671,35,32,YOLO26n,3,medium,27.0,8.0,5.0
+672,33,33,YOLO26n,0,medium,28.0,5.0,5.0
+673,37,32,YOLO26n,5,medium,27.0,10.0,5.0
+674,37,34,YOLO26n,3,medium,29.0,8.0,5.0
+675,35,36,YOLO26n,-1,crowded,29.0,6.0,7.0
+676,38,37,YOLO26n,1,crowded,30.0,8.0,7.0
+677,38,34,YOLO26n,4,medium,27.0,11.0,7.0
+678,37,33,YOLO26n,4,medium,29.0,8.0,4.0
+679,39,32,YOLO26n,7,medium,29.0,10.0,3.0
+680,38,32,YOLO26n,6,medium,27.0,11.0,5.0
+681,34,33,YOLO26n,1,medium,26.0,8.0,7.0
+682,36,31,YOLO26n,5,medium,23.0,13.0,8.0
+683,32,30,YOLO26n,2,medium,25.0,7.0,5.0
+684,34,31,YOLO26n,3,medium,22.0,12.0,9.0
+685,32,34,YOLO26n,-2,medium,24.0,8.0,10.0
+686,33,31,YOLO26n,2,medium,27.0,6.0,4.0
+687,35,31,YOLO26n,4,medium,27.0,8.0,4.0
+688,29,31,YOLO26n,-2,medium,23.0,6.0,8.0
+689,29,28,YOLO26n,1,medium,23.0,6.0,5.0
+690,26,29,YOLO26n,-3,medium,22.0,4.0,7.0
+691,36,30,YOLO26n,6,medium,23.0,13.0,7.0
+692,32,29,YOLO26n,3,medium,22.0,10.0,7.0
+693,32,28,YOLO26n,4,medium,21.0,11.0,7.0
+694,37,32,YOLO26n,5,medium,25.0,12.0,7.0
+695,34,30,YOLO26n,4,medium,24.0,10.0,6.0
+696,35,32,YOLO26n,3,medium,27.0,8.0,5.0
+697,34,31,YOLO26n,3,medium,27.0,7.0,4.0
+698,37,32,YOLO26n,5,medium,25.0,12.0,7.0
+699,37,32,YOLO26n,5,medium,26.0,11.0,6.0
+700,34,34,YOLO26n,0,medium,28.0,6.0,6.0
+701,34,35,YOLO26n,-1,medium,29.0,5.0,6.0
+702,33,35,YOLO26n,-2,medium,26.0,7.0,9.0
+703,40,32,YOLO26n,8,medium,28.0,12.0,4.0
+704,37,32,YOLO26n,5,medium,25.0,12.0,7.0
+705,36,34,YOLO26n,2,medium,27.0,9.0,7.0
+706,36,35,YOLO26n,1,medium,28.0,8.0,7.0
+707,36,37,YOLO26n,-1,crowded,30.0,6.0,7.0
+708,40,37,YOLO26n,3,crowded,28.0,12.0,9.0
+709,44,38,YOLO26n,6,crowded,31.0,13.0,7.0
+710,37,41,YOLO26n,-4,crowded,30.0,7.0,11.0
+711,41,39,YOLO26n,2,crowded,31.0,10.0,8.0
+712,34,35,YOLO26n,-1,medium,26.0,8.0,9.0
+713,39,38,YOLO26n,1,crowded,30.0,9.0,8.0
+714,41,39,YOLO26n,2,crowded,33.0,8.0,6.0
+715,35,36,YOLO26n,-1,crowded,31.0,4.0,5.0
+716,40,38,YOLO26n,2,crowded,29.0,11.0,9.0
+717,39,43,YOLO26n,-4,crowded,32.0,7.0,11.0
+718,45,40,YOLO26n,5,crowded,33.0,12.0,7.0
+719,48,45,YOLO26n,3,crowded,35.0,13.0,10.0
+720,44,42,YOLO26n,2,crowded,34.0,10.0,8.0
+721,47,48,YOLO26n,-1,crowded,40.0,7.0,8.0
+722,42,46,YOLO26n,-4,crowded,37.0,5.0,9.0
+723,49,46,YOLO26n,3,crowded,37.0,12.0,9.0
+724,42,43,YOLO26n,-1,crowded,36.0,6.0,7.0
+725,42,42,YOLO26n,0,crowded,34.0,8.0,8.0
+726,42,42,YOLO26n,0,crowded,32.0,10.0,10.0
+727,41,44,YOLO26n,-3,crowded,36.0,5.0,8.0
+728,35,44,YOLO26n,-9,crowded,31.0,4.0,13.0
+729,44,45,YOLO26n,-1,crowded,35.0,9.0,10.0
+730,41,43,YOLO26n,-2,crowded,34.0,7.0,9.0
+731,37,39,YOLO26n,-2,crowded,31.0,6.0,8.0
+732,39,41,YOLO26n,-2,crowded,31.0,8.0,10.0
+733,36,42,YOLO26n,-6,crowded,31.0,5.0,11.0
+734,37,41,YOLO26n,-4,crowded,30.0,7.0,11.0
+735,41,39,YOLO26n,2,crowded,27.0,14.0,12.0
+736,38,39,YOLO26n,-1,crowded,26.0,12.0,13.0
+737,34,40,YOLO26n,-6,crowded,26.0,8.0,14.0
+738,35,36,YOLO26n,-1,crowded,28.0,7.0,8.0
+739,33,37,YOLO26n,-4,crowded,24.0,9.0,13.0
+740,33,38,YOLO26n,-5,crowded,28.0,5.0,10.0
+741,31,33,YOLO26n,-2,medium,24.0,7.0,9.0
+742,31,35,YOLO26n,-4,medium,22.0,9.0,13.0
+743,32,36,YOLO26n,-4,crowded,22.0,10.0,14.0
+744,40,38,YOLO26n,2,crowded,28.0,12.0,10.0
+745,36,38,YOLO26n,-2,crowded,28.0,8.0,10.0
+746,47,40,YOLO26n,7,crowded,34.0,13.0,6.0
+747,42,41,YOLO26n,1,crowded,28.0,14.0,13.0
+748,40,40,YOLO26n,0,crowded,31.0,9.0,9.0
+749,43,42,YOLO26n,1,crowded,33.0,10.0,9.0
+750,41,42,YOLO26n,-1,crowded,32.0,9.0,10.0
+751,43,43,YOLO26n,0,crowded,33.0,10.0,10.0
+752,41,42,YOLO26n,-1,crowded,33.0,8.0,9.0
+753,40,41,YOLO26n,-1,crowded,31.0,9.0,10.0
+754,40,41,YOLO26n,-1,crowded,32.0,8.0,9.0
+755,42,41,YOLO26n,1,crowded,32.0,10.0,9.0
+756,41,43,YOLO26n,-2,crowded,31.0,10.0,12.0
+757,41,44,YOLO26n,-3,crowded,33.0,8.0,11.0
+758,41,41,YOLO26n,0,crowded,31.0,10.0,10.0
+759,40,38,YOLO26n,2,crowded,29.0,11.0,9.0
+760,35,41,YOLO26n,-6,crowded,30.0,5.0,11.0
+761,37,39,YOLO26n,-2,crowded,28.0,9.0,11.0
+762,36,38,YOLO26n,-2,crowded,28.0,8.0,10.0
+763,32,34,YOLO26n,-2,medium,27.0,5.0,7.0
+764,34,32,YOLO26n,2,medium,27.0,7.0,5.0
+765,32,33,YOLO26n,-1,medium,26.0,6.0,7.0
+766,31,30,YOLO26n,1,medium,24.0,7.0,6.0
+767,32,30,YOLO26n,2,medium,22.0,10.0,8.0
+768,28,29,YOLO26n,-1,medium,23.0,5.0,6.0
+769,27,26,YOLO26n,1,medium,20.0,7.0,6.0
+770,21,26,YOLO26n,-5,medium,18.0,3.0,8.0
+771,27,29,YOLO26n,-2,medium,20.0,7.0,9.0
+772,33,32,YOLO26n,1,medium,24.0,9.0,8.0
+773,35,33,YOLO26n,2,medium,27.0,8.0,6.0
+774,33,34,YOLO26n,-1,medium,25.0,8.0,9.0
+775,43,34,YOLO26n,9,medium,28.0,15.0,6.0
+776,37,36,YOLO26n,1,crowded,26.0,11.0,10.0
+777,35,36,YOLO26n,-1,crowded,27.0,8.0,9.0
+778,38,35,YOLO26n,3,medium,25.0,13.0,10.0
+779,34,34,YOLO26n,0,medium,25.0,9.0,9.0
+780,34,33,YOLO26n,1,medium,24.0,10.0,9.0
+781,37,35,YOLO26n,2,medium,25.0,12.0,10.0
+782,33,36,YOLO26n,-3,crowded,26.0,7.0,10.0
+783,37,36,YOLO26n,1,crowded,26.0,11.0,10.0
+784,30,33,YOLO26n,-3,medium,23.0,7.0,10.0
+785,30,27,YOLO26n,3,medium,17.0,13.0,10.0
+786,26,26,YOLO26n,0,medium,18.0,8.0,8.0
+787,28,27,YOLO26n,1,medium,19.0,9.0,8.0
+788,25,25,YOLO26n,0,medium,15.0,10.0,10.0
+789,18,23,YOLO26n,-5,quiet,14.0,4.0,9.0
+790,23,22,YOLO26n,1,quiet,15.0,8.0,7.0
+791,20,22,YOLO26n,-2,quiet,15.0,5.0,7.0
+792,23,22,YOLO26n,1,quiet,17.0,6.0,5.0
+793,22,22,YOLO26n,0,quiet,16.0,6.0,6.0
+794,23,24,YOLO26n,-1,quiet,16.0,7.0,8.0
+795,19,24,YOLO26n,-5,quiet,14.0,5.0,10.0
+796,24,26,YOLO26n,-2,medium,17.0,7.0,9.0
+797,29,26,YOLO26n,3,medium,20.0,9.0,6.0
+798,27,26,YOLO26n,1,medium,22.0,5.0,4.0
+799,29,30,YOLO26n,-1,medium,22.0,7.0,8.0
+800,33,29,YOLO26n,4,medium,25.0,8.0,4.0
