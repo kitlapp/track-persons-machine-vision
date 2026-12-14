@@ -1,5 +1,5 @@
 """
-main.py - P3: run the final people-counting pipeline on a sequence of Mall frames
+P3_video_showing-development-frames-from-pipeline.py - P3: run the final people-counting pipeline on a sequence of Mall frames
 and save a demo video with green boxes, a live count and the processing speed (FPS).
 
 Final pipeline (frozen 13 Dec 2026, chosen on development frames 401-800):
@@ -9,8 +9,9 @@ Final pipeline (frozen 13 Dec 2026, chosen on development frames 401-800):
   -> count = number of boxes
 
 Run from the source folder, with the CV environment active:
-    python main.py
-In the preview window: Space = pause / continue; while paused, Left/Right arrow (or A/D)\n= previous / next frame; Esc = stop early.
+    python P3_video_showing-development-frames-from-pipeline.py
+In the preview window: Space = pause / continue; while paused, Left/Right arrow (or A/D)
+= previous / next frame; Esc = stop early.
 """
 from pathlib import Path
 import time
@@ -38,7 +39,7 @@ MIN_AREA, MIN_WIDTH, MIN_HEIGHT, MAX_AREA_SHARE = 120, 3, 6, 0.25
 # =============================== PATHS ===============================
 project = Path(__file__).resolve().parent.parent
 folder  = project / "mall_dataset"
-output  = project / "outputs" / "p3_final"
+output  = project / "outputs" / "p3_final_pipeline"
 output.mkdir(parents=True, exist_ok=True)
 
 roi = loadmat(folder / "perspective_roi.mat", simplify_cells=True)["roi"]["mask"] > 0
