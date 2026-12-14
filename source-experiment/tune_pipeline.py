@@ -1,7 +1,11 @@
 # tune_pipeline.py  -  P3: see live how P1's settings change the blobs.
-# Run from the source folder, with the cvproj environment active:
+# Run from the source-experiment folder, with the CV environment active:
 #     python tune_pipeline.py
-# Esc closes the window. Only development frames 401-800 can be shown.
+# Esc closes the window; S saves a screenshot to outputs/p3_outputs.
+# Only development frames 401-800 can be shown.
+#
+# Simplified version of P1's pipeline for exploring the settings live:
+# it uses ONE pooled background (not P1's dual A/B) and no equalization.
 #
 # Sliders (change live): frame, threshold, min area, opening iterations,
 #                        kernel shape, ROI on/off, min width, min height.
@@ -15,7 +19,7 @@ from scipy.io import loadmat
 
 project = Path(__file__).resolve().parent.parent
 folder = project / "mall_dataset"
-output = project / "outputs" / "p1_v7_outputs"
+output = project / "outputs" / "p3_outputs"        # P3's own folder (not P1's)
 output.mkdir(parents=True, exist_ok=True)
 
 # ---------- fixed settings (same as P1's Parameters cell) ----------
@@ -48,7 +52,7 @@ def true_heads(n):
     return np.asarray(heads[n - 1]["loc"]).reshape(-1, 2) - 1   # MATLAB starts at 1
 
 
-# ---------- background: load P1's picture, or build it once and save it ----------
+# ---------- background: load the saved picture, or build it once and save it ----------
 bg_path = output / "background_pooled.png"
 if bg_path.is_file():
     background = cv2.imread(str(bg_path), cv2.IMREAD_GRAYSCALE)
