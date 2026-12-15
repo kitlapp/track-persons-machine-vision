@@ -1,0 +1,3 @@
+comparison,pearson,spearman,view,yolo_point,true_points,yolo_points
+smoothed grid (sigma=6.0),0.6395213271688531,0.7965110157962006,camera image,head,38680,39950
+20x20 px cells,0.6099731274562556,0.8057528440617199,camera image,head,38680,39950

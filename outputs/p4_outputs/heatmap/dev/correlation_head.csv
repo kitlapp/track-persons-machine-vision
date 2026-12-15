@@ -1,0 +1,3 @@
+comparison,pearson,spearman,yolo_point,true_points_inside,true_points_total,yolo_points_inside,yolo_points_total
+smoothed grid (sigma=8.0),0.7039258320414767,0.8520454589659118,head,7319,13278,6257,13353
+20x20 px cells,0.5821556130108233,0.7602728694935912,head,7319,13278,6257,13353

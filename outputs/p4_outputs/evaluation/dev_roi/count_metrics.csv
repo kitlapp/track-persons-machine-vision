@@ -1,0 +1,4 @@
+method,family,frames,MAE,MSE,RMSE,bias,mean_predicted,mean_true
+Blobs (background subtraction),Classical: background subtraction,400,6.5425,73.2075,8.556138147552318,-4.7975,28.3975,33.195
+Blobs + equalization,Classical: background subtraction,400,4.6975,36.0675,6.005622365750281,-0.0925,33.1025,33.195
+YOLO26s,Deep learning (benchmark),400,2.1875,7.5125,2.7408940147331493,-0.5125,32.6825,33.195

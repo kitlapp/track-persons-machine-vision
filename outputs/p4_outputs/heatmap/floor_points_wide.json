@@ -1,0 +1,26 @@
+{
+  "image_points": [
+    [
+      118,
+      38
+    ],
+    [
+      490,
+      38
+    ],
+    [
+      907,
+      479
+    ],
+    [
+      -378,
+      479
+    ]
+  ],
+  "floor_size": [
+    400,
+    1070
+  ],
+  "order": "top-left, top-right, bottom-right, bottom-left",
+  "notes": "Floor rectangle from a calibrated ground-plane model: horizon y=-141.6 fitted from perspective_roi.mat (pMapN), lateral scale from the large floor circle (r=1400, principal x=320). Top edge on the far walkway edges at y=38; bottom edge on the bottom image row, so the bottom corners lie outside the frame (the visible walkway widens with distance). W:H follows the estimated real aspect ratio."
+}
