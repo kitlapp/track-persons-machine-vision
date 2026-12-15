@@ -1,17 +1,4 @@
-"""Report charts for the counting evaluation.
-
-Reads the CSVs written by ``source.evaluate`` (so new methods appear here once they
-are evaluated) and writes PNGs to ``outputs/p4_outputs/evaluation/<split>/figures/``:
-
-- counts_over_time.png     true and predicted count per frame, one line per method
-- mae_by_crowd.png         count error (MAE) for quiet, medium and crowded frames
-- predicted_vs_true.png    predicted vs true count per frame, one panel per method
-- error_histogram.png      how often each count error occurs, per method
-- zones.png                YOLO precision, recall and count error for far / middle / near people
-- error_examples.png       one example crop per kind of YOLO error
-
-Run from the project root, after ``python -m source.p4_evaluate``:
-
+"""Report charts for the evaluation. Run after p4_evaluate:
     uv run --locked python -m source.p4_plots
 """
 
@@ -23,6 +10,7 @@ import numpy as np
 import pandas as pd
 
 from source.p4_matching import match
+from source.p4_evaluate import METHODS
 from source.p4_common import CROWDED_ABOVE, DATASET, OUTPUTS, QUIET_BELOW, frame_range, load_heads
 
 import matplotlib
@@ -158,7 +146,7 @@ def zones_chart(zones, path):
     save(fig, path)
 
 
-# Error gallery: one clear example per kind of YOLO error.
+# error gallery
 
 def _distance_to_box(point, box):
     dx = max(box[0] - point[0], 0, point[0] - box[2])
@@ -166,7 +154,6 @@ def _distance_to_box(point, box):
     return float(np.hypot(dx, dy))
 
 
-# Each kind: a test on one error and the crop size around it (pixels in the frame).
 ERROR_KINDS = [
     ("mannequin_left", "False positive: mannequin in the left shop window", 140),
     ("mannequin_right", "False positive: right shop window\n(mannequin / reflection)", 120),
@@ -178,11 +165,7 @@ ERROR_KINDS = [
 
 
 def find_error_candidates(detections, frames):
-    """Scan frames and collect candidate examples for each error kind.
-
-    Returns {kind: [(clutter, frame, centre_x, centre_y), ...]}; lower clutter means
-    fewer other boxes and heads near the example, so it is easier to read.
-    """
+    """Scan frames and collect candidate examples for each error kind."""
     allowed = (frames[0], frames[-1])
     by_frame = {f: g[["x1", "y1", "x2", "y2"]].to_numpy(float) for f, g in detections.groupby("frame")}
     found = {kind: [] for kind, _, _ in ERROR_KINDS}
@@ -221,7 +204,7 @@ def find_error_candidates(detections, frames):
                 found["hidden"].append((clutter(x, y, 50), f, x, y + 20))
             if box_near > 15 and y < 70 and 150 < x < 500:
                 found["far"].append((clutter(x, y, 35), f, x, y + 10))
-            # A missed head inside a box that was matched to another person.
+            # missed head inside a box matched to someone else
             holders = [b for b in used_b if _distance_to_box((x, y), boxes[b]) == 0]
             if holders and y > 200:
                 b = boxes[holders[0]]
@@ -236,7 +219,7 @@ def error_examples(detections, frames, path):
     chosen = []
     for kind, caption, size in ERROR_KINDS:
         if found[kind]:
-            # Least cluttered example; ties go to the earliest frame.
+            # least cluttered example
             chosen.append((min(found[kind]), caption, size))
 
     cols = 3
@@ -267,7 +250,9 @@ def error_examples(detections, frames, path):
         ax.set_xlim(x0, x0 + size)
         ax.set_ylim(y0 + size, y0)
         ax.set_title(f"{caption}\n(frame {f})", fontsize=10)
-    fig.suptitle("Typical YOLO errors on the development frames\n"
+    label = (f"development frames {frames[0]}-{frames[-1]}" if frames[0] < 801
+             else f"test frames {frames[0]}-{frames[-1]}")
+    fig.suptitle(f"Typical YOLO errors on the {label}\n"
                  "Red box = YOLO box matched to no annotated person (false positive).  "
                  "Big green dot = annotated person with no YOLO box (missed).\n"
                  "Dashed white boxes and small white dots = correct matches.", fontsize=12)
@@ -298,8 +283,7 @@ def main():
     if zones_file.is_file():
         zones_chart(pd.read_csv(zones_file), figures / "zones.png")
 
-    yolo = OUTPUTS / "p2_yolo_outputs" / ("selected_development_detections.csv" if args.split == "dev"
-                                          else "final_test_detections.csv")
+    yolo = next(m["boxes"][args.split] for m in METHODS if m["name"].startswith("YOLO"))
     if yolo.is_file() and (DATASET / "frames").is_dir():
         detections = pd.read_csv(yolo)
         detections = detections[detections["frame"].isin(frames)]

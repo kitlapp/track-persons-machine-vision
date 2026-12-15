@@ -1,28 +1,8 @@
-"""Evaluate every counting method the same way.
-
-For each method this script reads its per-frame counts (and its boxes, when the
-method exports them) and writes:
-
-- count_metrics.csv       MAE, MSE, RMSE, bias, mean predicted/true per method
-- crowd_breakdown.csv     the same metrics for quiet (<25), medium and crowded (>35) frames
-- detection_metrics.csv   precision, recall, F1 from the shared matching function
-                          (methods with boxes only; needs mall_gt.mat)
-- per_frame.csv           one row per method and frame
-- roi_comparison.csv      box methods with the ROI mask off vs on
-- zone_metrics.csv        box methods: precision, recall and count error for far /
-                          middle / near people
-- results_tables.md       the tables above, formatted for the report
+"""Evaluate all counting methods the same way: count error, precision/recall/F1,
+crowd levels, ROI and distance zones.
 
 Run from the project root:
-
-    uv run --locked python -m source.p4_evaluate              # development frames 401-800
-    uv run --locked python -m source.p4_evaluate --roi        # same, only inside the ROI mask
-    uv run --locked python -m source.p4_evaluate --split test --unlock-test   # final run only
-
-Adding a method: add an entry to METHODS. A counts file needs ``frame`` and a
-predicted-count column; a boxes file needs ``frame, x1, y1, x2, y2``. Missing
-files are skipped with a note, so Haar and blobs + edges join automatically once
-their results are exported to the paths below.
+    uv run --locked python -m source.p4_evaluate [--roi] [--split test --unlock-test]
 """
 
 import argparse
@@ -43,56 +23,30 @@ from source.p4_common import (
     load_heads,
 )
 
-# Folders where each method exports its results.
-BLOBS_DIR = OUTPUTS / "p1_v6_outputs"
-YOLO_DIR = OUTPUTS / "p2_yolo_outputs"
-HAAR_DIR = OUTPUTS / "p2_haar_outputs"
-EDGES_DIR = OUTPUTS / "p3_edges_outputs"
+# result folders of each method
+BLOBS_DIR = OUTPUTS / "traditional_people_count"
+EQUALIZED_DIR = OUTPUTS / "p3_final_pipeline"
+YOLO_DIR = OUTPUTS / "yolo_outputs"
 
-# One entry per method. Paths are per split; ``None`` means not exported yet.
-# ``filter`` selects rows of a shared file (the blob results store several variants in one CSV).
+
+def team_files(folder):
+    return {
+        "counts": {split: folder / f"{name}_counts.csv" for split, name in (("dev", "development"), ("test", "test"))},
+        "boxes": {split: folder / f"{name}_boxes.csv" for split, name in (("dev", "development"), ("test", "test"))},
+    }
+
+
 METHODS = [
-    {
-        "name": "Blobs (dual_vertical)",
-        "family": "Classical: background subtraction",
-        "counts": {"dev": BLOBS_DIR / "all_development_counts.csv", "test": BLOBS_DIR / "final_test_counts.csv"},
-        "filter": {"method": "dual_vertical"},
-        "predicted": "predicted",
-        "boxes": {"dev": BLOBS_DIR / "development_boxes.csv", "test": BLOBS_DIR / "final_test_boxes.csv"},
-    },
-    {
-        "name": "Blobs + split (dual_vertical_split)",
-        "family": "Classical: background subtraction",
-        "counts": {"dev": BLOBS_DIR / "all_development_counts.csv", "test": BLOBS_DIR / "final_test_counts.csv"},
-        "filter": {"method": "dual_vertical_split"},
-        "predicted": "predicted",
-        "boxes": {"dev": BLOBS_DIR / "development_split_boxes.csv", "test": BLOBS_DIR / "final_test_split_boxes.csv"},
-    },
-    {
-        "name": "Blobs + edges",
-        "family": "Classical: background subtraction + Canny",
-        "counts": {"dev": EDGES_DIR / "development_counts.csv", "test": EDGES_DIR / "final_test_counts.csv"},
-        "predicted": "predicted",
-        "boxes": {"dev": EDGES_DIR / "development_boxes.csv", "test": EDGES_DIR / "final_test_boxes.csv"},
-    },
-    {
-        "name": "Haar cascade",
-        "family": "Classical: detector",
-        "counts": {"dev": HAAR_DIR / "selected_development_counts.csv", "test": HAAR_DIR / "final_test_counts.csv"},
-        "predicted": "predicted",
-        "boxes": {"dev": HAAR_DIR / "selected_development_detections.csv", "test": HAAR_DIR / "final_test_detections.csv"},
-    },
-    {
-        "name": "YOLO26n",
-        "family": "Deep learning (benchmark)",
-        "counts": {"dev": YOLO_DIR / "selected_development_counts.csv", "test": YOLO_DIR / "final_test_counts.csv"},
-        "predicted": "predicted",
-        "boxes": {"dev": YOLO_DIR / "selected_development_detections.csv", "test": YOLO_DIR / "final_test_detections.csv"},
-    },
+    {"name": "Blobs (background subtraction)", "family": "Classical: background subtraction",
+     "predicted": "predicted", **team_files(BLOBS_DIR)},
+    {"name": "Blobs + equalization", "family": "Classical: background subtraction",
+     "predicted": "predicted", **team_files(EQUALIZED_DIR)},
+    {"name": "YOLO26s", "family": "Deep learning (benchmark)",
+     "predicted": "predicted", **team_files(YOLO_DIR)},
 ]
 
-# Columns that teammates' CSVs use for the true count, checked against mall_gt.mat.
-TRUTH_COLUMNS = ("true", "ground_truth")
+# possible names of the true-count column
+TRUTH_COLUMNS = ("true", "ground_truth", "actual")
 
 
 def count_metrics(predicted, true):
@@ -141,7 +95,6 @@ def load_boxes(method, split, frames):
 
 
 def load_all_heads(frames):
-    """Ground-truth head dots per frame, or None if the dataset is absent."""
     if not ground_truth_available():
         return None
     allowed = (frames[0], frames[-1])
@@ -149,30 +102,22 @@ def load_all_heads(frames):
 
 
 def filter_roi(boxes, heads):
-    """Keep heads inside the ROI mask and boxes whose estimated head point is inside it."""
     boxes = np.asarray(boxes, dtype=float).reshape(-1, 4)
     heads = np.asarray(heads, dtype=float).reshape(-1, 2)
     return boxes[inside_roi(box_head_points(boxes))], heads[inside_roi(heads)]
 
 
-# Distance zones by the image row of the head: far people are high in the image and
-# small. With these limits the development heads split about 40% far, 20% middle and
-# 40% near (far people are packed into few image rows).
+# far / middle / near by the image row of the head
 ZONES = (("far", 0, 110), ("middle", 110, 230), ("near", 230, 10_000))
 
 
 def zone_index(y):
-    """Zone number (0 far, 1 middle, 2 near) for an array of image rows."""
     y = np.asarray(y, dtype=float)
     return np.select([y < ZONES[0][2], y < ZONES[1][2]], [0, 1], 2)
 
 
 def zone_breakdown(name, boxes, heads, frames, upper_fraction=None):
-    """Precision, recall and count error per distance zone for one box method.
-
-    Matching is done on the whole frame (the shared rule); a box belongs to the zone
-    of its estimated head point and a head to the zone of its dot.
-    """
+    """Precision, recall and count error per distance zone for one box method."""
     totals = {z: dict(boxes=0, heads=0, tp_boxes=0, tp_heads=0) for z in range(3)}
     errors = {z: [] for z in range(3)}
     for f in frames:
@@ -206,7 +151,6 @@ def zone_breakdown(name, boxes, heads, frames, upper_fraction=None):
 
 
 def box_summary(name, roi, boxes, heads, frames, upper_fraction=None):
-    """Count error and detection scores of one box method over the frames."""
     rows = [evaluate_frame(boxes[f], heads[f], upper_fraction) for f in frames]
     table = pd.DataFrame(rows)
     tp, fp, fn = (int(table[k].sum()) for k in ("TP", "FP", "FN"))
@@ -240,7 +184,7 @@ def evaluate(split="dev", unlock_test=False, upper_fraction=None, output=None, r
         method_heads = heads
 
         if roi:
-            # Only methods with boxes can be limited to the ROI.
+            # ROI only works for box methods
             if boxes is None:
                 notes.append(f"{method['name']}: count-only, cannot be limited to the ROI (skipped)")
                 continue
@@ -251,7 +195,7 @@ def evaluate(split="dev", unlock_test=False, upper_fraction=None, output=None, r
             counts["predicted"] = counts["frame"].map(lambda f: len(boxes[f]))
             counts["true"] = counts["frame"].map(lambda f: len(method_heads[f]))
         elif gt is not None:
-            # The true count comes from mall_gt.mat when available, else from the CSV.
+            # true count from mall_gt.mat if available
             counts["true"] = counts["frame"].map(gt)
             known = counts["csv_true"].notna()
             mismatched = (counts.loc[known, "csv_true"] != counts.loc[known, "true"]).sum()
@@ -272,7 +216,6 @@ def evaluate(split="dev", unlock_test=False, upper_fraction=None, output=None, r
         counts["error"] = counts["predicted"] - counts["true"]
         counts["crowd"] = counts["true"].map(crowd_level)
 
-        # Detection quality from the shared matching function.
         if boxes is not None and method_heads is not None:
             rows = [evaluate_frame(boxes[f], method_heads[f], upper_fraction) for f in counts["frame"]]
             matched = pd.DataFrame(rows)[["TP", "FP", "FN"]]
@@ -287,7 +230,7 @@ def evaluate(split="dev", unlock_test=False, upper_fraction=None, output=None, r
                 **detection_scores(totals["TP"], totals["FP"], totals["FN"]),
             })
             if not roi:
-                # Extra analyses for box methods: ROI off vs on, and distance zones.
+                # ROI and zone analysis
                 listed = list(counts["frame"])
                 roi_rows.append(box_summary(method["name"], "off", boxes, heads, listed, upper_fraction))
                 roi_boxes, roi_heads = {}, {}
@@ -366,7 +309,7 @@ def write_markdown(tables, notes, split, path, roi=False):
         lines += ["## Region of interest (ROI) off vs on (box methods)", "",
                   "With the ROI on, only boxes whose head point lies inside the dataset's ROI mask are kept. "
                   "All annotated heads are already inside it, so the ROI only removes detections, such as "
-                  "mannequins in the corner shop windows. Count-only methods (blobs) cannot be re-filtered.", ""]
+                  "mannequins in the corner shop windows.", ""]
         lines += table_md(tables["roi_comparison"],
                           ["method", "ROI", "MAE", "bias", "mean_predicted", "TP", "FP", "FN",
                            "precision", "recall", "F1"], digits=3)

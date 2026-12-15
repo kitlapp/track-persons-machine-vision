@@ -1,401 +1,1201 @@
 frame,predicted,true,method,error,crowd,TP,FP,FN
-401,39,48,YOLO26n,-9,crowded,33,6,15
-402,50,47,YOLO26n,3,crowded,39,11,8
-403,41,46,YOLO26n,-5,crowded,35,6,11
-404,37,47,YOLO26n,-10,crowded,32,5,15
-405,38,44,YOLO26n,-6,crowded,31,7,13
-406,33,43,YOLO26n,-10,crowded,28,5,15
-407,35,42,YOLO26n,-7,crowded,28,7,14
-408,36,42,YOLO26n,-6,crowded,29,7,13
-409,37,37,YOLO26n,0,crowded,32,5,5
-410,38,38,YOLO26n,0,crowded,29,9,9
-411,32,33,YOLO26n,-1,medium,27,5,6
-412,31,33,YOLO26n,-2,medium,21,10,12
-413,33,33,YOLO26n,0,medium,25,8,8
-414,36,35,YOLO26n,1,medium,29,7,6
-415,36,33,YOLO26n,3,medium,27,9,6
-416,36,34,YOLO26n,2,medium,26,10,8
-417,35,34,YOLO26n,1,medium,28,7,6
-418,37,36,YOLO26n,1,crowded,29,8,7
-419,38,37,YOLO26n,1,crowded,27,11,10
-420,35,32,YOLO26n,3,medium,27,8,5
-421,36,33,YOLO26n,3,medium,28,8,5
-422,41,40,YOLO26n,1,crowded,30,11,10
-423,32,35,YOLO26n,-3,medium,24,8,11
-424,36,35,YOLO26n,1,medium,26,10,9
-425,37,34,YOLO26n,3,medium,28,9,6
-426,34,32,YOLO26n,2,medium,26,8,6
-427,36,33,YOLO26n,3,medium,25,11,8
-428,29,34,YOLO26n,-5,medium,24,5,10
-429,41,34,YOLO26n,7,medium,29,12,5
-430,36,31,YOLO26n,5,medium,24,12,7
-431,36,35,YOLO26n,1,medium,29,7,6
-432,38,36,YOLO26n,2,crowded,30,8,6
-433,36,35,YOLO26n,1,medium,30,6,5
-434,40,41,YOLO26n,-1,crowded,33,7,8
-435,40,43,YOLO26n,-3,crowded,30,10,13
-436,34,39,YOLO26n,-5,crowded,26,8,13
-437,39,39,YOLO26n,0,crowded,33,6,6
-438,44,43,YOLO26n,1,crowded,36,8,7
-439,47,45,YOLO26n,2,crowded,34,13,11
-440,43,46,YOLO26n,-3,crowded,34,9,12
-441,45,48,YOLO26n,-3,crowded,34,11,14
-442,47,43,YOLO26n,4,crowded,36,11,7
-443,43,44,YOLO26n,-1,crowded,30,13,14
-444,45,43,YOLO26n,2,crowded,32,13,11
-445,39,45,YOLO26n,-6,crowded,34,5,11
-446,44,48,YOLO26n,-4,crowded,35,9,13
-447,48,49,YOLO26n,-1,crowded,40,8,9
-448,46,49,YOLO26n,-3,crowded,34,12,15
-449,48,50,YOLO26n,-2,crowded,35,13,15
-450,45,46,YOLO26n,-1,crowded,35,10,11
-451,48,47,YOLO26n,1,crowded,36,12,11
-452,50,49,YOLO26n,1,crowded,38,12,11
-453,41,42,YOLO26n,-1,crowded,31,10,11
-454,38,35,YOLO26n,3,medium,28,10,7
-455,36,33,YOLO26n,3,medium,25,11,8
-456,33,32,YOLO26n,1,medium,25,8,7
-457,28,31,YOLO26n,-3,medium,23,5,8
-458,33,34,YOLO26n,-1,medium,24,9,10
-459,34,31,YOLO26n,3,medium,24,10,7
-460,31,34,YOLO26n,-3,medium,24,7,10
-461,36,34,YOLO26n,2,medium,25,11,9
-462,33,37,YOLO26n,-4,crowded,29,4,8
-463,39,37,YOLO26n,2,crowded,28,11,9
-464,27,31,YOLO26n,-4,medium,20,7,11
-465,32,31,YOLO26n,1,medium,22,10,9
-466,37,33,YOLO26n,4,medium,26,11,7
-467,30,31,YOLO26n,-1,medium,22,8,9
-468,32,29,YOLO26n,3,medium,25,7,4
-469,32,32,YOLO26n,0,medium,27,5,5
-470,26,29,YOLO26n,-3,medium,22,4,7
-471,27,27,YOLO26n,0,medium,20,7,7
-472,30,28,YOLO26n,2,medium,21,9,7
-473,32,28,YOLO26n,4,medium,23,9,5
-474,31,28,YOLO26n,3,medium,24,7,4
-475,28,28,YOLO26n,0,medium,22,6,6
-476,31,27,YOLO26n,4,medium,20,11,7
-477,25,28,YOLO26n,-3,medium,19,6,9
-478,27,27,YOLO26n,0,medium,22,5,5
-479,30,29,YOLO26n,1,medium,22,8,7
-480,29,29,YOLO26n,0,medium,23,6,6
-481,27,30,YOLO26n,-3,medium,22,5,8
-482,32,32,YOLO26n,0,medium,23,9,9
-483,36,31,YOLO26n,5,medium,23,13,8
-484,29,30,YOLO26n,-1,medium,22,7,8
-485,29,28,YOLO26n,1,medium,22,7,6
-486,27,28,YOLO26n,-1,medium,20,7,8
-487,23,27,YOLO26n,-4,medium,17,6,10
-488,21,26,YOLO26n,-5,medium,18,3,8
-489,22,28,YOLO26n,-6,medium,16,6,12
-490,31,33,YOLO26n,-2,medium,25,6,8
-491,37,34,YOLO26n,3,medium,28,9,6
-492,31,34,YOLO26n,-3,medium,25,6,9
-493,29,30,YOLO26n,-1,medium,22,7,8
-494,32,29,YOLO26n,3,medium,23,9,6
-495,32,30,YOLO26n,2,medium,21,11,9
-496,28,33,YOLO26n,-5,medium,23,5,10
-497,26,30,YOLO26n,-4,medium,22,4,8
-498,26,27,YOLO26n,-1,medium,20,6,7
-499,26,26,YOLO26n,0,medium,17,9,9
-500,23,28,YOLO26n,-5,medium,19,4,9
-501,26,26,YOLO26n,0,medium,19,7,7
-502,22,26,YOLO26n,-4,medium,16,6,10
-503,26,26,YOLO26n,0,medium,17,9,9
-504,30,27,YOLO26n,3,medium,19,11,8
-505,26,28,YOLO26n,-2,medium,18,8,10
-506,24,30,YOLO26n,-6,medium,19,5,11
-507,29,30,YOLO26n,-1,medium,22,7,8
-508,27,26,YOLO26n,1,medium,20,7,6
-509,27,29,YOLO26n,-2,medium,22,5,7
-510,27,26,YOLO26n,1,medium,20,7,6
-511,27,27,YOLO26n,0,medium,19,8,8
-512,22,26,YOLO26n,-4,medium,18,4,8
-513,32,30,YOLO26n,2,medium,21,11,9
-514,32,33,YOLO26n,-1,medium,25,7,8
-515,40,37,YOLO26n,3,crowded,27,13,10
-516,33,34,YOLO26n,-1,medium,25,8,9
-517,38,36,YOLO26n,2,crowded,27,11,9
-518,36,34,YOLO26n,2,medium,27,9,7
-519,34,33,YOLO26n,1,medium,22,12,11
-520,33,32,YOLO26n,1,medium,24,9,8
-521,32,32,YOLO26n,0,medium,25,7,7
-522,31,33,YOLO26n,-2,medium,24,7,9
-523,30,33,YOLO26n,-3,medium,25,5,8
-524,32,31,YOLO26n,1,medium,24,8,7
-525,30,33,YOLO26n,-3,medium,23,7,10
-526,33,34,YOLO26n,-1,medium,26,7,8
-527,36,35,YOLO26n,1,medium,27,9,8
-528,27,32,YOLO26n,-5,medium,22,5,10
-529,26,28,YOLO26n,-2,medium,18,8,10
-530,21,22,YOLO26n,-1,quiet,15,6,7
-531,25,25,YOLO26n,0,medium,16,9,9
-532,26,26,YOLO26n,0,medium,18,8,8
-533,25,25,YOLO26n,0,medium,18,7,7
-534,28,28,YOLO26n,0,medium,22,6,6
-535,34,30,YOLO26n,4,medium,24,10,6
-536,33,31,YOLO26n,2,medium,24,9,7
-537,32,32,YOLO26n,0,medium,24,8,8
-538,32,32,YOLO26n,0,medium,24,8,8
-539,33,31,YOLO26n,2,medium,24,9,7
-540,32,32,YOLO26n,0,medium,25,7,7
-541,31,32,YOLO26n,-1,medium,24,7,8
-542,33,32,YOLO26n,1,medium,24,9,8
-543,27,28,YOLO26n,-1,medium,21,6,7
-544,29,26,YOLO26n,3,medium,20,9,6
-545,27,27,YOLO26n,0,medium,21,6,6
-546,26,27,YOLO26n,-1,medium,20,6,7
-547,26,25,YOLO26n,1,medium,17,9,8
-548,22,23,YOLO26n,-1,quiet,16,6,7
-549,19,21,YOLO26n,-2,quiet,14,5,7
-550,23,23,YOLO26n,0,quiet,16,7,7
-551,23,23,YOLO26n,0,quiet,17,6,6
-552,27,25,YOLO26n,2,medium,18,9,7
-553,24,24,YOLO26n,0,quiet,17,7,7
-554,29,24,YOLO26n,5,quiet,17,12,7
-555,24,24,YOLO26n,0,quiet,16,8,8
-556,22,21,YOLO26n,1,quiet,14,8,7
-557,26,22,YOLO26n,4,quiet,15,11,7
-558,21,21,YOLO26n,0,quiet,14,7,7
-559,23,22,YOLO26n,1,quiet,17,6,5
-560,23,22,YOLO26n,1,quiet,14,9,8
-561,23,21,YOLO26n,2,quiet,15,8,6
-562,23,20,YOLO26n,3,quiet,14,9,6
-563,31,23,YOLO26n,8,quiet,18,13,5
-564,26,25,YOLO26n,1,medium,17,9,8
-565,25,23,YOLO26n,2,quiet,15,10,8
-566,23,21,YOLO26n,2,quiet,15,8,6
-567,23,23,YOLO26n,0,quiet,16,7,7
-568,27,25,YOLO26n,2,medium,18,9,7
-569,25,25,YOLO26n,0,medium,18,7,7
-570,24,24,YOLO26n,0,quiet,16,8,8
-571,22,21,YOLO26n,1,quiet,15,7,6
-572,23,21,YOLO26n,2,quiet,14,9,7
-573,20,22,YOLO26n,-2,quiet,14,6,8
-574,21,22,YOLO26n,-1,quiet,14,7,8
-575,23,23,YOLO26n,0,quiet,16,7,7
-576,18,21,YOLO26n,-3,quiet,13,5,8
-577,25,23,YOLO26n,2,quiet,16,9,7
-578,21,23,YOLO26n,-2,quiet,16,5,7
-579,25,27,YOLO26n,-2,medium,20,5,7
-580,27,29,YOLO26n,-2,medium,21,6,8
-581,28,27,YOLO26n,1,medium,19,9,8
-582,26,28,YOLO26n,-2,medium,21,5,7
-583,25,28,YOLO26n,-3,medium,20,5,8
-584,30,30,YOLO26n,0,medium,23,7,7
-585,30,31,YOLO26n,-1,medium,25,5,6
-586,29,28,YOLO26n,1,medium,21,8,7
-587,28,32,YOLO26n,-4,medium,21,7,11
-588,30,32,YOLO26n,-2,medium,23,7,9
-589,29,29,YOLO26n,0,medium,21,8,8
-590,27,28,YOLO26n,-1,medium,22,5,6
-591,28,29,YOLO26n,-1,medium,21,7,8
-592,29,28,YOLO26n,1,medium,17,12,11
-593,27,26,YOLO26n,1,medium,20,7,6
-594,24,24,YOLO26n,0,quiet,17,7,7
-595,23,25,YOLO26n,-2,medium,17,6,8
-596,24,25,YOLO26n,-1,medium,18,6,7
-597,20,22,YOLO26n,-2,quiet,14,6,8
-598,19,24,YOLO26n,-5,quiet,13,6,11
-599,24,22,YOLO26n,2,quiet,13,11,9
-600,18,22,YOLO26n,-4,quiet,12,6,10
-601,22,23,YOLO26n,-1,quiet,14,8,9
-602,23,25,YOLO26n,-2,medium,17,6,8
-603,25,27,YOLO26n,-2,medium,19,6,8
-604,29,27,YOLO26n,2,medium,21,8,6
-605,34,30,YOLO26n,4,medium,24,10,6
-606,32,29,YOLO26n,3,medium,23,9,6
-607,33,32,YOLO26n,1,medium,25,8,7
-608,40,36,YOLO26n,4,crowded,30,10,6
-609,38,40,YOLO26n,-2,crowded,31,7,9
-610,38,40,YOLO26n,-2,crowded,32,6,8
-611,38,41,YOLO26n,-3,crowded,31,7,10
-612,38,42,YOLO26n,-4,crowded,32,6,10
-613,41,41,YOLO26n,0,crowded,31,10,10
-614,41,45,YOLO26n,-4,crowded,33,8,12
-615,37,46,YOLO26n,-9,crowded,31,6,15
-616,48,46,YOLO26n,2,crowded,35,13,11
-617,45,45,YOLO26n,0,crowded,34,11,11
-618,42,45,YOLO26n,-3,crowded,35,7,10
-619,40,43,YOLO26n,-3,crowded,33,7,10
-620,42,42,YOLO26n,0,crowded,31,11,11
-621,40,41,YOLO26n,-1,crowded,32,8,9
-622,34,41,YOLO26n,-7,crowded,30,4,11
-623,38,42,YOLO26n,-4,crowded,33,5,9
-624,37,41,YOLO26n,-4,crowded,31,6,10
-625,42,42,YOLO26n,0,crowded,34,8,8
-626,36,42,YOLO26n,-6,crowded,31,5,11
-627,45,42,YOLO26n,3,crowded,32,13,10
-628,35,41,YOLO26n,-6,crowded,28,7,13
-629,33,36,YOLO26n,-3,crowded,25,8,11
-630,30,32,YOLO26n,-2,medium,24,6,8
-631,34,31,YOLO26n,3,medium,24,10,7
-632,36,35,YOLO26n,1,medium,28,8,7
-633,42,38,YOLO26n,4,crowded,31,11,7
-634,34,35,YOLO26n,-1,medium,27,7,8
-635,32,33,YOLO26n,-1,medium,24,8,9
-636,32,30,YOLO26n,2,medium,22,10,8
-637,29,32,YOLO26n,-3,medium,22,7,10
-638,36,34,YOLO26n,2,medium,24,12,10
-639,41,38,YOLO26n,3,crowded,31,10,7
-640,37,37,YOLO26n,0,crowded,29,8,8
-641,40,40,YOLO26n,0,crowded,32,8,8
-642,40,40,YOLO26n,0,crowded,30,10,10
-643,37,40,YOLO26n,-3,crowded,31,6,9
-644,43,43,YOLO26n,0,crowded,35,8,8
-645,43,41,YOLO26n,2,crowded,33,10,8
-646,41,38,YOLO26n,3,crowded,33,8,5
-647,39,40,YOLO26n,-1,crowded,31,8,9
-648,39,42,YOLO26n,-3,crowded,34,5,8
-649,45,42,YOLO26n,3,crowded,35,10,7
-650,44,37,YOLO26n,7,crowded,33,11,4
-651,42,36,YOLO26n,6,crowded,32,10,4
-652,37,34,YOLO26n,3,medium,29,8,5
-653,43,33,YOLO26n,10,medium,27,16,6
-654,32,32,YOLO26n,0,medium,24,8,8
-655,41,35,YOLO26n,6,medium,30,11,5
-656,40,36,YOLO26n,4,crowded,30,10,6
-657,37,34,YOLO26n,3,medium,29,8,5
-658,31,29,YOLO26n,2,medium,24,7,5
-659,36,31,YOLO26n,5,medium,24,12,7
-660,35,31,YOLO26n,4,medium,26,9,5
-661,33,33,YOLO26n,0,medium,29,4,4
-662,31,28,YOLO26n,3,medium,24,7,4
-663,32,26,YOLO26n,6,medium,23,9,3
-664,29,25,YOLO26n,4,medium,20,9,5
-665,31,25,YOLO26n,6,medium,20,11,5
-666,28,26,YOLO26n,2,medium,22,6,4
-667,39,31,YOLO26n,8,medium,26,13,5
-668,32,26,YOLO26n,6,medium,23,9,3
-669,32,30,YOLO26n,2,medium,25,7,5
-670,30,30,YOLO26n,0,medium,23,7,7
-671,35,32,YOLO26n,3,medium,27,8,5
-672,33,33,YOLO26n,0,medium,28,5,5
-673,34,32,YOLO26n,2,medium,27,7,5
-674,37,34,YOLO26n,3,medium,29,8,5
-675,35,36,YOLO26n,-1,crowded,29,6,7
-676,38,37,YOLO26n,1,crowded,30,8,7
-677,38,34,YOLO26n,4,medium,27,11,7
-678,36,33,YOLO26n,3,medium,29,7,4
-679,36,32,YOLO26n,4,medium,29,7,3
-680,37,32,YOLO26n,5,medium,27,10,5
-681,34,33,YOLO26n,1,medium,26,8,7
-682,36,31,YOLO26n,5,medium,23,13,8
-683,32,30,YOLO26n,2,medium,25,7,5
-684,33,31,YOLO26n,2,medium,22,11,9
-685,32,34,YOLO26n,-2,medium,24,8,10
-686,33,31,YOLO26n,2,medium,27,6,4
-687,34,31,YOLO26n,3,medium,27,7,4
-688,28,31,YOLO26n,-3,medium,23,5,8
-689,29,28,YOLO26n,1,medium,23,6,5
-690,26,29,YOLO26n,-3,medium,22,4,7
-691,36,30,YOLO26n,6,medium,23,13,7
-692,32,29,YOLO26n,3,medium,22,10,7
-693,31,28,YOLO26n,3,medium,21,10,7
-694,36,32,YOLO26n,4,medium,25,11,7
-695,34,30,YOLO26n,4,medium,24,10,6
-696,34,32,YOLO26n,2,medium,27,7,5
-697,34,31,YOLO26n,3,medium,27,7,4
-698,35,32,YOLO26n,3,medium,25,10,7
-699,37,32,YOLO26n,5,medium,26,11,6
-700,34,34,YOLO26n,0,medium,28,6,6
-701,33,35,YOLO26n,-2,medium,29,4,6
-702,33,35,YOLO26n,-2,medium,26,7,9
-703,40,32,YOLO26n,8,medium,28,12,4
-704,34,32,YOLO26n,2,medium,25,9,7
-705,36,34,YOLO26n,2,medium,27,9,7
-706,34,35,YOLO26n,-1,medium,28,6,7
-707,36,37,YOLO26n,-1,crowded,30,6,7
-708,40,37,YOLO26n,3,crowded,28,12,9
-709,44,38,YOLO26n,6,crowded,31,13,7
-710,37,41,YOLO26n,-4,crowded,30,7,11
-711,40,39,YOLO26n,1,crowded,31,9,8
-712,34,35,YOLO26n,-1,medium,26,8,9
-713,39,38,YOLO26n,1,crowded,30,9,8
-714,41,39,YOLO26n,2,crowded,33,8,6
-715,34,36,YOLO26n,-2,crowded,31,3,5
-716,39,38,YOLO26n,1,crowded,29,10,9
-717,38,43,YOLO26n,-5,crowded,32,6,11
-718,45,40,YOLO26n,5,crowded,33,12,7
-719,46,45,YOLO26n,1,crowded,35,11,10
-720,44,42,YOLO26n,2,crowded,34,10,8
-721,45,48,YOLO26n,-3,crowded,40,5,8
-722,42,46,YOLO26n,-4,crowded,37,5,9
-723,49,46,YOLO26n,3,crowded,37,12,9
-724,42,43,YOLO26n,-1,crowded,36,6,7
-725,42,42,YOLO26n,0,crowded,34,8,8
-726,42,42,YOLO26n,0,crowded,32,10,10
-727,41,44,YOLO26n,-3,crowded,36,5,8
-728,35,44,YOLO26n,-9,crowded,31,4,13
-729,44,45,YOLO26n,-1,crowded,35,9,10
-730,41,43,YOLO26n,-2,crowded,34,7,9
-731,37,39,YOLO26n,-2,crowded,31,6,8
-732,39,41,YOLO26n,-2,crowded,31,8,10
-733,36,42,YOLO26n,-6,crowded,31,5,11
-734,37,41,YOLO26n,-4,crowded,30,7,11
-735,39,39,YOLO26n,0,crowded,27,12,12
-736,38,39,YOLO26n,-1,crowded,26,12,13
-737,34,40,YOLO26n,-6,crowded,26,8,14
-738,35,36,YOLO26n,-1,crowded,28,7,8
-739,32,37,YOLO26n,-5,crowded,24,8,13
-740,33,38,YOLO26n,-5,crowded,28,5,10
-741,31,33,YOLO26n,-2,medium,24,7,9
-742,30,35,YOLO26n,-5,medium,22,8,13
-743,31,36,YOLO26n,-5,crowded,22,9,14
-744,39,38,YOLO26n,1,crowded,28,11,10
-745,35,38,YOLO26n,-3,crowded,28,7,10
-746,46,40,YOLO26n,6,crowded,34,12,6
-747,40,41,YOLO26n,-1,crowded,28,12,13
-748,39,40,YOLO26n,-1,crowded,31,8,9
-749,42,42,YOLO26n,0,crowded,33,9,9
-750,41,42,YOLO26n,-1,crowded,32,9,10
-751,43,43,YOLO26n,0,crowded,33,10,10
-752,40,42,YOLO26n,-2,crowded,33,7,9
-753,39,41,YOLO26n,-2,crowded,31,8,10
-754,40,41,YOLO26n,-1,crowded,32,8,9
-755,42,41,YOLO26n,1,crowded,32,10,9
-756,41,43,YOLO26n,-2,crowded,31,10,12
-757,41,44,YOLO26n,-3,crowded,33,8,11
-758,39,41,YOLO26n,-2,crowded,31,8,10
-759,40,38,YOLO26n,2,crowded,29,11,9
-760,35,41,YOLO26n,-6,crowded,30,5,11
-761,36,39,YOLO26n,-3,crowded,28,8,11
-762,36,38,YOLO26n,-2,crowded,28,8,10
-763,32,34,YOLO26n,-2,medium,27,5,7
-764,34,32,YOLO26n,2,medium,27,7,5
-765,32,33,YOLO26n,-1,medium,26,6,7
-766,31,30,YOLO26n,1,medium,24,7,6
-767,32,30,YOLO26n,2,medium,22,10,8
-768,28,29,YOLO26n,-1,medium,23,5,6
-769,27,26,YOLO26n,1,medium,20,7,6
-770,21,26,YOLO26n,-5,medium,18,3,8
-771,26,29,YOLO26n,-3,medium,20,6,9
-772,31,32,YOLO26n,-1,medium,24,7,8
-773,35,33,YOLO26n,2,medium,27,8,6
-774,33,34,YOLO26n,-1,medium,25,8,9
-775,40,34,YOLO26n,6,medium,28,12,6
-776,35,36,YOLO26n,-1,crowded,26,9,10
-777,32,36,YOLO26n,-4,crowded,27,5,9
-778,35,35,YOLO26n,0,medium,25,10,10
-779,32,34,YOLO26n,-2,medium,25,7,9
-780,33,33,YOLO26n,0,medium,24,9,9
-781,37,35,YOLO26n,2,medium,25,12,10
-782,32,36,YOLO26n,-4,crowded,26,6,10
-783,36,36,YOLO26n,0,crowded,26,10,10
-784,29,33,YOLO26n,-4,medium,23,6,10
-785,28,27,YOLO26n,1,medium,17,11,10
-786,25,26,YOLO26n,-1,medium,18,7,8
-787,27,27,YOLO26n,0,medium,19,8,8
-788,24,25,YOLO26n,-1,medium,15,9,10
-789,18,23,YOLO26n,-5,quiet,14,4,9
-790,21,22,YOLO26n,-1,quiet,15,6,7
-791,20,22,YOLO26n,-2,quiet,15,5,7
-792,22,22,YOLO26n,0,quiet,17,5,5
-793,22,22,YOLO26n,0,quiet,16,6,6
-794,23,24,YOLO26n,-1,quiet,16,7,8
-795,19,24,YOLO26n,-5,quiet,14,5,10
-796,23,26,YOLO26n,-3,medium,17,6,9
-797,28,26,YOLO26n,2,medium,20,8,6
-798,26,26,YOLO26n,0,medium,22,4,4
-799,29,30,YOLO26n,-1,medium,22,7,8
-800,33,29,YOLO26n,4,medium,25,8,4
+401,25,48,Blobs (background subtraction),-23,crowded,16,9,32
+402,20,47,Blobs (background subtraction),-27,crowded,12,8,35
+403,14,46,Blobs (background subtraction),-32,crowded,7,7,39
+404,27,47,Blobs (background subtraction),-20,crowded,12,15,35
+405,23,44,Blobs (background subtraction),-21,crowded,11,12,33
+406,23,43,Blobs (background subtraction),-20,crowded,11,12,32
+407,21,42,Blobs (background subtraction),-21,crowded,11,10,31
+408,23,42,Blobs (background subtraction),-19,crowded,11,12,31
+409,38,37,Blobs (background subtraction),1,crowded,17,21,20
+410,32,38,Blobs (background subtraction),-6,crowded,12,20,26
+411,39,33,Blobs (background subtraction),6,medium,19,20,14
+412,31,33,Blobs (background subtraction),-2,medium,14,17,19
+413,38,33,Blobs (background subtraction),5,medium,17,21,16
+414,32,35,Blobs (background subtraction),-3,medium,16,16,19
+415,28,33,Blobs (background subtraction),-5,medium,14,14,19
+416,32,34,Blobs (background subtraction),-2,medium,19,13,15
+417,38,34,Blobs (background subtraction),4,medium,16,22,18
+418,29,36,Blobs (background subtraction),-7,crowded,15,14,21
+419,32,37,Blobs (background subtraction),-5,crowded,11,21,26
+420,24,32,Blobs (background subtraction),-8,medium,12,12,20
+421,31,33,Blobs (background subtraction),-2,medium,16,15,17
+422,24,40,Blobs (background subtraction),-16,crowded,13,11,27
+423,24,35,Blobs (background subtraction),-11,medium,10,14,25
+424,20,35,Blobs (background subtraction),-15,medium,12,8,23
+425,26,34,Blobs (background subtraction),-8,medium,15,11,19
+426,29,32,Blobs (background subtraction),-3,medium,13,16,19
+427,28,33,Blobs (background subtraction),-5,medium,15,13,18
+428,32,34,Blobs (background subtraction),-2,medium,17,15,17
+429,33,34,Blobs (background subtraction),-1,medium,16,17,18
+430,31,31,Blobs (background subtraction),0,medium,11,20,20
+431,35,35,Blobs (background subtraction),0,medium,13,22,22
+432,39,36,Blobs (background subtraction),3,crowded,15,24,21
+433,37,35,Blobs (background subtraction),2,medium,16,21,19
+434,43,41,Blobs (background subtraction),2,crowded,21,22,20
+435,33,43,Blobs (background subtraction),-10,crowded,18,15,25
+436,29,39,Blobs (background subtraction),-10,crowded,14,15,25
+437,35,39,Blobs (background subtraction),-4,crowded,16,19,23
+438,25,43,Blobs (background subtraction),-18,crowded,11,14,32
+439,28,45,Blobs (background subtraction),-17,crowded,12,16,33
+440,31,46,Blobs (background subtraction),-15,crowded,12,19,34
+441,32,48,Blobs (background subtraction),-16,crowded,13,19,35
+442,38,43,Blobs (background subtraction),-5,crowded,16,22,27
+443,35,44,Blobs (background subtraction),-9,crowded,18,17,26
+444,29,43,Blobs (background subtraction),-14,crowded,12,17,31
+445,31,45,Blobs (background subtraction),-14,crowded,16,15,29
+446,30,48,Blobs (background subtraction),-18,crowded,15,15,33
+447,27,49,Blobs (background subtraction),-22,crowded,10,17,39
+448,31,49,Blobs (background subtraction),-18,crowded,9,22,40
+449,35,50,Blobs (background subtraction),-15,crowded,11,24,39
+450,29,46,Blobs (background subtraction),-17,crowded,12,17,34
+451,23,47,Blobs (background subtraction),-24,crowded,9,14,38
+452,34,49,Blobs (background subtraction),-15,crowded,15,19,34
+453,34,42,Blobs (background subtraction),-8,crowded,18,16,24
+454,28,35,Blobs (background subtraction),-7,medium,13,15,22
+455,32,33,Blobs (background subtraction),-1,medium,12,20,21
+456,25,32,Blobs (background subtraction),-7,medium,11,14,21
+457,31,31,Blobs (background subtraction),0,medium,9,22,22
+458,22,34,Blobs (background subtraction),-12,medium,10,12,24
+459,24,31,Blobs (background subtraction),-7,medium,11,13,20
+460,27,34,Blobs (background subtraction),-7,medium,12,15,22
+461,21,34,Blobs (background subtraction),-13,medium,9,12,25
+462,25,37,Blobs (background subtraction),-12,crowded,15,10,22
+463,30,37,Blobs (background subtraction),-7,crowded,12,18,25
+464,26,31,Blobs (background subtraction),-5,medium,11,15,20
+465,37,31,Blobs (background subtraction),6,medium,17,20,14
+466,35,33,Blobs (background subtraction),2,medium,12,23,21
+467,35,31,Blobs (background subtraction),4,medium,16,19,15
+468,31,29,Blobs (background subtraction),2,medium,14,17,15
+469,31,32,Blobs (background subtraction),-1,medium,15,16,17
+470,32,29,Blobs (background subtraction),3,medium,15,17,14
+471,34,27,Blobs (background subtraction),7,medium,12,22,15
+472,34,28,Blobs (background subtraction),6,medium,11,23,17
+473,29,28,Blobs (background subtraction),1,medium,15,14,13
+474,21,28,Blobs (background subtraction),-7,medium,6,15,22
+475,27,28,Blobs (background subtraction),-1,medium,12,15,16
+476,25,27,Blobs (background subtraction),-2,medium,11,14,16
+477,20,28,Blobs (background subtraction),-8,medium,7,13,21
+478,25,27,Blobs (background subtraction),-2,medium,8,17,19
+479,28,29,Blobs (background subtraction),-1,medium,11,17,18
+480,25,29,Blobs (background subtraction),-4,medium,12,13,17
+481,27,30,Blobs (background subtraction),-3,medium,14,13,16
+482,31,32,Blobs (background subtraction),-1,medium,16,15,16
+483,33,31,Blobs (background subtraction),2,medium,17,16,14
+484,36,30,Blobs (background subtraction),6,medium,13,23,17
+485,27,28,Blobs (background subtraction),-1,medium,15,12,13
+486,28,28,Blobs (background subtraction),0,medium,14,14,14
+487,31,27,Blobs (background subtraction),4,medium,14,17,13
+488,31,26,Blobs (background subtraction),5,medium,16,15,10
+489,34,28,Blobs (background subtraction),6,medium,16,18,12
+490,36,33,Blobs (background subtraction),3,medium,16,20,17
+491,32,34,Blobs (background subtraction),-2,medium,12,20,22
+492,34,34,Blobs (background subtraction),0,medium,15,19,19
+493,29,30,Blobs (background subtraction),-1,medium,10,19,20
+494,34,29,Blobs (background subtraction),5,medium,15,19,14
+495,38,30,Blobs (background subtraction),8,medium,14,24,16
+496,35,33,Blobs (background subtraction),2,medium,17,18,16
+497,29,30,Blobs (background subtraction),-1,medium,16,13,14
+498,27,27,Blobs (background subtraction),0,medium,13,14,14
+499,27,26,Blobs (background subtraction),1,medium,13,14,13
+500,29,28,Blobs (background subtraction),1,medium,15,14,13
+501,24,26,Blobs (background subtraction),-2,medium,12,12,14
+502,23,26,Blobs (background subtraction),-3,medium,10,13,16
+503,23,26,Blobs (background subtraction),-3,medium,8,15,18
+504,22,27,Blobs (background subtraction),-5,medium,11,11,16
+505,21,28,Blobs (background subtraction),-7,medium,11,10,17
+506,21,30,Blobs (background subtraction),-9,medium,9,12,21
+507,22,30,Blobs (background subtraction),-8,medium,11,11,19
+508,31,26,Blobs (background subtraction),5,medium,11,20,15
+509,24,29,Blobs (background subtraction),-5,medium,12,12,17
+510,24,26,Blobs (background subtraction),-2,medium,10,14,16
+511,24,27,Blobs (background subtraction),-3,medium,10,14,17
+512,20,26,Blobs (background subtraction),-6,medium,9,11,17
+513,29,30,Blobs (background subtraction),-1,medium,11,18,19
+514,29,33,Blobs (background subtraction),-4,medium,17,12,16
+515,30,37,Blobs (background subtraction),-7,crowded,17,13,20
+516,28,34,Blobs (background subtraction),-6,medium,16,12,18
+517,28,36,Blobs (background subtraction),-8,crowded,15,13,21
+518,28,34,Blobs (background subtraction),-6,medium,16,12,18
+519,31,33,Blobs (background subtraction),-2,medium,16,15,17
+520,30,32,Blobs (background subtraction),-2,medium,12,18,20
+521,24,32,Blobs (background subtraction),-8,medium,10,14,22
+522,27,33,Blobs (background subtraction),-6,medium,13,14,20
+523,31,33,Blobs (background subtraction),-2,medium,15,16,18
+524,27,31,Blobs (background subtraction),-4,medium,16,11,15
+525,32,33,Blobs (background subtraction),-1,medium,15,17,18
+526,22,34,Blobs (background subtraction),-12,medium,11,11,23
+527,21,35,Blobs (background subtraction),-14,medium,10,11,25
+528,26,32,Blobs (background subtraction),-6,medium,13,13,19
+529,20,28,Blobs (background subtraction),-8,medium,10,10,18
+530,24,22,Blobs (background subtraction),2,quiet,7,17,15
+531,22,25,Blobs (background subtraction),-3,medium,11,11,14
+532,23,26,Blobs (background subtraction),-3,medium,11,12,15
+533,30,25,Blobs (background subtraction),5,medium,14,16,11
+534,23,28,Blobs (background subtraction),-5,medium,10,13,18
+535,27,30,Blobs (background subtraction),-3,medium,17,10,13
+536,27,31,Blobs (background subtraction),-4,medium,16,11,15
+537,29,32,Blobs (background subtraction),-3,medium,18,11,14
+538,25,32,Blobs (background subtraction),-7,medium,14,11,18
+539,26,31,Blobs (background subtraction),-5,medium,17,9,14
+540,27,32,Blobs (background subtraction),-5,medium,13,14,19
+541,32,32,Blobs (background subtraction),0,medium,20,12,12
+542,24,32,Blobs (background subtraction),-8,medium,11,13,21
+543,21,28,Blobs (background subtraction),-7,medium,14,7,14
+544,28,26,Blobs (background subtraction),2,medium,10,18,16
+545,27,27,Blobs (background subtraction),0,medium,12,15,15
+546,23,27,Blobs (background subtraction),-4,medium,10,13,17
+547,25,25,Blobs (background subtraction),0,medium,11,14,14
+548,24,23,Blobs (background subtraction),1,quiet,12,12,11
+549,20,21,Blobs (background subtraction),-1,quiet,10,10,11
+550,23,23,Blobs (background subtraction),0,quiet,9,14,14
+551,22,23,Blobs (background subtraction),-1,quiet,12,10,11
+552,25,25,Blobs (background subtraction),0,medium,11,14,14
+553,27,24,Blobs (background subtraction),3,quiet,12,15,12
+554,26,24,Blobs (background subtraction),2,quiet,11,15,13
+555,24,24,Blobs (background subtraction),0,quiet,12,12,12
+556,25,21,Blobs (background subtraction),4,quiet,9,16,12
+557,23,22,Blobs (background subtraction),1,quiet,10,13,12
+558,23,21,Blobs (background subtraction),2,quiet,10,13,11
+559,21,22,Blobs (background subtraction),-1,quiet,12,9,10
+560,18,22,Blobs (background subtraction),-4,quiet,10,8,12
+561,19,21,Blobs (background subtraction),-2,quiet,11,8,10
+562,24,20,Blobs (background subtraction),4,quiet,9,15,11
+563,20,23,Blobs (background subtraction),-3,quiet,11,9,12
+564,28,25,Blobs (background subtraction),3,medium,10,18,15
+565,30,23,Blobs (background subtraction),7,quiet,9,21,14
+566,26,21,Blobs (background subtraction),5,quiet,9,17,12
+567,23,23,Blobs (background subtraction),0,quiet,13,10,10
+568,24,25,Blobs (background subtraction),-1,medium,11,13,14
+569,23,25,Blobs (background subtraction),-2,medium,13,10,12
+570,20,24,Blobs (background subtraction),-4,quiet,9,11,15
+571,23,21,Blobs (background subtraction),2,quiet,11,12,10
+572,25,21,Blobs (background subtraction),4,quiet,9,16,12
+573,21,22,Blobs (background subtraction),-1,quiet,12,9,10
+574,20,22,Blobs (background subtraction),-2,quiet,12,8,10
+575,22,23,Blobs (background subtraction),-1,quiet,13,9,10
+576,19,21,Blobs (background subtraction),-2,quiet,10,9,11
+577,22,23,Blobs (background subtraction),-1,quiet,12,10,11
+578,28,23,Blobs (background subtraction),5,quiet,13,15,10
+579,26,27,Blobs (background subtraction),-1,medium,10,16,17
+580,23,29,Blobs (background subtraction),-6,medium,13,10,16
+581,25,27,Blobs (background subtraction),-2,medium,16,9,11
+582,24,28,Blobs (background subtraction),-4,medium,13,11,15
+583,23,28,Blobs (background subtraction),-5,medium,13,10,15
+584,24,30,Blobs (background subtraction),-6,medium,12,12,18
+585,20,31,Blobs (background subtraction),-11,medium,7,13,24
+586,16,28,Blobs (background subtraction),-12,medium,8,8,20
+587,23,32,Blobs (background subtraction),-9,medium,8,15,24
+588,22,32,Blobs (background subtraction),-10,medium,12,10,20
+589,22,29,Blobs (background subtraction),-7,medium,9,13,20
+590,26,28,Blobs (background subtraction),-2,medium,13,13,15
+591,26,29,Blobs (background subtraction),-3,medium,9,17,20
+592,26,28,Blobs (background subtraction),-2,medium,11,15,17
+593,24,26,Blobs (background subtraction),-2,medium,10,14,16
+594,26,24,Blobs (background subtraction),2,quiet,10,16,14
+595,26,25,Blobs (background subtraction),1,medium,10,16,15
+596,23,25,Blobs (background subtraction),-2,medium,9,14,16
+597,28,22,Blobs (background subtraction),6,quiet,10,18,12
+598,24,24,Blobs (background subtraction),0,quiet,10,14,14
+599,27,22,Blobs (background subtraction),5,quiet,10,17,12
+600,24,22,Blobs (background subtraction),2,quiet,8,16,14
+601,22,23,Blobs (background subtraction),-1,quiet,9,13,14
+602,26,25,Blobs (background subtraction),1,medium,9,17,16
+603,28,27,Blobs (background subtraction),1,medium,14,14,13
+604,27,27,Blobs (background subtraction),0,medium,14,13,13
+605,26,30,Blobs (background subtraction),-4,medium,17,9,13
+606,23,29,Blobs (background subtraction),-6,medium,13,10,16
+607,32,32,Blobs (background subtraction),0,medium,14,18,18
+608,25,36,Blobs (background subtraction),-11,crowded,9,16,27
+609,29,40,Blobs (background subtraction),-11,crowded,10,19,30
+610,29,40,Blobs (background subtraction),-11,crowded,13,16,27
+611,32,41,Blobs (background subtraction),-9,crowded,13,19,28
+612,33,42,Blobs (background subtraction),-9,crowded,14,19,28
+613,29,41,Blobs (background subtraction),-12,crowded,11,18,30
+614,26,45,Blobs (background subtraction),-19,crowded,10,16,35
+615,28,46,Blobs (background subtraction),-18,crowded,11,17,35
+616,27,46,Blobs (background subtraction),-19,crowded,9,18,37
+617,32,45,Blobs (background subtraction),-13,crowded,15,17,30
+618,31,45,Blobs (background subtraction),-14,crowded,16,15,29
+619,32,43,Blobs (background subtraction),-11,crowded,14,18,29
+620,36,42,Blobs (background subtraction),-6,crowded,14,22,28
+621,32,41,Blobs (background subtraction),-9,crowded,11,21,30
+622,29,41,Blobs (background subtraction),-12,crowded,13,16,28
+623,26,42,Blobs (background subtraction),-16,crowded,13,13,29
+624,25,41,Blobs (background subtraction),-16,crowded,7,18,34
+625,31,42,Blobs (background subtraction),-11,crowded,15,16,27
+626,31,42,Blobs (background subtraction),-11,crowded,17,14,25
+627,36,42,Blobs (background subtraction),-6,crowded,19,17,23
+628,34,41,Blobs (background subtraction),-7,crowded,18,16,23
+629,30,36,Blobs (background subtraction),-6,crowded,16,14,20
+630,36,32,Blobs (background subtraction),4,medium,15,21,17
+631,38,31,Blobs (background subtraction),7,medium,14,24,17
+632,33,35,Blobs (background subtraction),-2,medium,17,16,18
+633,33,38,Blobs (background subtraction),-5,crowded,14,19,24
+634,35,35,Blobs (background subtraction),0,medium,16,19,19
+635,39,33,Blobs (background subtraction),6,medium,14,25,19
+636,32,30,Blobs (background subtraction),2,medium,11,21,19
+637,33,32,Blobs (background subtraction),1,medium,11,22,21
+638,30,34,Blobs (background subtraction),-4,medium,12,18,22
+639,34,38,Blobs (background subtraction),-4,crowded,13,21,25
+640,28,37,Blobs (background subtraction),-9,crowded,12,16,25
+641,27,40,Blobs (background subtraction),-13,crowded,13,14,27
+642,31,40,Blobs (background subtraction),-9,crowded,13,18,27
+643,23,40,Blobs (background subtraction),-17,crowded,15,8,25
+644,27,43,Blobs (background subtraction),-16,crowded,13,14,30
+645,31,41,Blobs (background subtraction),-10,crowded,15,16,26
+646,33,38,Blobs (background subtraction),-5,crowded,18,15,20
+647,31,40,Blobs (background subtraction),-9,crowded,16,15,24
+648,33,42,Blobs (background subtraction),-9,crowded,18,15,24
+649,32,42,Blobs (background subtraction),-10,crowded,15,17,27
+650,33,37,Blobs (background subtraction),-4,crowded,13,20,24
+651,35,36,Blobs (background subtraction),-1,crowded,17,18,19
+652,29,34,Blobs (background subtraction),-5,medium,16,13,18
+653,35,33,Blobs (background subtraction),2,medium,18,17,15
+654,33,32,Blobs (background subtraction),1,medium,16,17,16
+655,26,35,Blobs (background subtraction),-9,medium,14,12,21
+656,27,36,Blobs (background subtraction),-9,crowded,13,14,23
+657,31,34,Blobs (background subtraction),-3,medium,16,15,18
+658,27,29,Blobs (background subtraction),-2,medium,12,15,17
+659,22,31,Blobs (background subtraction),-9,medium,12,10,19
+660,30,31,Blobs (background subtraction),-1,medium,13,17,18
+661,35,33,Blobs (background subtraction),2,medium,17,18,16
+662,29,28,Blobs (background subtraction),1,medium,13,16,15
+663,28,26,Blobs (background subtraction),2,medium,13,15,13
+664,29,25,Blobs (background subtraction),4,medium,14,15,11
+665,32,25,Blobs (background subtraction),7,medium,14,18,11
+666,31,26,Blobs (background subtraction),5,medium,11,20,15
+667,23,31,Blobs (background subtraction),-8,medium,12,11,19
+668,23,26,Blobs (background subtraction),-3,medium,11,12,15
+669,27,30,Blobs (background subtraction),-3,medium,13,14,17
+670,23,30,Blobs (background subtraction),-7,medium,13,10,17
+671,27,32,Blobs (background subtraction),-5,medium,12,15,20
+672,32,33,Blobs (background subtraction),-1,medium,15,17,18
+673,22,32,Blobs (background subtraction),-10,medium,9,13,23
+674,27,34,Blobs (background subtraction),-7,medium,12,15,22
+675,24,36,Blobs (background subtraction),-12,crowded,11,13,25
+676,27,37,Blobs (background subtraction),-10,crowded,11,16,26
+677,28,34,Blobs (background subtraction),-6,medium,8,20,26
+678,23,33,Blobs (background subtraction),-10,medium,8,15,25
+679,27,32,Blobs (background subtraction),-5,medium,10,17,22
+680,28,32,Blobs (background subtraction),-4,medium,9,19,23
+681,27,33,Blobs (background subtraction),-6,medium,11,16,22
+682,25,31,Blobs (background subtraction),-6,medium,9,16,22
+683,24,30,Blobs (background subtraction),-6,medium,10,14,20
+684,19,31,Blobs (background subtraction),-12,medium,9,10,22
+685,20,34,Blobs (background subtraction),-14,medium,9,11,25
+686,25,31,Blobs (background subtraction),-6,medium,10,15,21
+687,21,31,Blobs (background subtraction),-10,medium,9,12,22
+688,22,31,Blobs (background subtraction),-9,medium,11,11,20
+689,21,28,Blobs (background subtraction),-7,medium,10,11,18
+690,23,29,Blobs (background subtraction),-6,medium,10,13,19
+691,28,30,Blobs (background subtraction),-2,medium,14,14,16
+692,34,29,Blobs (background subtraction),5,medium,14,20,15
+693,30,28,Blobs (background subtraction),2,medium,13,17,15
+694,36,32,Blobs (background subtraction),4,medium,15,21,17
+695,30,30,Blobs (background subtraction),0,medium,13,17,17
+696,34,32,Blobs (background subtraction),2,medium,15,19,17
+697,31,31,Blobs (background subtraction),0,medium,15,16,16
+698,25,32,Blobs (background subtraction),-7,medium,15,10,17
+699,29,32,Blobs (background subtraction),-3,medium,13,16,19
+700,33,34,Blobs (background subtraction),-1,medium,15,18,19
+701,36,35,Blobs (background subtraction),1,medium,14,22,21
+702,32,35,Blobs (background subtraction),-3,medium,14,18,21
+703,33,32,Blobs (background subtraction),1,medium,13,20,19
+704,35,32,Blobs (background subtraction),3,medium,14,21,18
+705,36,34,Blobs (background subtraction),2,medium,16,20,18
+706,35,35,Blobs (background subtraction),0,medium,14,21,21
+707,27,37,Blobs (background subtraction),-10,crowded,14,13,23
+708,27,37,Blobs (background subtraction),-10,crowded,13,14,24
+709,23,38,Blobs (background subtraction),-15,crowded,14,9,24
+710,21,41,Blobs (background subtraction),-20,crowded,12,9,29
+711,22,39,Blobs (background subtraction),-17,crowded,13,9,26
+712,21,35,Blobs (background subtraction),-14,medium,13,8,22
+713,18,38,Blobs (background subtraction),-20,crowded,14,4,24
+714,23,39,Blobs (background subtraction),-16,crowded,11,12,28
+715,18,36,Blobs (background subtraction),-18,crowded,10,8,26
+716,33,38,Blobs (background subtraction),-5,crowded,14,19,24
+717,34,43,Blobs (background subtraction),-9,crowded,14,20,29
+718,39,40,Blobs (background subtraction),-1,crowded,17,22,23
+719,31,45,Blobs (background subtraction),-14,crowded,21,10,24
+720,38,42,Blobs (background subtraction),-4,crowded,21,17,21
+721,30,48,Blobs (background subtraction),-18,crowded,15,15,33
+722,27,46,Blobs (background subtraction),-19,crowded,12,15,34
+723,28,46,Blobs (background subtraction),-18,crowded,11,17,35
+724,28,43,Blobs (background subtraction),-15,crowded,13,15,30
+725,29,42,Blobs (background subtraction),-13,crowded,13,16,29
+726,34,42,Blobs (background subtraction),-8,crowded,20,14,22
+727,26,44,Blobs (background subtraction),-18,crowded,16,10,28
+728,34,44,Blobs (background subtraction),-10,crowded,18,16,26
+729,29,45,Blobs (background subtraction),-16,crowded,18,11,27
+730,31,43,Blobs (background subtraction),-12,crowded,21,10,22
+731,27,39,Blobs (background subtraction),-12,crowded,9,18,30
+732,26,41,Blobs (background subtraction),-15,crowded,13,13,28
+733,32,42,Blobs (background subtraction),-10,crowded,13,19,29
+734,30,41,Blobs (background subtraction),-11,crowded,13,17,28
+735,35,39,Blobs (background subtraction),-4,crowded,12,23,27
+736,26,39,Blobs (background subtraction),-13,crowded,11,15,28
+737,35,40,Blobs (background subtraction),-5,crowded,16,19,24
+738,38,36,Blobs (background subtraction),2,crowded,14,24,22
+739,33,37,Blobs (background subtraction),-4,crowded,13,20,24
+740,33,38,Blobs (background subtraction),-5,crowded,16,17,22
+741,34,33,Blobs (background subtraction),1,medium,13,21,20
+742,32,35,Blobs (background subtraction),-3,medium,13,19,22
+743,32,36,Blobs (background subtraction),-4,crowded,14,18,22
+744,28,38,Blobs (background subtraction),-10,crowded,12,16,26
+745,27,38,Blobs (background subtraction),-11,crowded,11,16,27
+746,35,40,Blobs (background subtraction),-5,crowded,16,19,24
+747,31,41,Blobs (background subtraction),-10,crowded,13,18,28
+748,27,40,Blobs (background subtraction),-13,crowded,10,17,30
+749,34,42,Blobs (background subtraction),-8,crowded,14,20,28
+750,26,42,Blobs (background subtraction),-16,crowded,11,15,31
+751,31,43,Blobs (background subtraction),-12,crowded,11,20,32
+752,26,42,Blobs (background subtraction),-16,crowded,11,15,31
+753,29,41,Blobs (background subtraction),-12,crowded,13,16,28
+754,37,41,Blobs (background subtraction),-4,crowded,16,21,25
+755,31,41,Blobs (background subtraction),-10,crowded,11,20,30
+756,30,43,Blobs (background subtraction),-13,crowded,13,17,30
+757,29,44,Blobs (background subtraction),-15,crowded,10,19,34
+758,31,41,Blobs (background subtraction),-10,crowded,12,19,29
+759,35,38,Blobs (background subtraction),-3,crowded,19,16,19
+760,28,41,Blobs (background subtraction),-13,crowded,12,16,29
+761,35,39,Blobs (background subtraction),-4,crowded,16,19,23
+762,31,38,Blobs (background subtraction),-7,crowded,15,16,23
+763,31,34,Blobs (background subtraction),-3,medium,11,20,23
+764,34,32,Blobs (background subtraction),2,medium,12,22,20
+765,33,33,Blobs (background subtraction),0,medium,15,18,18
+766,31,30,Blobs (background subtraction),1,medium,15,16,15
+767,32,30,Blobs (background subtraction),2,medium,15,17,15
+768,38,29,Blobs (background subtraction),9,medium,17,21,12
+769,29,26,Blobs (background subtraction),3,medium,11,18,15
+770,26,26,Blobs (background subtraction),0,medium,9,17,17
+771,26,29,Blobs (background subtraction),-3,medium,10,16,19
+772,23,32,Blobs (background subtraction),-9,medium,10,13,22
+773,25,33,Blobs (background subtraction),-8,medium,11,14,22
+774,30,34,Blobs (background subtraction),-4,medium,16,14,18
+775,34,34,Blobs (background subtraction),0,medium,14,20,20
+776,30,36,Blobs (background subtraction),-6,crowded,11,19,25
+777,30,36,Blobs (background subtraction),-6,crowded,13,17,23
+778,29,35,Blobs (background subtraction),-6,medium,8,21,27
+779,32,34,Blobs (background subtraction),-2,medium,11,21,23
+780,27,33,Blobs (background subtraction),-6,medium,10,17,23
+781,30,35,Blobs (background subtraction),-5,medium,14,16,21
+782,32,36,Blobs (background subtraction),-4,crowded,16,16,20
+783,41,36,Blobs (background subtraction),5,crowded,18,23,18
+784,35,33,Blobs (background subtraction),2,medium,16,19,17
+785,34,27,Blobs (background subtraction),7,medium,12,22,15
+786,36,26,Blobs (background subtraction),10,medium,14,22,12
+787,30,27,Blobs (background subtraction),3,medium,13,17,14
+788,32,25,Blobs (background subtraction),7,medium,10,22,15
+789,27,23,Blobs (background subtraction),4,quiet,11,16,12
+790,23,22,Blobs (background subtraction),1,quiet,8,15,14
+791,21,22,Blobs (background subtraction),-1,quiet,8,13,14
+792,30,22,Blobs (background subtraction),8,quiet,11,19,11
+793,30,22,Blobs (background subtraction),8,quiet,9,21,13
+794,29,24,Blobs (background subtraction),5,quiet,10,19,14
+795,31,24,Blobs (background subtraction),7,quiet,8,23,16
+796,36,26,Blobs (background subtraction),10,medium,6,30,20
+797,33,26,Blobs (background subtraction),7,medium,12,21,14
+798,31,26,Blobs (background subtraction),5,medium,10,21,16
+799,28,30,Blobs (background subtraction),-2,medium,12,16,18
+800,33,29,Blobs (background subtraction),4,medium,9,24,20
+401,36,48,Blobs + equalization,-12,crowded,15,21,33
+402,40,47,Blobs + equalization,-7,crowded,15,25,32
+403,31,46,Blobs + equalization,-15,crowded,8,23,38
+404,41,47,Blobs + equalization,-6,crowded,12,29,35
+405,41,44,Blobs + equalization,-3,crowded,11,30,33
+406,32,43,Blobs + equalization,-11,crowded,10,22,33
+407,30,42,Blobs + equalization,-12,crowded,10,20,32
+408,33,42,Blobs + equalization,-9,crowded,10,23,32
+409,48,37,Blobs + equalization,11,crowded,18,30,19
+410,36,38,Blobs + equalization,-2,crowded,12,24,26
+411,32,33,Blobs + equalization,-1,medium,19,13,14
+412,32,33,Blobs + equalization,-1,medium,14,18,19
+413,40,33,Blobs + equalization,7,medium,18,22,15
+414,27,35,Blobs + equalization,-8,medium,14,13,21
+415,30,33,Blobs + equalization,-3,medium,16,14,17
+416,28,34,Blobs + equalization,-6,medium,15,13,19
+417,34,34,Blobs + equalization,0,medium,16,18,18
+418,34,36,Blobs + equalization,-2,crowded,15,19,21
+419,37,37,Blobs + equalization,0,crowded,12,25,25
+420,27,32,Blobs + equalization,-5,medium,12,15,20
+421,33,33,Blobs + equalization,0,medium,14,19,19
+422,43,40,Blobs + equalization,3,crowded,15,28,25
+423,36,35,Blobs + equalization,1,medium,12,24,23
+424,43,35,Blobs + equalization,8,medium,15,28,20
+425,27,34,Blobs + equalization,-7,medium,14,13,20
+426,28,32,Blobs + equalization,-4,medium,13,15,19
+427,27,33,Blobs + equalization,-6,medium,13,14,20
+428,30,34,Blobs + equalization,-4,medium,14,16,20
+429,33,34,Blobs + equalization,-1,medium,17,16,17
+430,36,31,Blobs + equalization,5,medium,13,23,18
+431,39,35,Blobs + equalization,4,medium,14,25,21
+432,39,36,Blobs + equalization,3,crowded,16,23,20
+433,40,35,Blobs + equalization,5,medium,14,26,21
+434,48,41,Blobs + equalization,7,crowded,20,28,21
+435,47,43,Blobs + equalization,4,crowded,18,29,25
+436,38,39,Blobs + equalization,-1,crowded,14,24,25
+437,57,39,Blobs + equalization,18,crowded,18,39,21
+438,42,43,Blobs + equalization,-1,crowded,13,29,30
+439,41,45,Blobs + equalization,-4,crowded,11,30,34
+440,48,46,Blobs + equalization,2,crowded,16,32,30
+441,41,48,Blobs + equalization,-7,crowded,15,26,33
+442,38,43,Blobs + equalization,-5,crowded,13,25,30
+443,50,44,Blobs + equalization,6,crowded,21,29,23
+444,52,43,Blobs + equalization,9,crowded,16,36,27
+445,52,45,Blobs + equalization,7,crowded,18,34,27
+446,49,48,Blobs + equalization,1,crowded,16,33,32
+447,40,49,Blobs + equalization,-9,crowded,10,30,39
+448,37,49,Blobs + equalization,-12,crowded,13,24,36
+449,42,50,Blobs + equalization,-8,crowded,13,29,37
+450,49,46,Blobs + equalization,3,crowded,19,30,27
+451,46,47,Blobs + equalization,-1,crowded,13,33,34
+452,60,49,Blobs + equalization,11,crowded,18,42,31
+453,49,42,Blobs + equalization,7,crowded,18,31,24
+454,36,35,Blobs + equalization,1,medium,14,22,21
+455,35,33,Blobs + equalization,2,medium,13,22,20
+456,28,32,Blobs + equalization,-4,medium,10,18,22
+457,35,31,Blobs + equalization,4,medium,8,27,23
+458,33,34,Blobs + equalization,-1,medium,11,22,23
+459,28,31,Blobs + equalization,-3,medium,12,16,19
+460,33,34,Blobs + equalization,-1,medium,14,19,20
+461,37,34,Blobs + equalization,3,medium,12,25,22
+462,44,37,Blobs + equalization,7,crowded,18,26,19
+463,34,37,Blobs + equalization,-3,crowded,16,18,21
+464,31,31,Blobs + equalization,0,medium,11,20,20
+465,32,31,Blobs + equalization,1,medium,12,20,19
+466,36,33,Blobs + equalization,3,medium,12,24,21
+467,34,31,Blobs + equalization,3,medium,16,18,15
+468,33,29,Blobs + equalization,4,medium,13,20,16
+469,38,32,Blobs + equalization,6,medium,16,22,16
+470,28,29,Blobs + equalization,-1,medium,14,14,15
+471,33,27,Blobs + equalization,6,medium,15,18,12
+472,34,28,Blobs + equalization,6,medium,15,19,13
+473,34,28,Blobs + equalization,6,medium,15,19,13
+474,34,28,Blobs + equalization,6,medium,11,23,17
+475,34,28,Blobs + equalization,6,medium,13,21,15
+476,37,27,Blobs + equalization,10,medium,12,25,15
+477,31,28,Blobs + equalization,3,medium,9,22,19
+478,34,27,Blobs + equalization,7,medium,12,22,15
+479,36,29,Blobs + equalization,7,medium,15,21,14
+480,30,29,Blobs + equalization,1,medium,13,17,16
+481,29,30,Blobs + equalization,-1,medium,15,14,15
+482,33,32,Blobs + equalization,1,medium,17,16,15
+483,30,31,Blobs + equalization,-1,medium,18,12,13
+484,35,30,Blobs + equalization,5,medium,16,19,14
+485,24,28,Blobs + equalization,-4,medium,14,10,14
+486,29,28,Blobs + equalization,1,medium,14,15,14
+487,29,27,Blobs + equalization,2,medium,15,14,12
+488,27,26,Blobs + equalization,1,medium,14,13,12
+489,34,28,Blobs + equalization,6,medium,13,21,15
+490,31,33,Blobs + equalization,-2,medium,16,15,17
+491,37,34,Blobs + equalization,3,medium,12,25,22
+492,46,34,Blobs + equalization,12,medium,15,31,19
+493,28,30,Blobs + equalization,-2,medium,10,18,20
+494,33,29,Blobs + equalization,4,medium,12,21,17
+495,35,30,Blobs + equalization,5,medium,13,22,17
+496,33,33,Blobs + equalization,0,medium,16,17,17
+497,28,30,Blobs + equalization,-2,medium,15,13,15
+498,20,27,Blobs + equalization,-7,medium,10,10,17
+499,32,26,Blobs + equalization,6,medium,15,17,11
+500,31,28,Blobs + equalization,3,medium,14,17,14
+501,28,26,Blobs + equalization,2,medium,10,18,16
+502,24,26,Blobs + equalization,-2,medium,9,15,17
+503,23,26,Blobs + equalization,-3,medium,9,14,17
+504,23,27,Blobs + equalization,-4,medium,12,11,15
+505,26,28,Blobs + equalization,-2,medium,12,14,16
+506,27,30,Blobs + equalization,-3,medium,11,16,19
+507,26,30,Blobs + equalization,-4,medium,13,13,17
+508,33,26,Blobs + equalization,7,medium,12,21,14
+509,31,29,Blobs + equalization,2,medium,15,16,14
+510,22,26,Blobs + equalization,-4,medium,11,11,15
+511,30,27,Blobs + equalization,3,medium,11,19,16
+512,23,26,Blobs + equalization,-3,medium,10,13,16
+513,34,30,Blobs + equalization,4,medium,12,22,18
+514,37,33,Blobs + equalization,4,medium,18,19,15
+515,44,37,Blobs + equalization,7,crowded,19,25,18
+516,31,34,Blobs + equalization,-3,medium,14,17,20
+517,28,36,Blobs + equalization,-8,crowded,13,15,23
+518,31,34,Blobs + equalization,-3,medium,16,15,18
+519,28,33,Blobs + equalization,-5,medium,14,14,19
+520,29,32,Blobs + equalization,-3,medium,11,18,21
+521,30,32,Blobs + equalization,-2,medium,11,19,21
+522,33,33,Blobs + equalization,0,medium,14,19,19
+523,37,33,Blobs + equalization,4,medium,14,23,19
+524,29,31,Blobs + equalization,-2,medium,14,15,17
+525,29,33,Blobs + equalization,-4,medium,16,13,17
+526,24,34,Blobs + equalization,-10,medium,9,15,25
+527,23,35,Blobs + equalization,-12,medium,10,13,25
+528,29,32,Blobs + equalization,-3,medium,12,17,20
+529,23,28,Blobs + equalization,-5,medium,8,15,20
+530,27,22,Blobs + equalization,5,quiet,9,18,13
+531,25,25,Blobs + equalization,0,medium,11,14,14
+532,23,26,Blobs + equalization,-3,medium,13,10,13
+533,26,25,Blobs + equalization,1,medium,15,11,10
+534,19,28,Blobs + equalization,-9,medium,9,10,19
+535,24,30,Blobs + equalization,-6,medium,15,9,15
+536,21,31,Blobs + equalization,-10,medium,14,7,17
+537,31,32,Blobs + equalization,-1,medium,18,13,14
+538,30,32,Blobs + equalization,-2,medium,14,16,18
+539,23,31,Blobs + equalization,-8,medium,15,8,16
+540,23,32,Blobs + equalization,-9,medium,13,10,19
+541,33,32,Blobs + equalization,1,medium,19,14,13
+542,30,32,Blobs + equalization,-2,medium,14,16,18
+543,22,28,Blobs + equalization,-6,medium,12,10,16
+544,28,26,Blobs + equalization,2,medium,10,18,16
+545,26,27,Blobs + equalization,-1,medium,11,15,16
+546,22,27,Blobs + equalization,-5,medium,11,11,16
+547,23,25,Blobs + equalization,-2,medium,12,11,13
+548,27,23,Blobs + equalization,4,quiet,14,13,9
+549,20,21,Blobs + equalization,-1,quiet,13,7,8
+550,24,23,Blobs + equalization,1,quiet,11,13,12
+551,20,23,Blobs + equalization,-3,quiet,11,9,12
+552,22,25,Blobs + equalization,-3,medium,11,11,14
+553,24,24,Blobs + equalization,0,quiet,13,11,11
+554,20,24,Blobs + equalization,-4,quiet,11,9,13
+555,20,24,Blobs + equalization,-4,quiet,13,7,11
+556,21,21,Blobs + equalization,0,quiet,10,11,11
+557,20,22,Blobs + equalization,-2,quiet,10,10,12
+558,20,21,Blobs + equalization,-1,quiet,11,9,10
+559,18,22,Blobs + equalization,-4,quiet,9,9,13
+560,14,22,Blobs + equalization,-8,quiet,7,7,15
+561,16,21,Blobs + equalization,-5,quiet,9,7,12
+562,19,20,Blobs + equalization,-1,quiet,9,10,11
+563,18,23,Blobs + equalization,-5,quiet,10,8,13
+564,18,25,Blobs + equalization,-7,medium,8,10,17
+565,22,23,Blobs + equalization,-1,quiet,9,13,14
+566,22,21,Blobs + equalization,1,quiet,8,14,13
+567,23,23,Blobs + equalization,0,quiet,14,9,9
+568,23,25,Blobs + equalization,-2,medium,10,13,15
+569,21,25,Blobs + equalization,-4,medium,13,8,12
+570,19,24,Blobs + equalization,-5,quiet,10,9,14
+571,22,21,Blobs + equalization,1,quiet,10,12,11
+572,24,21,Blobs + equalization,3,quiet,8,16,13
+573,21,22,Blobs + equalization,-1,quiet,10,11,12
+574,25,22,Blobs + equalization,3,quiet,12,13,10
+575,23,23,Blobs + equalization,0,quiet,13,10,10
+576,24,21,Blobs + equalization,3,quiet,12,12,9
+577,24,23,Blobs + equalization,1,quiet,13,11,10
+578,33,23,Blobs + equalization,10,quiet,15,18,8
+579,28,27,Blobs + equalization,1,medium,14,14,13
+580,24,29,Blobs + equalization,-5,medium,13,11,16
+581,24,27,Blobs + equalization,-3,medium,16,8,11
+582,24,28,Blobs + equalization,-4,medium,12,12,16
+583,27,28,Blobs + equalization,-1,medium,14,13,14
+584,37,30,Blobs + equalization,7,medium,14,23,16
+585,32,31,Blobs + equalization,1,medium,8,24,23
+586,20,28,Blobs + equalization,-8,medium,8,12,20
+587,31,32,Blobs + equalization,-1,medium,9,22,23
+588,27,32,Blobs + equalization,-5,medium,14,13,18
+589,22,29,Blobs + equalization,-7,medium,8,14,21
+590,26,28,Blobs + equalization,-2,medium,13,13,15
+591,24,29,Blobs + equalization,-5,medium,7,17,22
+592,27,28,Blobs + equalization,-1,medium,11,16,17
+593,25,26,Blobs + equalization,-1,medium,11,14,15
+594,30,24,Blobs + equalization,6,quiet,11,19,13
+595,27,25,Blobs + equalization,2,medium,12,15,13
+596,23,25,Blobs + equalization,-2,medium,9,14,16
+597,29,22,Blobs + equalization,7,quiet,10,19,12
+598,25,24,Blobs + equalization,1,quiet,12,13,12
+599,26,22,Blobs + equalization,4,quiet,8,18,14
+600,33,22,Blobs + equalization,11,quiet,10,23,12
+601,30,23,Blobs + equalization,7,quiet,9,21,14
+602,28,25,Blobs + equalization,3,medium,9,19,16
+603,27,27,Blobs + equalization,0,medium,13,14,14
+604,25,27,Blobs + equalization,-2,medium,10,15,17
+605,34,30,Blobs + equalization,4,medium,16,18,14
+606,33,29,Blobs + equalization,4,medium,11,22,18
+607,42,32,Blobs + equalization,10,medium,14,28,18
+608,34,36,Blobs + equalization,-2,crowded,9,25,27
+609,37,40,Blobs + equalization,-3,crowded,8,29,32
+610,36,40,Blobs + equalization,-4,crowded,13,23,27
+611,34,41,Blobs + equalization,-7,crowded,13,21,28
+612,38,42,Blobs + equalization,-4,crowded,13,25,29
+613,39,41,Blobs + equalization,-2,crowded,11,28,30
+614,44,45,Blobs + equalization,-1,crowded,11,33,34
+615,31,46,Blobs + equalization,-15,crowded,10,21,36
+616,35,46,Blobs + equalization,-11,crowded,9,26,37
+617,50,45,Blobs + equalization,5,crowded,20,30,25
+618,44,45,Blobs + equalization,-1,crowded,16,28,29
+619,53,43,Blobs + equalization,10,crowded,19,34,24
+620,50,42,Blobs + equalization,8,crowded,16,34,26
+621,30,41,Blobs + equalization,-11,crowded,11,19,30
+622,34,41,Blobs + equalization,-7,crowded,12,22,29
+623,29,42,Blobs + equalization,-13,crowded,13,16,29
+624,37,41,Blobs + equalization,-4,crowded,9,28,32
+625,40,42,Blobs + equalization,-2,crowded,12,28,30
+626,48,42,Blobs + equalization,6,crowded,16,32,26
+627,40,42,Blobs + equalization,-2,crowded,17,23,25
+628,39,41,Blobs + equalization,-2,crowded,16,23,25
+629,25,36,Blobs + equalization,-11,crowded,13,12,23
+630,30,32,Blobs + equalization,-2,medium,15,15,17
+631,36,31,Blobs + equalization,5,medium,15,21,16
+632,36,35,Blobs + equalization,1,medium,19,17,16
+633,35,38,Blobs + equalization,-3,crowded,16,19,22
+634,37,35,Blobs + equalization,2,medium,16,21,19
+635,34,33,Blobs + equalization,1,medium,14,20,19
+636,29,30,Blobs + equalization,-1,medium,11,18,19
+637,29,32,Blobs + equalization,-3,medium,12,17,20
+638,28,34,Blobs + equalization,-6,medium,11,17,23
+639,35,38,Blobs + equalization,-3,crowded,12,23,26
+640,37,37,Blobs + equalization,0,crowded,10,27,27
+641,42,40,Blobs + equalization,2,crowded,13,29,27
+642,52,40,Blobs + equalization,12,crowded,13,39,27
+643,46,40,Blobs + equalization,6,crowded,12,34,28
+644,46,43,Blobs + equalization,3,crowded,17,29,26
+645,59,41,Blobs + equalization,18,crowded,15,44,26
+646,40,38,Blobs + equalization,2,crowded,15,25,23
+647,44,40,Blobs + equalization,4,crowded,17,27,23
+648,46,42,Blobs + equalization,4,crowded,17,29,25
+649,48,42,Blobs + equalization,6,crowded,14,34,28
+650,56,37,Blobs + equalization,19,crowded,14,42,23
+651,43,36,Blobs + equalization,7,crowded,18,25,18
+652,35,34,Blobs + equalization,1,medium,13,22,21
+653,39,33,Blobs + equalization,6,medium,15,24,18
+654,38,32,Blobs + equalization,6,medium,14,24,18
+655,39,35,Blobs + equalization,4,medium,14,25,21
+656,36,36,Blobs + equalization,0,crowded,11,25,25
+657,36,34,Blobs + equalization,2,medium,17,19,17
+658,25,29,Blobs + equalization,-4,medium,11,14,18
+659,23,31,Blobs + equalization,-8,medium,10,13,21
+660,36,31,Blobs + equalization,5,medium,11,25,20
+661,40,33,Blobs + equalization,7,medium,16,24,17
+662,31,28,Blobs + equalization,3,medium,11,20,17
+663,30,26,Blobs + equalization,4,medium,11,19,15
+664,30,25,Blobs + equalization,5,medium,12,18,13
+665,35,25,Blobs + equalization,10,medium,15,20,10
+666,30,26,Blobs + equalization,4,medium,6,24,20
+667,26,31,Blobs + equalization,-5,medium,10,16,21
+668,29,26,Blobs + equalization,3,medium,10,19,16
+669,46,30,Blobs + equalization,16,medium,14,32,16
+670,47,30,Blobs + equalization,17,medium,17,30,13
+671,50,32,Blobs + equalization,18,medium,14,36,18
+672,44,33,Blobs + equalization,11,medium,17,27,16
+673,30,32,Blobs + equalization,-2,medium,11,19,21
+674,45,34,Blobs + equalization,11,medium,16,29,18
+675,47,36,Blobs + equalization,11,crowded,15,32,21
+676,46,37,Blobs + equalization,9,crowded,18,28,19
+677,34,34,Blobs + equalization,0,medium,10,24,24
+678,31,33,Blobs + equalization,-2,medium,9,22,24
+679,31,32,Blobs + equalization,-1,medium,10,21,22
+680,30,32,Blobs + equalization,-2,medium,10,20,22
+681,33,33,Blobs + equalization,0,medium,9,24,24
+682,28,31,Blobs + equalization,-3,medium,9,19,22
+683,27,30,Blobs + equalization,-3,medium,8,19,22
+684,20,31,Blobs + equalization,-11,medium,7,13,24
+685,22,34,Blobs + equalization,-12,medium,6,16,28
+686,25,31,Blobs + equalization,-6,medium,9,16,22
+687,24,31,Blobs + equalization,-7,medium,8,16,23
+688,29,31,Blobs + equalization,-2,medium,11,18,20
+689,23,28,Blobs + equalization,-5,medium,8,15,20
+690,24,29,Blobs + equalization,-5,medium,9,15,20
+691,25,30,Blobs + equalization,-5,medium,14,11,16
+692,34,29,Blobs + equalization,5,medium,13,21,16
+693,34,28,Blobs + equalization,6,medium,12,22,16
+694,28,32,Blobs + equalization,-4,medium,11,17,21
+695,30,30,Blobs + equalization,0,medium,14,16,16
+696,30,32,Blobs + equalization,-2,medium,14,16,18
+697,43,31,Blobs + equalization,12,medium,14,29,17
+698,35,32,Blobs + equalization,3,medium,13,22,19
+699,32,32,Blobs + equalization,0,medium,12,20,20
+700,33,34,Blobs + equalization,-1,medium,13,20,21
+701,36,35,Blobs + equalization,1,medium,12,24,23
+702,32,35,Blobs + equalization,-3,medium,16,16,19
+703,32,32,Blobs + equalization,0,medium,13,19,19
+704,29,32,Blobs + equalization,-3,medium,12,17,20
+705,38,34,Blobs + equalization,4,medium,16,22,18
+706,35,35,Blobs + equalization,0,medium,14,21,21
+707,30,37,Blobs + equalization,-7,crowded,16,14,21
+708,32,37,Blobs + equalization,-5,crowded,13,19,24
+709,31,38,Blobs + equalization,-7,crowded,14,17,24
+710,31,41,Blobs + equalization,-10,crowded,11,20,30
+711,25,39,Blobs + equalization,-14,crowded,11,14,28
+712,26,35,Blobs + equalization,-9,medium,12,14,23
+713,26,38,Blobs + equalization,-12,crowded,13,13,25
+714,24,39,Blobs + equalization,-15,crowded,11,13,28
+715,30,36,Blobs + equalization,-6,crowded,9,21,27
+716,38,38,Blobs + equalization,0,crowded,12,26,26
+717,45,43,Blobs + equalization,2,crowded,14,31,29
+718,46,40,Blobs + equalization,6,crowded,17,29,23
+719,49,45,Blobs + equalization,4,crowded,20,29,25
+720,57,42,Blobs + equalization,15,crowded,23,34,19
+721,36,48,Blobs + equalization,-12,crowded,18,18,30
+722,34,46,Blobs + equalization,-12,crowded,14,20,32
+723,41,46,Blobs + equalization,-5,crowded,13,28,33
+724,51,43,Blobs + equalization,8,crowded,17,34,26
+725,58,42,Blobs + equalization,16,crowded,14,44,28
+726,54,42,Blobs + equalization,12,crowded,14,40,28
+727,52,44,Blobs + equalization,8,crowded,19,33,25
+728,53,44,Blobs + equalization,9,crowded,18,35,26
+729,48,45,Blobs + equalization,3,crowded,17,31,28
+730,38,43,Blobs + equalization,-5,crowded,21,17,22
+731,44,39,Blobs + equalization,5,crowded,11,33,28
+732,45,41,Blobs + equalization,4,crowded,11,34,30
+733,45,42,Blobs + equalization,3,crowded,14,31,28
+734,49,41,Blobs + equalization,8,crowded,16,33,25
+735,36,39,Blobs + equalization,-3,crowded,9,27,30
+736,28,39,Blobs + equalization,-11,crowded,9,19,30
+737,36,40,Blobs + equalization,-4,crowded,16,20,24
+738,33,36,Blobs + equalization,-3,crowded,11,22,25
+739,33,37,Blobs + equalization,-4,crowded,11,22,26
+740,32,38,Blobs + equalization,-6,crowded,15,17,23
+741,27,33,Blobs + equalization,-6,medium,11,16,22
+742,30,35,Blobs + equalization,-5,medium,12,18,23
+743,32,36,Blobs + equalization,-4,crowded,14,18,22
+744,28,38,Blobs + equalization,-10,crowded,13,15,25
+745,28,38,Blobs + equalization,-10,crowded,12,16,26
+746,35,40,Blobs + equalization,-5,crowded,15,20,25
+747,34,41,Blobs + equalization,-7,crowded,12,22,29
+748,40,40,Blobs + equalization,0,crowded,10,30,30
+749,42,42,Blobs + equalization,0,crowded,12,30,30
+750,41,42,Blobs + equalization,-1,crowded,9,32,33
+751,40,43,Blobs + equalization,-3,crowded,11,29,32
+752,43,42,Blobs + equalization,1,crowded,8,35,34
+753,40,41,Blobs + equalization,-1,crowded,11,29,30
+754,38,41,Blobs + equalization,-3,crowded,16,22,25
+755,35,41,Blobs + equalization,-6,crowded,8,27,33
+756,41,43,Blobs + equalization,-2,crowded,10,31,33
+757,42,44,Blobs + equalization,-2,crowded,12,30,32
+758,47,41,Blobs + equalization,6,crowded,13,34,28
+759,47,38,Blobs + equalization,9,crowded,15,32,23
+760,43,41,Blobs + equalization,2,crowded,11,32,30
+761,44,39,Blobs + equalization,5,crowded,15,29,24
+762,42,38,Blobs + equalization,4,crowded,14,28,24
+763,38,34,Blobs + equalization,4,medium,12,26,22
+764,41,32,Blobs + equalization,9,medium,13,28,19
+765,31,33,Blobs + equalization,-2,medium,15,16,18
+766,31,30,Blobs + equalization,1,medium,11,20,19
+767,24,30,Blobs + equalization,-6,medium,9,15,21
+768,31,29,Blobs + equalization,2,medium,12,19,17
+769,32,26,Blobs + equalization,6,medium,11,21,15
+770,34,26,Blobs + equalization,8,medium,13,21,13
+771,26,29,Blobs + equalization,-3,medium,11,15,18
+772,25,32,Blobs + equalization,-7,medium,14,11,18
+773,30,33,Blobs + equalization,-3,medium,11,19,22
+774,27,34,Blobs + equalization,-7,medium,15,12,19
+775,33,34,Blobs + equalization,-1,medium,13,20,21
+776,30,36,Blobs + equalization,-6,crowded,10,20,26
+777,35,36,Blobs + equalization,-1,crowded,11,24,25
+778,32,35,Blobs + equalization,-3,medium,9,23,26
+779,33,34,Blobs + equalization,-1,medium,12,21,22
+780,29,33,Blobs + equalization,-4,medium,12,17,21
+781,36,35,Blobs + equalization,1,medium,15,21,20
+782,38,36,Blobs + equalization,2,crowded,17,21,19
+783,37,36,Blobs + equalization,1,crowded,17,20,19
+784,31,33,Blobs + equalization,-2,medium,16,15,17
+785,33,27,Blobs + equalization,6,medium,12,21,15
+786,37,26,Blobs + equalization,11,medium,13,24,13
+787,32,27,Blobs + equalization,5,medium,13,19,14
+788,31,25,Blobs + equalization,6,medium,12,19,13
+789,23,23,Blobs + equalization,0,quiet,8,15,15
+790,19,22,Blobs + equalization,-3,quiet,8,11,14
+791,31,22,Blobs + equalization,9,quiet,7,24,15
+792,27,22,Blobs + equalization,5,quiet,11,16,11
+793,27,22,Blobs + equalization,5,quiet,9,18,13
+794,27,24,Blobs + equalization,3,quiet,10,17,14
+795,26,24,Blobs + equalization,2,quiet,7,19,17
+796,22,26,Blobs + equalization,-4,medium,8,14,18
+797,26,26,Blobs + equalization,0,medium,10,16,16
+798,26,26,Blobs + equalization,0,medium,11,15,15
+799,22,30,Blobs + equalization,-8,medium,11,11,19
+800,25,29,Blobs + equalization,-4,medium,11,14,18
+401,41,48,YOLO26s,-7,crowded,36,5,12
+402,47,47,YOLO26s,0,crowded,40,7,7
+403,48,46,YOLO26s,2,crowded,36,12,10
+404,44,47,YOLO26s,-3,crowded,36,8,11
+405,43,44,YOLO26s,-1,crowded,34,9,10
+406,36,43,YOLO26s,-7,crowded,31,5,12
+407,39,42,YOLO26s,-3,crowded,31,8,11
+408,42,42,YOLO26s,0,crowded,32,10,10
+409,40,37,YOLO26s,3,crowded,33,7,4
+410,38,38,YOLO26s,0,crowded,30,8,8
+411,33,33,YOLO26s,0,medium,27,6,6
+412,28,33,YOLO26s,-5,medium,20,8,13
+413,31,33,YOLO26s,-2,medium,24,7,9
+414,35,35,YOLO26s,0,medium,28,7,7
+415,36,33,YOLO26s,3,medium,28,8,5
+416,33,34,YOLO26s,-1,medium,27,6,7
+417,35,34,YOLO26s,1,medium,27,8,7
+418,33,36,YOLO26s,-3,crowded,27,6,9
+419,34,37,YOLO26s,-3,crowded,28,6,9
+420,37,32,YOLO26s,5,medium,28,9,4
+421,36,33,YOLO26s,3,medium,29,7,4
+422,39,40,YOLO26s,-1,crowded,32,7,8
+423,32,35,YOLO26s,-3,medium,27,5,8
+424,33,35,YOLO26s,-2,medium,27,6,8
+425,37,34,YOLO26s,3,medium,28,9,6
+426,32,32,YOLO26s,0,medium,25,7,7
+427,31,33,YOLO26s,-2,medium,26,5,7
+428,28,34,YOLO26s,-6,medium,22,6,12
+429,39,34,YOLO26s,5,medium,29,10,5
+430,38,31,YOLO26s,7,medium,27,11,4
+431,41,35,YOLO26s,6,medium,31,10,4
+432,36,36,YOLO26s,0,crowded,32,4,4
+433,35,35,YOLO26s,0,medium,30,5,5
+434,39,41,YOLO26s,-2,crowded,33,6,8
+435,36,43,YOLO26s,-7,crowded,32,4,11
+436,36,39,YOLO26s,-3,crowded,26,10,13
+437,40,39,YOLO26s,1,crowded,32,8,7
+438,44,43,YOLO26s,1,crowded,34,10,9
+439,40,45,YOLO26s,-5,crowded,35,5,10
+440,43,46,YOLO26s,-3,crowded,38,5,8
+441,42,48,YOLO26s,-6,crowded,34,8,14
+442,46,43,YOLO26s,3,crowded,37,9,6
+443,43,44,YOLO26s,-1,crowded,32,11,12
+444,45,43,YOLO26s,2,crowded,35,10,8
+445,47,45,YOLO26s,2,crowded,39,8,6
+446,43,48,YOLO26s,-5,crowded,36,7,12
+447,47,49,YOLO26s,-2,crowded,40,7,9
+448,48,49,YOLO26s,-1,crowded,39,9,10
+449,48,50,YOLO26s,-2,crowded,39,9,11
+450,44,46,YOLO26s,-2,crowded,37,7,9
+451,46,47,YOLO26s,-1,crowded,38,8,9
+452,46,49,YOLO26s,-3,crowded,40,6,9
+453,39,42,YOLO26s,-3,crowded,35,4,7
+454,33,35,YOLO26s,-2,medium,27,6,8
+455,34,33,YOLO26s,1,medium,26,8,7
+456,33,32,YOLO26s,1,medium,27,6,5
+457,31,31,YOLO26s,0,medium,25,6,6
+458,29,34,YOLO26s,-5,medium,21,8,13
+459,35,31,YOLO26s,4,medium,25,10,6
+460,34,34,YOLO26s,0,medium,29,5,5
+461,33,34,YOLO26s,-1,medium,26,7,8
+462,38,37,YOLO26s,1,crowded,31,7,6
+463,34,37,YOLO26s,-3,crowded,30,4,7
+464,30,31,YOLO26s,-1,medium,25,5,6
+465,32,31,YOLO26s,1,medium,25,7,6
+466,32,33,YOLO26s,-1,medium,26,6,7
+467,30,31,YOLO26s,-1,medium,24,6,7
+468,32,29,YOLO26s,3,medium,26,6,3
+469,34,32,YOLO26s,2,medium,29,5,3
+470,28,29,YOLO26s,-1,medium,22,6,7
+471,28,27,YOLO26s,1,medium,20,8,7
+472,28,28,YOLO26s,0,medium,21,7,7
+473,32,28,YOLO26s,4,medium,22,10,6
+474,31,28,YOLO26s,3,medium,24,7,4
+475,27,28,YOLO26s,-1,medium,21,6,7
+476,32,27,YOLO26s,5,medium,22,10,5
+477,23,28,YOLO26s,-5,medium,18,5,10
+478,26,27,YOLO26s,-1,medium,20,6,7
+479,30,29,YOLO26s,1,medium,22,8,7
+480,32,29,YOLO26s,3,medium,23,9,6
+481,28,30,YOLO26s,-2,medium,22,6,8
+482,32,32,YOLO26s,0,medium,23,9,9
+483,32,31,YOLO26s,1,medium,22,10,9
+484,29,30,YOLO26s,-1,medium,23,6,7
+485,27,28,YOLO26s,-1,medium,21,6,7
+486,26,28,YOLO26s,-2,medium,20,6,8
+487,25,27,YOLO26s,-2,medium,19,6,8
+488,26,26,YOLO26s,0,medium,19,7,7
+489,26,28,YOLO26s,-2,medium,20,6,8
+490,30,33,YOLO26s,-3,medium,24,6,9
+491,35,34,YOLO26s,1,medium,29,6,5
+492,35,34,YOLO26s,1,medium,27,8,7
+493,27,30,YOLO26s,-3,medium,24,3,6
+494,27,29,YOLO26s,-2,medium,24,3,5
+495,31,30,YOLO26s,1,medium,23,8,7
+496,31,33,YOLO26s,-2,medium,25,6,8
+497,26,30,YOLO26s,-4,medium,21,5,9
+498,25,27,YOLO26s,-2,medium,19,6,8
+499,28,26,YOLO26s,2,medium,20,8,6
+500,23,28,YOLO26s,-5,medium,20,3,8
+501,22,26,YOLO26s,-4,medium,17,5,9
+502,21,26,YOLO26s,-5,medium,18,3,8
+503,24,26,YOLO26s,-2,medium,17,7,9
+504,27,27,YOLO26s,0,medium,21,6,6
+505,26,28,YOLO26s,-2,medium,21,5,7
+506,22,30,YOLO26s,-8,medium,18,4,12
+507,27,30,YOLO26s,-3,medium,21,6,9
+508,25,26,YOLO26s,-1,medium,20,5,6
+509,26,29,YOLO26s,-3,medium,22,4,7
+510,26,26,YOLO26s,0,medium,19,7,7
+511,23,27,YOLO26s,-4,medium,19,4,8
+512,21,26,YOLO26s,-5,medium,18,3,8
+513,30,30,YOLO26s,0,medium,21,9,9
+514,33,33,YOLO26s,0,medium,25,8,8
+515,36,37,YOLO26s,-1,crowded,26,10,11
+516,34,34,YOLO26s,0,medium,26,8,8
+517,33,36,YOLO26s,-3,crowded,27,6,9
+518,35,34,YOLO26s,1,medium,26,9,8
+519,32,33,YOLO26s,-1,medium,21,11,12
+520,30,32,YOLO26s,-2,medium,23,7,9
+521,29,32,YOLO26s,-3,medium,24,5,8
+522,33,33,YOLO26s,0,medium,25,8,8
+523,35,33,YOLO26s,2,medium,27,8,6
+524,32,31,YOLO26s,1,medium,25,7,6
+525,31,33,YOLO26s,-2,medium,24,7,9
+526,33,34,YOLO26s,-1,medium,25,8,9
+527,31,35,YOLO26s,-4,medium,27,4,8
+528,30,32,YOLO26s,-2,medium,23,7,9
+529,23,28,YOLO26s,-5,medium,18,5,10
+530,23,22,YOLO26s,1,quiet,15,8,7
+531,21,25,YOLO26s,-4,medium,18,3,7
+532,24,26,YOLO26s,-2,medium,19,5,7
+533,25,25,YOLO26s,0,medium,19,6,6
+534,29,28,YOLO26s,1,medium,20,9,8
+535,29,30,YOLO26s,-1,medium,23,6,7
+536,31,31,YOLO26s,0,medium,24,7,7
+537,30,32,YOLO26s,-2,medium,23,7,9
+538,32,32,YOLO26s,0,medium,23,9,9
+539,34,31,YOLO26s,3,medium,25,9,6
+540,29,32,YOLO26s,-3,medium,26,3,6
+541,31,32,YOLO26s,-1,medium,26,5,6
+542,35,32,YOLO26s,3,medium,25,10,7
+543,26,28,YOLO26s,-2,medium,20,6,8
+544,30,26,YOLO26s,4,medium,20,10,6
+545,28,27,YOLO26s,1,medium,21,7,6
+546,24,27,YOLO26s,-3,medium,20,4,7
+547,28,25,YOLO26s,3,medium,18,10,7
+548,22,23,YOLO26s,-1,quiet,18,4,5
+549,20,21,YOLO26s,-1,quiet,15,5,6
+550,21,23,YOLO26s,-2,quiet,17,4,6
+551,22,23,YOLO26s,-1,quiet,18,4,5
+552,27,25,YOLO26s,2,medium,19,8,6
+553,23,24,YOLO26s,-1,quiet,16,7,8
+554,24,24,YOLO26s,0,quiet,18,6,6
+555,23,24,YOLO26s,-1,quiet,16,7,8
+556,18,21,YOLO26s,-3,quiet,13,5,8
+557,23,22,YOLO26s,1,quiet,14,9,8
+558,19,21,YOLO26s,-2,quiet,14,5,7
+559,20,22,YOLO26s,-2,quiet,17,3,5
+560,18,22,YOLO26s,-4,quiet,14,4,8
+561,21,21,YOLO26s,0,quiet,14,7,7
+562,21,20,YOLO26s,1,quiet,15,6,5
+563,21,23,YOLO26s,-2,quiet,17,4,6
+564,23,25,YOLO26s,-2,medium,18,5,7
+565,21,23,YOLO26s,-2,quiet,14,7,9
+566,21,21,YOLO26s,0,quiet,13,8,8
+567,23,23,YOLO26s,0,quiet,16,7,7
+568,24,25,YOLO26s,-1,medium,17,7,8
+569,23,25,YOLO26s,-2,medium,18,5,7
+570,23,24,YOLO26s,-1,quiet,17,6,7
+571,21,21,YOLO26s,0,quiet,15,6,6
+572,19,21,YOLO26s,-2,quiet,14,5,7
+573,19,22,YOLO26s,-3,quiet,14,5,8
+574,22,22,YOLO26s,0,quiet,14,8,8
+575,22,23,YOLO26s,-1,quiet,16,6,7
+576,18,21,YOLO26s,-3,quiet,13,5,8
+577,21,23,YOLO26s,-2,quiet,17,4,6
+578,25,23,YOLO26s,2,quiet,17,8,6
+579,25,27,YOLO26s,-2,medium,21,4,6
+580,25,29,YOLO26s,-4,medium,21,4,8
+581,25,27,YOLO26s,-2,medium,20,5,7
+582,27,28,YOLO26s,-1,medium,22,5,6
+583,24,28,YOLO26s,-4,medium,20,4,8
+584,30,30,YOLO26s,0,medium,24,6,6
+585,30,31,YOLO26s,-1,medium,24,6,7
+586,29,28,YOLO26s,1,medium,21,8,7
+587,27,32,YOLO26s,-5,medium,24,3,8
+588,30,32,YOLO26s,-2,medium,26,4,6
+589,27,29,YOLO26s,-2,medium,23,4,6
+590,29,28,YOLO26s,1,medium,21,8,7
+591,25,29,YOLO26s,-4,medium,21,4,8
+592,26,28,YOLO26s,-2,medium,20,6,8
+593,27,26,YOLO26s,1,medium,20,7,6
+594,23,24,YOLO26s,-1,quiet,16,7,8
+595,24,25,YOLO26s,-1,medium,17,7,8
+596,23,25,YOLO26s,-2,medium,18,5,7
+597,20,22,YOLO26s,-2,quiet,15,5,7
+598,21,24,YOLO26s,-3,quiet,15,6,9
+599,26,22,YOLO26s,4,quiet,16,10,6
+600,24,22,YOLO26s,2,quiet,14,10,8
+601,21,23,YOLO26s,-2,quiet,14,7,9
+602,24,25,YOLO26s,-1,medium,19,5,6
+603,27,27,YOLO26s,0,medium,20,7,7
+604,26,27,YOLO26s,-1,medium,20,6,7
+605,32,30,YOLO26s,2,medium,23,9,7
+606,31,29,YOLO26s,2,medium,22,9,7
+607,31,32,YOLO26s,-1,medium,23,8,9
+608,38,36,YOLO26s,2,crowded,29,9,7
+609,40,40,YOLO26s,0,crowded,32,8,8
+610,38,40,YOLO26s,-2,crowded,33,5,7
+611,37,41,YOLO26s,-4,crowded,30,7,11
+612,41,42,YOLO26s,-1,crowded,32,9,10
+613,40,41,YOLO26s,-1,crowded,31,9,10
+614,41,45,YOLO26s,-4,crowded,34,7,11
+615,45,46,YOLO26s,-1,crowded,36,9,10
+616,47,46,YOLO26s,1,crowded,37,10,9
+617,42,45,YOLO26s,-3,crowded,37,5,8
+618,41,45,YOLO26s,-4,crowded,35,6,10
+619,40,43,YOLO26s,-3,crowded,35,5,8
+620,44,42,YOLO26s,2,crowded,32,12,10
+621,41,41,YOLO26s,0,crowded,35,6,6
+622,38,41,YOLO26s,-3,crowded,32,6,9
+623,39,42,YOLO26s,-3,crowded,34,5,8
+624,42,41,YOLO26s,1,crowded,33,9,8
+625,39,42,YOLO26s,-3,crowded,33,6,9
+626,35,42,YOLO26s,-7,crowded,29,6,13
+627,40,42,YOLO26s,-2,crowded,31,9,11
+628,33,41,YOLO26s,-8,crowded,27,6,14
+629,31,36,YOLO26s,-5,crowded,27,4,9
+630,31,32,YOLO26s,-1,medium,24,7,8
+631,30,31,YOLO26s,-1,medium,23,7,8
+632,35,35,YOLO26s,0,medium,26,9,9
+633,38,38,YOLO26s,0,crowded,31,7,7
+634,38,35,YOLO26s,3,medium,28,10,7
+635,30,33,YOLO26s,-3,medium,24,6,9
+636,28,30,YOLO26s,-2,medium,22,6,8
+637,29,32,YOLO26s,-3,medium,22,7,10
+638,40,34,YOLO26s,6,medium,26,14,8
+639,41,38,YOLO26s,3,crowded,30,11,8
+640,39,37,YOLO26s,2,crowded,30,9,7
+641,39,40,YOLO26s,-1,crowded,33,6,7
+642,40,40,YOLO26s,0,crowded,32,8,8
+643,33,40,YOLO26s,-7,crowded,31,2,9
+644,40,43,YOLO26s,-3,crowded,35,5,8
+645,38,41,YOLO26s,-3,crowded,32,6,9
+646,39,38,YOLO26s,1,crowded,32,7,6
+647,35,40,YOLO26s,-5,crowded,32,3,8
+648,41,42,YOLO26s,-1,crowded,33,8,9
+649,42,42,YOLO26s,0,crowded,33,9,9
+650,40,37,YOLO26s,3,crowded,33,7,4
+651,43,36,YOLO26s,7,crowded,33,10,3
+652,35,34,YOLO26s,1,medium,29,6,5
+653,37,33,YOLO26s,4,medium,27,10,6
+654,33,32,YOLO26s,1,medium,26,7,6
+655,34,35,YOLO26s,-1,medium,29,5,6
+656,37,36,YOLO26s,1,crowded,31,6,5
+657,34,34,YOLO26s,0,medium,30,4,4
+658,27,29,YOLO26s,-2,medium,23,4,6
+659,36,31,YOLO26s,5,medium,26,10,5
+660,33,31,YOLO26s,2,medium,26,7,5
+661,39,33,YOLO26s,6,medium,30,9,3
+662,27,28,YOLO26s,-1,medium,24,3,4
+663,28,26,YOLO26s,2,medium,21,7,5
+664,26,25,YOLO26s,1,medium,21,5,4
+665,28,25,YOLO26s,3,medium,21,7,4
+666,28,26,YOLO26s,2,medium,23,5,3
+667,30,31,YOLO26s,-1,medium,26,4,5
+668,29,26,YOLO26s,3,medium,24,5,2
+669,31,30,YOLO26s,1,medium,25,6,5
+670,35,30,YOLO26s,5,medium,27,8,3
+671,33,32,YOLO26s,1,medium,26,7,6
+672,36,33,YOLO26s,3,medium,28,8,5
+673,35,32,YOLO26s,3,medium,28,7,4
+674,39,34,YOLO26s,5,medium,30,9,4
+675,37,36,YOLO26s,1,crowded,29,8,7
+676,38,37,YOLO26s,1,crowded,31,7,6
+677,34,34,YOLO26s,0,medium,28,6,6
+678,33,33,YOLO26s,0,medium,29,4,4
+679,34,32,YOLO26s,2,medium,28,6,4
+680,37,32,YOLO26s,5,medium,28,9,4
+681,32,33,YOLO26s,-1,medium,27,5,6
+682,35,31,YOLO26s,4,medium,25,10,6
+683,34,30,YOLO26s,4,medium,25,9,5
+684,29,31,YOLO26s,-2,medium,25,4,6
+685,30,34,YOLO26s,-4,medium,24,6,10
+686,32,31,YOLO26s,1,medium,28,4,3
+687,30,31,YOLO26s,-1,medium,26,4,5
+688,31,31,YOLO26s,0,medium,27,4,4
+689,28,28,YOLO26s,0,medium,24,4,4
+690,28,29,YOLO26s,-1,medium,24,4,5
+691,26,30,YOLO26s,-4,medium,22,4,8
+692,30,29,YOLO26s,1,medium,24,6,5
+693,30,28,YOLO26s,2,medium,24,6,4
+694,33,32,YOLO26s,1,medium,25,8,7
+695,28,30,YOLO26s,-2,medium,25,3,5
+696,33,32,YOLO26s,1,medium,27,6,5
+697,35,31,YOLO26s,4,medium,26,9,5
+698,35,32,YOLO26s,3,medium,25,10,7
+699,34,32,YOLO26s,2,medium,26,8,6
+700,35,34,YOLO26s,1,medium,29,6,5
+701,31,35,YOLO26s,-4,medium,26,5,9
+702,34,35,YOLO26s,-1,medium,28,6,7
+703,31,32,YOLO26s,-1,medium,26,5,6
+704,33,32,YOLO26s,1,medium,25,8,7
+705,36,34,YOLO26s,2,medium,27,9,7
+706,39,35,YOLO26s,4,medium,29,10,6
+707,39,37,YOLO26s,2,crowded,30,9,7
+708,41,37,YOLO26s,4,crowded,31,10,6
+709,39,38,YOLO26s,1,crowded,30,9,8
+710,37,41,YOLO26s,-4,crowded,31,6,10
+711,43,39,YOLO26s,4,crowded,32,11,7
+712,38,35,YOLO26s,3,medium,28,10,7
+713,39,38,YOLO26s,1,crowded,30,9,8
+714,40,39,YOLO26s,1,crowded,32,8,7
+715,36,36,YOLO26s,0,crowded,32,4,4
+716,35,38,YOLO26s,-3,crowded,30,5,8
+717,42,43,YOLO26s,-1,crowded,33,9,10
+718,41,40,YOLO26s,1,crowded,33,8,7
+719,40,45,YOLO26s,-5,crowded,36,4,9
+720,44,42,YOLO26s,2,crowded,35,9,7
+721,45,48,YOLO26s,-3,crowded,41,4,7
+722,45,46,YOLO26s,-1,crowded,38,7,8
+723,42,46,YOLO26s,-4,crowded,38,4,8
+724,42,43,YOLO26s,-1,crowded,37,5,6
+725,41,42,YOLO26s,-1,crowded,36,5,6
+726,47,42,YOLO26s,5,crowded,37,10,5
+727,43,44,YOLO26s,-1,crowded,37,6,7
+728,41,44,YOLO26s,-3,crowded,36,5,8
+729,45,45,YOLO26s,0,crowded,39,6,6
+730,45,43,YOLO26s,2,crowded,36,9,7
+731,42,39,YOLO26s,3,crowded,34,8,5
+732,40,41,YOLO26s,-1,crowded,32,8,9
+733,38,42,YOLO26s,-4,crowded,33,5,9
+734,36,41,YOLO26s,-5,crowded,30,6,11
+735,43,39,YOLO26s,4,crowded,32,11,7
+736,37,39,YOLO26s,-2,crowded,30,7,9
+737,39,40,YOLO26s,-1,crowded,30,9,10
+738,38,36,YOLO26s,2,crowded,29,9,7
+739,36,37,YOLO26s,-1,crowded,27,9,10
+740,36,38,YOLO26s,-2,crowded,27,9,11
+741,34,33,YOLO26s,1,medium,26,8,7
+742,32,35,YOLO26s,-3,medium,25,7,10
+743,34,36,YOLO26s,-2,crowded,26,8,10
+744,34,38,YOLO26s,-4,crowded,27,7,11
+745,33,38,YOLO26s,-5,crowded,27,6,11
+746,46,40,YOLO26s,6,crowded,33,13,7
+747,38,41,YOLO26s,-3,crowded,31,7,10
+748,43,40,YOLO26s,3,crowded,31,12,9
+749,47,42,YOLO26s,5,crowded,34,13,8
+750,42,42,YOLO26s,0,crowded,35,7,7
+751,44,43,YOLO26s,1,crowded,33,11,10
+752,41,42,YOLO26s,-1,crowded,35,6,7
+753,39,41,YOLO26s,-2,crowded,32,7,9
+754,43,41,YOLO26s,2,crowded,33,10,8
+755,40,41,YOLO26s,-1,crowded,32,8,9
+756,42,43,YOLO26s,-1,crowded,33,9,10
+757,45,44,YOLO26s,1,crowded,34,11,10
+758,39,41,YOLO26s,-2,crowded,31,8,10
+759,39,38,YOLO26s,1,crowded,28,11,10
+760,37,41,YOLO26s,-4,crowded,32,5,9
+761,40,39,YOLO26s,1,crowded,33,7,6
+762,42,38,YOLO26s,4,crowded,32,10,6
+763,36,34,YOLO26s,2,medium,25,11,9
+764,32,32,YOLO26s,0,medium,28,4,4
+765,33,33,YOLO26s,0,medium,26,7,7
+766,33,30,YOLO26s,3,medium,25,8,5
+767,33,30,YOLO26s,3,medium,24,9,6
+768,29,29,YOLO26s,0,medium,23,6,6
+769,29,26,YOLO26s,3,medium,21,8,5
+770,27,26,YOLO26s,1,medium,19,8,7
+771,30,29,YOLO26s,1,medium,24,6,5
+772,30,32,YOLO26s,-2,medium,25,5,7
+773,37,33,YOLO26s,4,medium,29,8,4
+774,35,34,YOLO26s,1,medium,27,8,7
+775,37,34,YOLO26s,3,medium,26,11,8
+776,38,36,YOLO26s,2,crowded,30,8,6
+777,35,36,YOLO26s,-1,crowded,29,6,7
+778,36,35,YOLO26s,1,medium,27,9,8
+779,36,34,YOLO26s,2,medium,29,7,5
+780,35,33,YOLO26s,2,medium,24,11,9
+781,33,35,YOLO26s,-2,medium,27,6,8
+782,32,36,YOLO26s,-4,crowded,28,4,8
+783,36,36,YOLO26s,0,crowded,28,8,8
+784,29,33,YOLO26s,-4,medium,24,5,9
+785,30,27,YOLO26s,3,medium,20,10,7
+786,23,26,YOLO26s,-3,medium,18,5,8
+787,25,27,YOLO26s,-2,medium,19,6,8
+788,22,25,YOLO26s,-3,medium,18,4,7
+789,21,23,YOLO26s,-2,quiet,16,5,7
+790,21,22,YOLO26s,-1,quiet,16,5,6
+791,21,22,YOLO26s,-1,quiet,16,5,6
+792,19,22,YOLO26s,-3,quiet,16,3,6
+793,18,22,YOLO26s,-4,quiet,16,2,6
+794,18,24,YOLO26s,-6,quiet,15,3,9
+795,22,24,YOLO26s,-2,quiet,17,5,7
+796,22,26,YOLO26s,-4,medium,17,5,9
+797,25,26,YOLO26s,-1,medium,19,6,7
+798,24,26,YOLO26s,-2,medium,19,5,7
+799,27,30,YOLO26s,-3,medium,23,4,7
+800,31,29,YOLO26s,2,medium,21,10,8

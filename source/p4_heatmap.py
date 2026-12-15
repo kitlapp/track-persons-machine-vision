@@ -1,45 +1,7 @@
-"""Perspective warp and occupancy heatmaps: ground truth vs YOLO.
-
-Steps
-1. Pick four floor points in the camera image that form a rectangle on the real
-   floor (for example corners of floor tiles or the walkway), in the order
-   top-left, top-right, bottom-right, bottom-left. They are stored in
-   ``outputs/p4_outputs/heatmap/floor_points.json``. Run with ``--pick`` to click them on
-   the median background frame.
-2. ``cv2.getPerspectiveTransform`` maps those points to a rectangle (bird's-eye
-   view); ``cv2.warpPerspective`` warps the background frame with it.
-3. True heatmap: every ground-truth head dot of every frame is warped and added
-   to a grid, then smoothed with a Gaussian.
-   YOLO heatmap: the same with YOLO's estimated head point (near the top of each
-   box). A second YOLO heatmap from the box feet (bottom-centre) is computed for
-   comparison only.
-4. The heatmaps are compared with Pearson and Spearman correlation, both on the
-   smoothed grid and on coarse cells.
-5. The same comparison is also made in the original camera image (annotated heads
-   vs YOLO head points), which needs no floor-plane assumption.
-
-Why head points: head dots are about 1.7 m above the floor, while feet are on it,
-so a floor homography moves heads further "back" than feet. Using YOLO's head
-point puts both heatmaps at the same height; the foot correlation shows how much
-that offset matters (see head_vs_foot.png).
-
-The default floor rectangle (floor_points.json) has all four corners inside the
-camera frame, so the top-down view is easy to read, but it holds only about half
-of the head dots. floor_points_wide.json covers ~95% with corners outside the
-frame; use it with ``--floor-points``.
-
-Outputs in outputs/p4_outputs/heatmap/<split>/:
-    warp_explained.png      camera image -> top-down floor -> true and YOLO heatmaps
-    heatmaps_floor_head.png true vs YOLO (heads) on the floor, and their difference
-    heatmaps_camera.png     the same comparison in the camera image
-    head_vs_foot.png        one frame: why head points and not feet
-    correlation_head.csv, correlation_foot.csv, correlation_camera.csv
-    floor_points.png, background_warped.png
+"""Perspective warp and occupancy heatmaps, ground truth vs YOLO.
 
 Run from the project root:
-
-    uv run --locked python -m source.p4_heatmap --pick          # once, to choose floor points
-    uv run --locked python -m source.p4_heatmap                 # development frames 401-800
+    uv run --locked python -m source.p4_heatmap [--pick]
 """
 
 import argparse
@@ -53,25 +15,17 @@ import pandas as pd
 from scipy.stats import pearsonr, spearmanr
 
 from source.p4_common import DATASET, OUTPUTS, frame_range, ground_truth_available, load_heads
+from source.p4_evaluate import METHODS
 
 OUTPUT = OUTPUTS / "p4_outputs" / "heatmap"
 POINTS_FILE = OUTPUT / "floor_points.json"
-YOLO_DETECTIONS = {
-    "dev": OUTPUTS / "p2_yolo_outputs" / "selected_development_detections.csv",
-    "test": OUTPUTS / "p2_yolo_outputs" / "final_test_detections.csv",
-}
+YOLO_DETECTIONS = next(m["boxes"] for m in METHODS if m["name"].startswith("YOLO"))
 
-# Size of the bird's-eye floor plan in pixels (width, height). The aspect ratio
-# should match the real rectangle chosen on the floor; set it in floor_points.json.
+# floor plan size in pixels (w, h)
 DEFAULT_FLOOR_SIZE = (400, 600)
 
 
-# ---------------------------------------------------------------------------
-# Geometry
-# ---------------------------------------------------------------------------
-
 def floor_homography(image_points, floor_size):
-    """Homography from four image points (TL, TR, BR, BL) to a floor rectangle."""
     width, height = floor_size
     source = np.asarray(image_points, dtype=np.float32).reshape(4, 2)
     target = np.float32([[0, 0], [width - 1, 0], [width - 1, height - 1], [0, height - 1]])
@@ -79,7 +33,6 @@ def floor_homography(image_points, floor_size):
 
 
 def warp_points(points, homography):
-    """Apply a homography to an (N, 2) array of image points."""
     points = np.asarray(points, dtype=np.float32).reshape(-1, 1, 2)
     if len(points) == 0:
         return np.empty((0, 2), dtype=np.float32)
@@ -87,19 +40,11 @@ def warp_points(points, homography):
 
 
 def warp_image(image, homography, floor_size):
-    """Bird's-eye view of an image."""
     return cv2.warpPerspective(image, homography, tuple(floor_size))
 
 
-# ---------------------------------------------------------------------------
-# Heatmaps
-# ---------------------------------------------------------------------------
-
 def accumulate(points, size, sigma=8.0):
-    """Count points per pixel on a (width, height) grid and smooth with a Gaussian.
-
-    Points outside the grid are ignored. Returns (smoothed, raw_counts, n_inside).
-    """
+    """Count points per pixel on a (width, height) grid and smooth with a Gaussian."""
     width, height = size
     points = np.asarray(points, dtype=float).reshape(-1, 2)
     x = np.round(points[:, 0]).astype(int)
@@ -112,14 +57,12 @@ def accumulate(points, size, sigma=8.0):
 
 
 def coarse(raw, cell=20):
-    """Sum a count grid into cell x cell blocks (drops the ragged edge)."""
     h, w = raw.shape
     h2, w2 = h - h % cell, w - w % cell
     return raw[:h2, :w2].reshape(h2 // cell, cell, w2 // cell, cell).sum(axis=(1, 3))
 
 
 def compare(a, b):
-    """Pearson and Spearman correlation between two maps of the same shape."""
     a, b = np.ravel(a), np.ravel(b)
     return {
         "pearson": float(pearsonr(a, b).statistic),
@@ -127,33 +70,31 @@ def compare(a, b):
     }
 
 
-# ---------------------------------------------------------------------------
-# Inputs
-# ---------------------------------------------------------------------------
-
 def truth_points(frames):
-    """All ground-truth head dots of the given frames, as one (N, 2) array."""
     allowed = (frames[0], frames[-1])
     return np.vstack([load_heads(f, allowed) for f in frames])
 
 
-def yolo_points(split, frames, point="foot", head_offset=0.1):
-    """YOLO detection points: box foot (bottom-centre) or estimated head (near the top)."""
-    table = pd.read_csv(YOLO_DETECTIONS[split])
+def box_points(path, frames, point="head", head_offset=0.1):
+    """Detection points from a boxes CSV: box foot (bottom-centre) or estimated head."""
+    table = pd.read_csv(path)
     table = table[table["frame"].isin(frames)]
-    if point == "foot":
-        return table[["foot_x", "foot_y"]].to_numpy(float)
     x = (table["x1"] + table["x2"]) / 2
-    y = table["y1"] + head_offset * (table["y2"] - table["y1"])
+    if point == "foot":
+        y = table["y2"]
+    else:
+        y = table["y1"] + head_offset * (table["y2"] - table["y1"])
     return np.column_stack([x, y]).astype(float)
 
 
-# Rough person size for masking people out of the background: a standing person is
-# about 0.27 * (y - horizon) pixels tall, with the horizon at y = -141.6 (fitted on
-# YOLO boxes; the horizon comes from the dataset's perspective map).
+def yolo_points(split, frames, point="foot", head_offset=0.1):
+    return box_points(YOLO_DETECTIONS[split], frames, point, head_offset)
+
+
+# approx. person height per image row, to mask people out of the background
 HORIZON_Y = -141.6
 PERSON_HEIGHT_PER_ROW = 0.27
-BACKGROUND_FRAMES = (1, 800)  # never the locked test frames
+BACKGROUND_FRAMES = (1, 800)  # no test frames
 
 
 def people_mask(heads, shape):
@@ -168,14 +109,7 @@ def people_mask(heads, shape):
 
 
 def background_image(step=4):
-    """An empty-mall picture used behind the heatmaps.
-
-    A plain median over time keeps anyone who stands still for more than half the
-    frames (the kiosk attendant left of the kiosk shows up as a ghost in the median
-    of frames 1-400). Here each frame's annotated people are masked out first, and
-    the median is taken per pixel over frames 1-800 (every ``step``-th) where that
-    pixel was not covered by a person. Used only for figures, not for any metric.
-    """
+    """An empty-mall picture used behind the heatmaps."""
     first, last = BACKGROUND_FRAMES
     numbers = list(range(first, last + 1, step))
     frames = [cv2.imread(str(DATASET / "frames" / f"seq_{n:06d}.jpg")) for n in numbers]
@@ -238,13 +172,7 @@ def pick_floor_points(image, floor_size=DEFAULT_FLOOR_SIZE):
     return clicked
 
 
-# ---------------------------------------------------------------------------
-# Figures
-# ---------------------------------------------------------------------------
-
-# Floor-level landmarks in the camera image, drawn in both views so the eye can
-# link the camera image to the top-down floor. Each is an ellipse
-# ((centre x, centre y), (full width, full height), angle) on the floor.
+# floor landmarks drawn in both views (ellipses)
 LANDMARKS = {
     "large floor circle": ((309.7, 308.4), (442.0, 139.8), -0.94),
     "planter + round bench": ((324.0, 285.0), (132.0, 70.0), 0.0),
@@ -261,7 +189,6 @@ DIFF_LABEL = "Difference: red = YOLO too many, blue = YOLO missed"
 
 
 def ellipse_points(ellipse, n=120):
-    """Points on an image ellipse ((cx, cy), (width, height), angle in degrees)."""
     (cx, cy), (w, h), angle = ellipse
     t = np.linspace(0, 2 * np.pi, n)
     a = np.radians(angle)
@@ -277,7 +204,6 @@ def _plt():
 
 
 def _grey(image):
-    """Grey version of a BGR image for a background; pure black (no data) becomes light grey."""
     grey = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).astype(float) / 255
     grey = np.where(grey == 0, 0.92, 0.25 + 0.6 * grey)
     return np.dstack([grey] * 3)
@@ -291,7 +217,6 @@ def _overlay(values, cmap, norm, strength):
 
 
 def _draw_frame(ax, corners, landmarks, label_landmarks=True):
-    """Draw the floor rectangle (red, with corner labels) and the landmarks on an axis."""
     quad = np.vstack([corners, corners[:1]])
     ax.plot(quad[:, 0], quad[:, 1], color="red", lw=1.5)
     for (x, y), label in zip(corners, CORNER_LABELS):
@@ -304,13 +229,7 @@ def _draw_frame(ax, corners, landmarks, label_landmarks=True):
 
 def plot_comparison(true_map, yolo_map, background, title, yolo_label, path,
                     crop=None, figsize=(16, 5.6), ends=None, wrap=None, marks=None):
-    """Three panels on the background: true density, YOLO density and their difference.
-
-    Both densities are divided by the peak of the true map, so the colour scale
-    reads "1 = busiest spot in the ground truth" in both panels and the
-    difference is in the same unit. A square-root colour scale keeps the quieter
-    walkway visible next to the few busy spots.
-    """
+    """Three panels on the background: true density, YOLO density and their difference."""
     plt = _plt()
     from matplotlib.colors import PowerNorm, TwoSlopeNorm
 
@@ -439,11 +358,11 @@ def plot_head_vs_foot(frame, split, homography, floor_size, image_points, path):
     table = table[table["frame"] == frame]
     yolo_head = np.column_stack([(table["x1"] + table["x2"]) / 2,
                                  table["y1"] + 0.1 * (table["y2"] - table["y1"])]).astype(float)
-    yolo_foot = table[["foot_x", "foot_y"]].to_numpy(float)
+    yolo_foot = np.column_stack([(table["x1"] + table["x2"]) / 2, table["y2"]]).astype(float)
     width, height = floor_size
     warped = warp_image(image, homography, floor_size)
 
-    # Floor panel: only the half nearest the camera, where most people of a frame are.
+    # floor panel: near half only
     top = int(height * 0.45)
     fig, axes = plt.subplots(1, 2, figsize=(15, 8), layout="constrained",
                              gridspec_kw={"width_ratios": [image.shape[1] / (image.shape[0] - 16),
@@ -491,17 +410,13 @@ def save_floor_points(background, image_points, background_warp, output):
     quad = np.int32(image_points).reshape(-1, 1, 2)
     cv2.polylines(shown, [quad], True, (0, 0, 255), 2)
     for (x, y), label in zip(image_points, CORNER_LABELS):
-        # Corners may lie outside the frame; keep their labels visible at the edge.
+        # keep corner labels inside the image
         x, y = int(np.clip(x, 5, shown.shape[1] - 30)), int(np.clip(y, 15, shown.shape[0] - 5))
         cv2.putText(shown, label, (x + 5, y - 5), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 1)
     cv2.imwrite(str(output / "floor_points.png"), shown)
     if background_warp is not None:
         cv2.imwrite(str(output / "background_warped.png"), background_warp)
 
-
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
 
 def correlation_table(true_map, yolo_map, true_raw, yolo_raw, sigma, cell):
     return pd.DataFrame([
@@ -511,11 +426,7 @@ def correlation_table(true_map, yolo_map, true_raw, yolo_raw, sigma, cell):
 
 
 def run_camera(split, frames, truth_img, output, background, sigma=6.0, cell=20):
-    """Heatmaps in the original camera image: annotated heads vs YOLO head points.
-
-    No floor plane is involved, so this comparison does not depend on the floor
-    points; YOLO's estimated head point is used because the annotations are heads.
-    """
+    """Heatmaps in the original camera image: annotated heads vs YOLO head points."""
     size = (640, 480)
     yolo_img = yolo_points(split, frames, "head")
     true_map, true_raw, true_in = accumulate(truth_img, size, sigma)
@@ -533,9 +444,59 @@ def run_camera(split, frames, truth_img, output, background, sigma=6.0, cell=20)
             f"Camera view, frames {frames[0]}-{frames[-1]}: {true_in} annotated heads vs {yolo_in} YOLO "
             f"detections  ·  Pearson {smooth['pearson']:.3f}, Spearman {smooth['spearman']:.3f}",
             POINT_LABEL["head"], output / "heatmaps_camera.png",
-            crop=(0, size[0], 16, size[1]),  # skip the black timestamp strip at the top
+            crop=(0, size[0], 16, size[1]),  # skip timestamp
             figsize=(18, 5.2))
     return results
+
+
+def run_methods_camera(split, frames, truth_img, output, background, sigma=6.0, cell=20):
+    """Camera-view heatmap of every method that exports boxes, next to the truth."""
+    size = (640, 480)
+    true_map, true_raw, true_in = accumulate(truth_img, size, sigma)
+    panels, rows = [(TRUE_LABEL + f"\n{true_in} heads", true_map)], []
+    for method in METHODS:
+        path = method["boxes"].get(split)
+        if path is None or not Path(path).is_file():
+            continue
+        points = box_points(path, frames, "head")
+        method_map, method_raw, method_in = accumulate(points, size, sigma)
+        smooth = compare(true_map, method_map)
+        cells = compare(coarse(true_raw, cell), coarse(method_raw, cell))
+        rows.append({"method": method["name"], "detections": method_in, "true_heads": true_in,
+                     "pearson": smooth["pearson"], "spearman": smooth["spearman"],
+                     f"pearson_{cell}px_cells": cells["pearson"], f"spearman_{cell}px_cells": cells["spearman"]})
+        panels.append((f"{method['name']}\n{method_in} detections · Spearman {smooth['spearman']:.2f}",
+                       method_map))
+    table = pd.DataFrame(rows)
+    table.to_csv(output / "correlation_methods_camera.csv", index=False)
+    if background is None or len(panels) < 2:
+        return table
+
+    plt = _plt()
+    from matplotlib.colors import PowerNorm
+    scale = true_map.max() or 1.0
+    top = 16  # skip timestamp
+    base = _grey(background)[top:]
+    norm = PowerNorm(gamma=0.5, vmin=0, vmax=1)
+    columns = 2
+    rows_n = int(np.ceil(len(panels) / columns))
+    fig, axes = plt.subplots(rows_n, columns, figsize=(13, 5 * rows_n), layout="constrained", squeeze=False)
+    for ax, (title, values) in zip(axes.flat, panels):
+        rel = (values / scale)[top:]
+        ax.imshow(base)
+        ax.imshow(_overlay(rel, "inferno", norm, np.sqrt(np.clip(rel, 0, 1)) * 1.6))
+        ax.set_title(title, fontsize=11)
+        ax.set_xticks([])
+        ax.set_yticks([])
+    for ax in list(axes.flat)[len(panels):]:
+        ax.axis("off")
+    bar = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap="inferno"), ax=axes, fraction=0.025, pad=0.01)
+    bar.set_label("relative density (1 = busiest true spot)")
+    fig.suptitle(f"Where people were found, camera view, frames {frames[0]}-{frames[-1]} "
+                 f"(head point of every box)", fontsize=13)
+    fig.savefig(output / "heatmaps_methods_camera.png", dpi=150)
+    plt.close(fig)
+    return table
 
 
 def run(split="dev", unlock_test=False, sigma=8.0, cell=20, output=None, points_file=None,
@@ -588,6 +549,8 @@ def run(split="dev", unlock_test=False, sigma=8.0, cell=20, output=None, points_
         save_floor_points(background, image_points, background_warp, output)
 
     camera = run_camera(split, frames, truth_img, output, background, cell=cell)
+    methods = run_methods_camera(split, frames, truth_img, output, background, cell=cell)
+    print(methods.to_string(index=False))
 
     print(pd.concat(tables, ignore_index=True).to_string(index=False))
     print(camera.to_string(index=False))

@@ -110,16 +110,40 @@ The `mall_dataset/` directory is excluded from Git using `.gitignore`.
 **IMPORTANT: The same directory structure must be maintained to ensure consistent dataset access across all project 
 components. There is no need to manually download or extract the dataset.**
 
-### 2.3 Dataset attribution and usage
+### 2.3 Dataset Reference and Acknowledgements
 
-The Mall Dataset was developed by Ke Chen, Chen Change Loy, Shaogang Gong and Tao Xiang for crowd counting and 
+The Mall Dataset was developed by Ke Chen, Chen Change Loy, Shaogang Gong and Tao Xiang for crowd counting and
 profiling research.
+
+The project team acknowledges and thanks the authors for making the dataset publicly available and supporting
+academic research in computer vision.
 
 The dataset is used for academic purposes only, following the usage restrictions defined by its creators.
 
 **Reference:**
 
-Chen, K., Loy, C. C., Gong, S., & Xiang, T. (2012). *Feature Mining for Localised Crowd Counting*. British Machine 
+Chen, K., Loy, C. C., Gong, S., & Xiang, T. (2012). *Feature Mining for Localised Crowd Counting*. British Machine
 Vision Conference (BMVC).
 
 **Official dataset source:** [Mall Dataset](https://personal.ie.cuhk.edu.hk/~ccloy/downloads_mall_dataset.html)
+
+## 3. Files
+
+### 3.1. Traditional Machine Vision Approach 1
+
+### 3.2. Traditional machine Vision Approach 2
+
+### 3.3. YOLO
+
+- `yolo_implementation.ipynb`: Implements and evaluates people detection and counting using YOLO on the Mall Dataset,
+  including model and parameter optimisation, final testing and result export.
+
+  The main outputs are stored in `outputs/yolo_outputs/`:
+
+  - `development_boxes.csv`: Bounding boxes and estimated head coordinates for the development frames.
+  - `development_counts.csv`: Actual and predicted people counts per development frame.
+  - `test_boxes.csv`: Bounding boxes and estimated head coordinates for the testing frames.
+  - `test_counts.csv`: Actual and predicted people counts per testing frame.
+  - `test_summary.csv`: Final model configuration, evaluation metrics and execution time.
+
+### 3.4. P4

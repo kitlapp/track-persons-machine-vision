@@ -1,0 +1,2 @@
+configuration_id,model,confidence_threshold,inference_image_size,frames,MAE,TP,FP,FN,precision,recall,F1,execution_time_seconds,seconds_per_frame
+76,yolo26s.pt,0.1,1600,1200,2.955,30292,9658,8388,0.7582478097622027,0.7831437435367115,0.7704947221162407,723.4489958000049,0.6028741631666708
