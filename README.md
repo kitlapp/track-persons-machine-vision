@@ -176,4 +176,8 @@ Approach 1 `dual_vertical` method is the base of the final pipeline decided for 
   - `test_counts.csv`: Actual and predicted people counts per testing frame.
   - `test_summary.csv`: Final model configuration, evaluation metrics and execution time.
 
-### 3.4. P4
+### 3.4. Evaluations
+For every counting method the same code is used to run on the same ground truth (mall_gt.mat), and count error is computed(MAE, RMSE, bias) along with detection performance (precision, recall, F1, using one common Hungarian head-in-box matcher), breaking all this down by crowd level, distance from the camera and ROI. 
+
+In addition occupancy heatmaps were made describing where each method thinks people are, both in the camera image and in a top-down floor view, obtained via a perspective warp, and compare these to the true heatmap. Run uv run --locked python -m source.evaluate_methods --split test --unlock-test (and then source.evaluation_plots and source.occupancy_heatmaps the same way); this will save results in outputs/evaluation_and_heatmaps/.
+
