@@ -140,7 +140,7 @@ Development MAE 4.75 (frames 401–800); test MAE 5.60 (frames 801–2000).
 ### source/
 | File | Description |
 |---|---|
-| `P3_Final_Pipeline.ipynb` | The final P3 pipeline with frozen parameters, run once on development and test frames; saves the box, count and summary CSVs to `outputs/p3_final_pipeline/` and shows the error by crowd level. |
+| `P3_Final_Pipeline.ipynb` | The final pipeline with frozen parameters, run once on development and test frames; saves the box, count and summary CSVs to `outputs/p3_final_pipeline/` and shows the error by crowd level. |
 | `P3_video_showing-development-frames-from-pipeline.py` | Runs the final pipeline frame by frame and makes a demo video: the frame with ROI, boxes, count and FPS on the left, the foreground mask on the right. |
 
 ### source-experiment/
