@@ -1,0 +1,3601 @@
+frame,predicted,true,method,error,crowd,TP,FP,FN
+801,29,31,dual_vertical,-2,medium,12,17,19
+802,32,33,dual_vertical,-1,medium,12,20,21
+803,42,36,dual_vertical,6,crowded,12,30,24
+804,39,36,dual_vertical,3,crowded,14,25,22
+805,38,38,dual_vertical,0,crowded,13,25,25
+806,34,38,dual_vertical,-4,crowded,12,22,26
+807,38,38,dual_vertical,0,crowded,17,21,21
+808,36,37,dual_vertical,-1,crowded,14,22,23
+809,28,37,dual_vertical,-9,crowded,11,17,26
+810,28,38,dual_vertical,-10,crowded,13,15,25
+811,28,36,dual_vertical,-8,crowded,15,13,21
+812,34,37,dual_vertical,-3,crowded,15,19,22
+813,34,41,dual_vertical,-7,crowded,20,14,21
+814,33,39,dual_vertical,-6,crowded,17,16,22
+815,32,36,dual_vertical,-4,crowded,17,15,19
+816,28,37,dual_vertical,-9,crowded,16,12,21
+817,32,33,dual_vertical,-1,medium,17,15,16
+818,30,31,dual_vertical,-1,medium,13,17,18
+819,36,33,dual_vertical,3,medium,15,21,18
+820,32,35,dual_vertical,-3,medium,15,17,20
+821,29,36,dual_vertical,-7,crowded,16,13,20
+822,26,32,dual_vertical,-6,medium,12,14,20
+823,27,30,dual_vertical,-3,medium,12,15,18
+824,30,31,dual_vertical,-1,medium,9,21,22
+825,31,32,dual_vertical,-1,medium,13,18,19
+826,26,30,dual_vertical,-4,medium,10,16,20
+827,25,29,dual_vertical,-4,medium,12,13,17
+828,31,29,dual_vertical,2,medium,12,19,17
+829,28,30,dual_vertical,-2,medium,13,15,17
+830,29,31,dual_vertical,-2,medium,14,15,17
+831,36,28,dual_vertical,8,medium,15,21,13
+832,26,26,dual_vertical,0,medium,12,14,14
+833,29,27,dual_vertical,2,medium,15,14,12
+834,33,29,dual_vertical,4,medium,14,19,15
+835,28,31,dual_vertical,-3,medium,11,17,20
+836,27,30,dual_vertical,-3,medium,14,13,16
+837,30,30,dual_vertical,0,medium,13,17,17
+838,28,32,dual_vertical,-4,medium,14,14,18
+839,30,32,dual_vertical,-2,medium,12,18,20
+840,28,33,dual_vertical,-5,medium,10,18,23
+841,30,30,dual_vertical,0,medium,10,20,20
+842,30,28,dual_vertical,2,medium,12,18,16
+843,31,29,dual_vertical,2,medium,13,18,16
+844,31,29,dual_vertical,2,medium,14,17,15
+845,33,31,dual_vertical,2,medium,12,21,19
+846,32,29,dual_vertical,3,medium,14,18,15
+847,28,29,dual_vertical,-1,medium,13,15,16
+848,32,30,dual_vertical,2,medium,15,17,15
+849,34,32,dual_vertical,2,medium,16,18,16
+850,28,29,dual_vertical,-1,medium,13,15,16
+851,32,30,dual_vertical,2,medium,13,19,17
+852,32,29,dual_vertical,3,medium,11,21,18
+853,32,32,dual_vertical,0,medium,14,18,18
+854,29,33,dual_vertical,-4,medium,12,17,21
+855,30,31,dual_vertical,-1,medium,11,19,20
+856,32,32,dual_vertical,0,medium,13,19,19
+857,36,32,dual_vertical,4,medium,12,24,20
+858,41,34,dual_vertical,7,medium,17,24,17
+859,33,34,dual_vertical,-1,medium,15,18,19
+860,31,36,dual_vertical,-5,crowded,13,18,23
+861,29,36,dual_vertical,-7,crowded,15,14,21
+862,32,34,dual_vertical,-2,medium,14,18,20
+863,29,33,dual_vertical,-4,medium,13,16,20
+864,28,29,dual_vertical,-1,medium,14,14,15
+865,27,30,dual_vertical,-3,medium,12,15,18
+866,30,32,dual_vertical,-2,medium,17,13,15
+867,30,36,dual_vertical,-6,crowded,16,14,20
+868,30,37,dual_vertical,-7,crowded,16,14,21
+869,29,35,dual_vertical,-6,medium,12,17,23
+870,26,35,dual_vertical,-9,medium,10,16,25
+871,34,36,dual_vertical,-2,crowded,12,22,24
+872,31,31,dual_vertical,0,medium,13,18,18
+873,30,30,dual_vertical,0,medium,12,18,18
+874,33,28,dual_vertical,5,medium,17,16,11
+875,30,28,dual_vertical,2,medium,13,17,15
+876,31,27,dual_vertical,4,medium,17,14,10
+877,27,26,dual_vertical,1,medium,10,17,16
+878,33,28,dual_vertical,5,medium,13,20,15
+879,33,30,dual_vertical,3,medium,15,18,15
+880,31,32,dual_vertical,-1,medium,15,16,17
+881,31,31,dual_vertical,0,medium,13,18,18
+882,30,30,dual_vertical,0,medium,16,14,14
+883,32,30,dual_vertical,2,medium,14,18,16
+884,36,31,dual_vertical,5,medium,15,21,16
+885,30,31,dual_vertical,-1,medium,15,15,16
+886,36,32,dual_vertical,4,medium,15,21,17
+887,38,32,dual_vertical,6,medium,15,23,17
+888,39,33,dual_vertical,6,medium,15,24,18
+889,30,32,dual_vertical,-2,medium,14,16,18
+890,28,35,dual_vertical,-7,medium,15,13,20
+891,32,29,dual_vertical,3,medium,13,19,16
+892,34,30,dual_vertical,4,medium,12,22,18
+893,27,33,dual_vertical,-6,medium,10,17,23
+894,40,38,dual_vertical,2,crowded,13,27,25
+895,35,36,dual_vertical,-1,crowded,16,19,20
+896,23,33,dual_vertical,-10,medium,11,12,22
+897,26,35,dual_vertical,-9,medium,12,14,23
+898,28,34,dual_vertical,-6,medium,16,12,18
+899,34,36,dual_vertical,-2,crowded,14,20,22
+900,32,39,dual_vertical,-7,crowded,13,19,26
+901,28,36,dual_vertical,-8,crowded,10,18,26
+902,27,35,dual_vertical,-8,medium,14,13,21
+903,30,35,dual_vertical,-5,medium,15,15,20
+904,30,37,dual_vertical,-7,crowded,14,16,23
+905,34,37,dual_vertical,-3,crowded,12,22,25
+906,32,44,dual_vertical,-12,crowded,14,18,30
+907,31,42,dual_vertical,-11,crowded,15,16,27
+908,32,43,dual_vertical,-11,crowded,13,19,30
+909,34,41,dual_vertical,-7,crowded,16,18,25
+910,37,42,dual_vertical,-5,crowded,18,19,24
+911,35,40,dual_vertical,-5,crowded,16,19,24
+912,33,37,dual_vertical,-4,crowded,18,15,19
+913,32,39,dual_vertical,-7,crowded,15,17,24
+914,30,38,dual_vertical,-8,crowded,17,13,21
+915,27,40,dual_vertical,-13,crowded,14,13,26
+916,32,40,dual_vertical,-8,crowded,11,21,29
+917,36,37,dual_vertical,-1,crowded,15,21,22
+918,32,34,dual_vertical,-2,medium,15,17,19
+919,30,31,dual_vertical,-1,medium,13,17,18
+920,26,33,dual_vertical,-7,medium,14,12,19
+921,28,34,dual_vertical,-6,medium,13,15,21
+922,21,33,dual_vertical,-12,medium,13,8,20
+923,27,32,dual_vertical,-5,medium,15,12,17
+924,24,32,dual_vertical,-8,medium,12,12,20
+925,22,31,dual_vertical,-9,medium,13,9,18
+926,20,24,dual_vertical,-4,quiet,9,11,15
+927,24,26,dual_vertical,-2,medium,7,17,19
+928,18,26,dual_vertical,-8,medium,9,9,17
+929,20,26,dual_vertical,-6,medium,9,11,17
+930,21,28,dual_vertical,-7,medium,13,8,15
+931,29,31,dual_vertical,-2,medium,14,15,17
+932,25,30,dual_vertical,-5,medium,15,10,15
+933,26,33,dual_vertical,-7,medium,15,11,18
+934,26,34,dual_vertical,-8,medium,17,9,17
+935,24,34,dual_vertical,-10,medium,14,10,20
+936,30,33,dual_vertical,-3,medium,16,14,17
+937,31,32,dual_vertical,-1,medium,14,17,18
+938,27,30,dual_vertical,-3,medium,14,13,16
+939,29,29,dual_vertical,0,medium,11,18,18
+940,29,29,dual_vertical,0,medium,10,19,19
+941,23,31,dual_vertical,-8,medium,11,12,20
+942,26,32,dual_vertical,-6,medium,11,15,21
+943,26,31,dual_vertical,-5,medium,14,12,17
+944,22,31,dual_vertical,-9,medium,9,13,22
+945,21,33,dual_vertical,-12,medium,7,14,26
+946,29,36,dual_vertical,-7,crowded,12,17,24
+947,28,36,dual_vertical,-8,crowded,11,17,25
+948,31,38,dual_vertical,-7,crowded,14,17,24
+949,26,35,dual_vertical,-9,medium,15,11,20
+950,30,37,dual_vertical,-7,crowded,14,16,23
+951,26,42,dual_vertical,-16,crowded,14,12,28
+952,26,44,dual_vertical,-18,crowded,13,13,31
+953,32,44,dual_vertical,-12,crowded,13,19,31
+954,29,47,dual_vertical,-18,crowded,16,13,31
+955,35,48,dual_vertical,-13,crowded,15,20,33
+956,26,43,dual_vertical,-17,crowded,12,14,31
+957,28,45,dual_vertical,-17,crowded,12,16,33
+958,33,46,dual_vertical,-13,crowded,13,20,33
+959,32,43,dual_vertical,-11,crowded,8,24,35
+960,37,42,dual_vertical,-5,crowded,13,24,29
+961,33,44,dual_vertical,-11,crowded,15,18,29
+962,29,45,dual_vertical,-16,crowded,13,16,32
+963,38,50,dual_vertical,-12,crowded,18,20,32
+964,26,53,dual_vertical,-27,crowded,15,11,38
+965,34,49,dual_vertical,-15,crowded,17,17,32
+966,30,46,dual_vertical,-16,crowded,15,15,31
+967,36,45,dual_vertical,-9,crowded,17,19,28
+968,25,45,dual_vertical,-20,crowded,13,12,32
+969,33,47,dual_vertical,-14,crowded,19,14,28
+970,29,47,dual_vertical,-18,crowded,17,12,30
+971,26,47,dual_vertical,-21,crowded,17,9,30
+972,38,44,dual_vertical,-6,crowded,18,20,26
+973,26,38,dual_vertical,-12,crowded,13,13,25
+974,25,38,dual_vertical,-13,crowded,12,13,26
+975,26,37,dual_vertical,-11,crowded,11,15,26
+976,26,36,dual_vertical,-10,crowded,12,14,24
+977,26,35,dual_vertical,-9,medium,13,13,22
+978,27,32,dual_vertical,-5,medium,18,9,14
+979,25,27,dual_vertical,-2,medium,10,15,17
+980,31,29,dual_vertical,2,medium,10,21,19
+981,28,29,dual_vertical,-1,medium,14,14,15
+982,25,28,dual_vertical,-3,medium,14,11,14
+983,28,29,dual_vertical,-1,medium,13,15,16
+984,31,28,dual_vertical,3,medium,14,17,14
+985,27,28,dual_vertical,-1,medium,13,14,15
+986,29,29,dual_vertical,0,medium,13,16,16
+987,21,31,dual_vertical,-10,medium,9,12,22
+988,33,31,dual_vertical,2,medium,12,21,19
+989,26,34,dual_vertical,-8,medium,12,14,22
+990,24,35,dual_vertical,-11,medium,10,14,25
+991,28,35,dual_vertical,-7,medium,9,19,26
+992,31,35,dual_vertical,-4,medium,12,19,23
+993,35,37,dual_vertical,-2,crowded,14,21,23
+994,36,40,dual_vertical,-4,crowded,14,22,26
+995,26,40,dual_vertical,-14,crowded,11,15,29
+996,31,38,dual_vertical,-7,crowded,8,23,30
+997,33,41,dual_vertical,-8,crowded,11,22,30
+998,34,39,dual_vertical,-5,crowded,11,23,28
+999,39,36,dual_vertical,3,crowded,13,26,23
+1000,38,37,dual_vertical,1,crowded,16,22,21
+1001,31,38,dual_vertical,-7,crowded,13,18,25
+1002,29,32,dual_vertical,-3,medium,12,17,20
+1003,35,33,dual_vertical,2,medium,15,20,18
+1004,30,35,dual_vertical,-5,medium,16,14,19
+1005,31,34,dual_vertical,-3,medium,12,19,22
+1006,33,34,dual_vertical,-1,medium,14,19,20
+1007,30,32,dual_vertical,-2,medium,12,18,20
+1008,33,29,dual_vertical,4,medium,14,19,15
+1009,30,27,dual_vertical,3,medium,13,17,14
+1010,28,26,dual_vertical,2,medium,11,17,15
+1011,27,28,dual_vertical,-1,medium,13,14,15
+1012,24,27,dual_vertical,-3,medium,12,12,15
+1013,27,26,dual_vertical,1,medium,12,15,14
+1014,28,27,dual_vertical,1,medium,13,15,14
+1015,29,28,dual_vertical,1,medium,16,13,12
+1016,27,28,dual_vertical,-1,medium,13,14,15
+1017,32,28,dual_vertical,4,medium,14,18,14
+1018,29,28,dual_vertical,1,medium,16,13,12
+1019,32,29,dual_vertical,3,medium,17,15,12
+1020,33,29,dual_vertical,4,medium,17,16,12
+1021,31,30,dual_vertical,1,medium,16,15,14
+1022,29,31,dual_vertical,-2,medium,15,14,16
+1023,29,30,dual_vertical,-1,medium,16,13,14
+1024,35,31,dual_vertical,4,medium,17,18,14
+1025,27,33,dual_vertical,-6,medium,18,9,15
+1026,26,32,dual_vertical,-6,medium,16,10,16
+1027,29,36,dual_vertical,-7,crowded,16,13,20
+1028,33,36,dual_vertical,-3,crowded,16,17,20
+1029,34,37,dual_vertical,-3,crowded,16,18,21
+1030,33,38,dual_vertical,-5,crowded,15,18,23
+1031,30,34,dual_vertical,-4,medium,14,16,20
+1032,31,34,dual_vertical,-3,medium,14,17,20
+1033,24,37,dual_vertical,-13,crowded,10,14,27
+1034,33,37,dual_vertical,-4,crowded,15,18,22
+1035,36,35,dual_vertical,1,medium,14,22,21
+1036,35,36,dual_vertical,-1,crowded,16,19,20
+1037,35,35,dual_vertical,0,medium,20,15,15
+1038,27,30,dual_vertical,-3,medium,12,15,18
+1039,26,32,dual_vertical,-6,medium,10,16,22
+1040,30,32,dual_vertical,-2,medium,9,21,23
+1041,39,34,dual_vertical,5,medium,14,25,20
+1042,37,32,dual_vertical,5,medium,13,24,19
+1043,36,31,dual_vertical,5,medium,17,19,14
+1044,34,32,dual_vertical,2,medium,18,16,14
+1045,29,27,dual_vertical,2,medium,14,15,13
+1046,26,25,dual_vertical,1,medium,12,14,13
+1047,27,25,dual_vertical,2,medium,13,14,12
+1048,31,27,dual_vertical,4,medium,13,18,14
+1049,35,30,dual_vertical,5,medium,12,23,18
+1050,33,31,dual_vertical,2,medium,14,19,17
+1051,29,29,dual_vertical,0,medium,12,17,17
+1052,25,28,dual_vertical,-3,medium,11,14,17
+1053,33,29,dual_vertical,4,medium,11,22,18
+1054,27,31,dual_vertical,-4,medium,10,17,21
+1055,28,31,dual_vertical,-3,medium,12,16,19
+1056,33,32,dual_vertical,1,medium,13,20,19
+1057,33,31,dual_vertical,2,medium,12,21,19
+1058,33,31,dual_vertical,2,medium,13,20,18
+1059,29,30,dual_vertical,-1,medium,13,16,17
+1060,33,31,dual_vertical,2,medium,14,19,17
+1061,29,30,dual_vertical,-1,medium,13,16,17
+1062,34,30,dual_vertical,4,medium,11,23,19
+1063,20,24,dual_vertical,-4,quiet,6,14,18
+1064,28,26,dual_vertical,2,medium,12,16,14
+1065,26,24,dual_vertical,2,quiet,10,16,14
+1066,20,21,dual_vertical,-1,quiet,8,12,13
+1067,24,24,dual_vertical,0,quiet,11,13,13
+1068,29,26,dual_vertical,3,medium,15,14,11
+1069,30,30,dual_vertical,0,medium,14,16,16
+1070,29,33,dual_vertical,-4,medium,12,17,21
+1071,26,37,dual_vertical,-11,crowded,14,12,23
+1072,31,33,dual_vertical,-2,medium,17,14,16
+1073,29,31,dual_vertical,-2,medium,13,16,18
+1074,24,31,dual_vertical,-7,medium,10,14,21
+1075,26,30,dual_vertical,-4,medium,9,17,21
+1076,23,29,dual_vertical,-6,medium,10,13,19
+1077,31,29,dual_vertical,2,medium,11,20,18
+1078,28,34,dual_vertical,-6,medium,14,14,20
+1079,37,37,dual_vertical,0,crowded,16,21,21
+1080,35,33,dual_vertical,2,medium,20,15,13
+1081,36,33,dual_vertical,3,medium,17,19,16
+1082,38,28,dual_vertical,10,medium,18,20,10
+1083,39,29,dual_vertical,10,medium,18,21,11
+1084,38,25,dual_vertical,13,medium,17,21,8
+1085,34,27,dual_vertical,7,medium,13,21,14
+1086,27,24,dual_vertical,3,quiet,13,14,11
+1087,27,21,dual_vertical,6,quiet,12,15,9
+1088,28,20,dual_vertical,8,quiet,13,15,7
+1089,32,22,dual_vertical,10,quiet,11,21,11
+1090,31,24,dual_vertical,7,quiet,12,19,12
+1091,28,25,dual_vertical,3,medium,12,16,13
+1092,30,27,dual_vertical,3,medium,13,17,14
+1093,30,24,dual_vertical,6,quiet,11,19,13
+1094,35,26,dual_vertical,9,medium,13,22,13
+1095,39,26,dual_vertical,13,medium,17,22,9
+1096,38,26,dual_vertical,12,medium,15,23,11
+1097,33,23,dual_vertical,10,quiet,12,21,11
+1098,35,26,dual_vertical,9,medium,15,20,11
+1099,32,27,dual_vertical,5,medium,13,19,14
+1100,32,27,dual_vertical,5,medium,14,18,13
+1101,31,26,dual_vertical,5,medium,12,19,14
+1102,29,25,dual_vertical,4,medium,11,18,14
+1103,32,26,dual_vertical,6,medium,15,17,11
+1104,32,27,dual_vertical,5,medium,15,17,12
+1105,30,28,dual_vertical,2,medium,13,17,15
+1106,27,29,dual_vertical,-2,medium,12,15,17
+1107,29,28,dual_vertical,1,medium,14,15,14
+1108,30,27,dual_vertical,3,medium,9,21,18
+1109,22,25,dual_vertical,-3,medium,11,11,14
+1110,26,25,dual_vertical,1,medium,12,14,13
+1111,30,25,dual_vertical,5,medium,13,17,12
+1112,27,27,dual_vertical,0,medium,11,16,16
+1113,30,29,dual_vertical,1,medium,13,17,16
+1114,34,29,dual_vertical,5,medium,14,20,15
+1115,38,29,dual_vertical,9,medium,15,23,14
+1116,34,29,dual_vertical,5,medium,13,21,16
+1117,31,30,dual_vertical,1,medium,15,16,15
+1118,29,29,dual_vertical,0,medium,13,16,16
+1119,27,29,dual_vertical,-2,medium,11,16,18
+1120,24,31,dual_vertical,-7,medium,9,15,22
+1121,30,28,dual_vertical,2,medium,10,20,18
+1122,30,25,dual_vertical,5,medium,12,18,13
+1123,31,26,dual_vertical,5,medium,10,21,16
+1124,30,25,dual_vertical,5,medium,14,16,11
+1125,36,27,dual_vertical,9,medium,13,23,14
+1126,34,27,dual_vertical,7,medium,13,21,14
+1127,37,31,dual_vertical,6,medium,16,21,15
+1128,35,30,dual_vertical,5,medium,14,21,16
+1129,28,30,dual_vertical,-2,medium,9,19,21
+1130,31,30,dual_vertical,1,medium,11,20,19
+1131,33,25,dual_vertical,8,medium,11,22,14
+1132,26,25,dual_vertical,1,medium,9,17,16
+1133,31,23,dual_vertical,8,quiet,11,20,12
+1134,28,21,dual_vertical,7,quiet,7,21,14
+1135,34,26,dual_vertical,8,medium,13,21,13
+1136,34,27,dual_vertical,7,medium,14,20,13
+1137,34,29,dual_vertical,5,medium,16,18,13
+1138,33,28,dual_vertical,5,medium,18,15,10
+1139,38,29,dual_vertical,9,medium,15,23,14
+1140,29,29,dual_vertical,0,medium,14,15,15
+1141,31,30,dual_vertical,1,medium,12,19,18
+1142,28,33,dual_vertical,-5,medium,11,17,22
+1143,33,36,dual_vertical,-3,crowded,13,20,23
+1144,32,36,dual_vertical,-4,crowded,10,22,26
+1145,22,40,dual_vertical,-18,crowded,8,14,32
+1146,28,39,dual_vertical,-11,crowded,9,19,30
+1147,32,37,dual_vertical,-5,crowded,13,19,24
+1148,36,42,dual_vertical,-6,crowded,16,20,26
+1149,35,44,dual_vertical,-9,crowded,14,21,30
+1150,32,45,dual_vertical,-13,crowded,18,14,27
+1151,36,43,dual_vertical,-7,crowded,19,17,24
+1152,34,41,dual_vertical,-7,crowded,14,20,27
+1153,32,40,dual_vertical,-8,crowded,11,21,29
+1154,27,42,dual_vertical,-15,crowded,12,15,30
+1155,37,43,dual_vertical,-6,crowded,15,22,28
+1156,36,45,dual_vertical,-9,crowded,12,24,33
+1157,31,39,dual_vertical,-8,crowded,12,19,27
+1158,29,42,dual_vertical,-13,crowded,12,17,30
+1159,30,40,dual_vertical,-10,crowded,12,18,28
+1160,29,33,dual_vertical,-4,medium,14,15,19
+1161,31,36,dual_vertical,-5,crowded,15,16,21
+1162,32,38,dual_vertical,-6,crowded,17,15,21
+1163,39,37,dual_vertical,2,crowded,18,21,19
+1164,38,35,dual_vertical,3,medium,19,19,16
+1165,46,34,dual_vertical,12,medium,19,27,15
+1166,41,38,dual_vertical,3,crowded,16,25,22
+1167,37,36,dual_vertical,1,crowded,16,21,20
+1168,36,40,dual_vertical,-4,crowded,17,19,23
+1169,38,41,dual_vertical,-3,crowded,21,17,20
+1170,36,39,dual_vertical,-3,crowded,16,20,23
+1171,44,41,dual_vertical,3,crowded,17,27,24
+1172,37,40,dual_vertical,-3,crowded,13,24,27
+1173,36,40,dual_vertical,-4,crowded,14,22,26
+1174,38,37,dual_vertical,1,crowded,18,20,19
+1175,43,33,dual_vertical,10,medium,20,23,13
+1176,39,29,dual_vertical,10,medium,18,21,11
+1177,37,28,dual_vertical,9,medium,12,25,16
+1178,35,27,dual_vertical,8,medium,12,23,15
+1179,36,29,dual_vertical,7,medium,15,21,14
+1180,36,31,dual_vertical,5,medium,13,23,18
+1181,37,27,dual_vertical,10,medium,19,18,8
+1182,32,23,dual_vertical,9,quiet,13,19,10
+1183,30,23,dual_vertical,7,quiet,12,18,11
+1184,33,24,dual_vertical,9,quiet,12,21,12
+1185,37,27,dual_vertical,10,medium,16,21,11
+1186,36,26,dual_vertical,10,medium,16,20,10
+1187,31,27,dual_vertical,4,medium,15,16,12
+1188,32,26,dual_vertical,6,medium,14,18,12
+1189,28,27,dual_vertical,1,medium,15,13,12
+1190,33,28,dual_vertical,5,medium,16,17,12
+1191,33,29,dual_vertical,4,medium,17,16,12
+1192,33,30,dual_vertical,3,medium,20,13,10
+1193,35,31,dual_vertical,4,medium,17,18,14
+1194,36,31,dual_vertical,5,medium,17,19,14
+1195,35,30,dual_vertical,5,medium,15,20,15
+1196,32,28,dual_vertical,4,medium,12,20,16
+1197,32,28,dual_vertical,4,medium,14,18,14
+1198,27,28,dual_vertical,-1,medium,10,17,18
+1199,27,28,dual_vertical,-1,medium,13,14,15
+1200,26,27,dual_vertical,-1,medium,12,14,15
+1201,27,29,dual_vertical,-2,medium,12,15,17
+1202,31,26,dual_vertical,5,medium,15,16,11
+1203,27,30,dual_vertical,-3,medium,11,16,19
+1204,24,29,dual_vertical,-5,medium,11,13,18
+1205,27,27,dual_vertical,0,medium,12,15,15
+1206,25,29,dual_vertical,-4,medium,14,11,15
+1207,31,28,dual_vertical,3,medium,14,17,14
+1208,30,27,dual_vertical,3,medium,14,16,13
+1209,27,28,dual_vertical,-1,medium,15,12,13
+1210,29,27,dual_vertical,2,medium,15,14,12
+1211,26,32,dual_vertical,-6,medium,14,12,18
+1212,31,31,dual_vertical,0,medium,15,16,16
+1213,26,30,dual_vertical,-4,medium,15,11,15
+1214,26,28,dual_vertical,-2,medium,14,12,14
+1215,31,23,dual_vertical,8,quiet,13,18,10
+1216,30,23,dual_vertical,7,quiet,11,19,12
+1217,28,23,dual_vertical,5,quiet,16,12,7
+1218,31,23,dual_vertical,8,quiet,14,17,9
+1219,34,22,dual_vertical,12,quiet,14,20,8
+1220,37,29,dual_vertical,8,medium,17,20,12
+1221,37,32,dual_vertical,5,medium,17,20,15
+1222,34,29,dual_vertical,5,medium,15,19,14
+1223,40,34,dual_vertical,6,medium,17,23,17
+1224,30,34,dual_vertical,-4,medium,15,15,19
+1225,29,33,dual_vertical,-4,medium,14,15,19
+1226,33,34,dual_vertical,-1,medium,15,18,19
+1227,31,36,dual_vertical,-5,crowded,17,14,19
+1228,31,38,dual_vertical,-7,crowded,18,13,20
+1229,38,39,dual_vertical,-1,crowded,17,21,22
+1230,28,37,dual_vertical,-9,crowded,13,15,24
+1231,31,36,dual_vertical,-5,crowded,13,18,23
+1232,32,36,dual_vertical,-4,crowded,15,17,21
+1233,33,37,dual_vertical,-4,crowded,17,16,20
+1234,38,36,dual_vertical,2,crowded,20,18,16
+1235,30,32,dual_vertical,-2,medium,14,16,18
+1236,32,35,dual_vertical,-3,medium,17,15,18
+1237,29,33,dual_vertical,-4,medium,13,16,20
+1238,29,35,dual_vertical,-6,medium,16,13,19
+1239,25,35,dual_vertical,-10,medium,14,11,21
+1240,28,30,dual_vertical,-2,medium,10,18,20
+1241,27,29,dual_vertical,-2,medium,10,17,19
+1242,28,30,dual_vertical,-2,medium,9,19,21
+1243,26,27,dual_vertical,-1,medium,12,14,15
+1244,28,28,dual_vertical,0,medium,14,14,14
+1245,27,28,dual_vertical,-1,medium,13,14,15
+1246,22,27,dual_vertical,-5,medium,8,14,19
+1247,24,25,dual_vertical,-1,medium,8,16,17
+1248,27,24,dual_vertical,3,quiet,10,17,14
+1249,27,24,dual_vertical,3,quiet,13,14,11
+1250,23,23,dual_vertical,0,quiet,9,14,14
+1251,22,23,dual_vertical,-1,quiet,10,12,13
+1252,24,25,dual_vertical,-1,medium,14,10,11
+1253,21,26,dual_vertical,-5,medium,13,8,13
+1254,26,24,dual_vertical,2,quiet,12,14,12
+1255,20,25,dual_vertical,-5,medium,9,11,16
+1256,24,23,dual_vertical,1,quiet,8,16,15
+1257,24,24,dual_vertical,0,quiet,9,15,15
+1258,30,25,dual_vertical,5,medium,13,17,12
+1259,29,29,dual_vertical,0,medium,12,17,17
+1260,26,29,dual_vertical,-3,medium,9,17,20
+1261,31,28,dual_vertical,3,medium,11,20,17
+1262,33,30,dual_vertical,3,medium,9,24,21
+1263,24,27,dual_vertical,-3,medium,11,13,16
+1264,29,29,dual_vertical,0,medium,10,19,19
+1265,26,33,dual_vertical,-7,medium,10,16,23
+1266,24,29,dual_vertical,-5,medium,8,16,21
+1267,26,35,dual_vertical,-9,medium,13,13,22
+1268,29,37,dual_vertical,-8,crowded,17,12,20
+1269,25,37,dual_vertical,-12,crowded,10,15,27
+1270,32,34,dual_vertical,-2,medium,15,17,19
+1271,28,35,dual_vertical,-7,medium,14,14,21
+1272,27,33,dual_vertical,-6,medium,13,14,20
+1273,28,35,dual_vertical,-7,medium,14,14,21
+1274,29,34,dual_vertical,-5,medium,18,11,16
+1275,33,36,dual_vertical,-3,crowded,14,19,22
+1276,31,37,dual_vertical,-6,crowded,12,19,25
+1277,23,36,dual_vertical,-13,crowded,10,13,26
+1278,22,32,dual_vertical,-10,medium,9,13,23
+1279,27,35,dual_vertical,-8,medium,10,17,25
+1280,27,35,dual_vertical,-8,medium,11,16,24
+1281,27,34,dual_vertical,-7,medium,11,16,23
+1282,26,34,dual_vertical,-8,medium,13,13,21
+1283,32,35,dual_vertical,-3,medium,13,19,22
+1284,31,36,dual_vertical,-5,crowded,14,17,22
+1285,29,38,dual_vertical,-9,crowded,13,16,25
+1286,33,33,dual_vertical,0,medium,13,20,20
+1287,24,31,dual_vertical,-7,medium,9,15,22
+1288,26,29,dual_vertical,-3,medium,10,16,19
+1289,26,31,dual_vertical,-5,medium,10,16,21
+1290,25,30,dual_vertical,-5,medium,10,15,20
+1291,29,31,dual_vertical,-2,medium,8,21,23
+1292,29,29,dual_vertical,0,medium,11,18,18
+1293,25,28,dual_vertical,-3,medium,10,15,18
+1294,30,30,dual_vertical,0,medium,11,19,19
+1295,31,30,dual_vertical,1,medium,13,18,17
+1296,29,33,dual_vertical,-4,medium,15,14,18
+1297,30,31,dual_vertical,-1,medium,16,14,15
+1298,24,35,dual_vertical,-11,medium,14,10,21
+1299,22,34,dual_vertical,-12,medium,12,10,22
+1300,28,30,dual_vertical,-2,medium,9,19,21
+1301,24,30,dual_vertical,-6,medium,11,13,19
+1302,21,30,dual_vertical,-9,medium,11,10,19
+1303,26,27,dual_vertical,-1,medium,10,16,17
+1304,29,27,dual_vertical,2,medium,13,16,14
+1305,30,30,dual_vertical,0,medium,14,16,16
+1306,32,28,dual_vertical,4,medium,15,17,13
+1307,35,30,dual_vertical,5,medium,13,22,17
+1308,29,31,dual_vertical,-2,medium,14,15,17
+1309,26,34,dual_vertical,-8,medium,12,14,22
+1310,23,37,dual_vertical,-14,crowded,13,10,24
+1311,27,35,dual_vertical,-8,medium,13,14,22
+1312,28,35,dual_vertical,-7,medium,14,14,21
+1313,27,35,dual_vertical,-8,medium,11,16,24
+1314,37,35,dual_vertical,2,medium,16,21,19
+1315,41,34,dual_vertical,7,medium,15,26,19
+1316,37,35,dual_vertical,2,medium,16,21,19
+1317,34,34,dual_vertical,0,medium,12,22,22
+1318,29,32,dual_vertical,-3,medium,10,19,22
+1319,30,30,dual_vertical,0,medium,12,18,18
+1320,32,32,dual_vertical,0,medium,12,20,20
+1321,35,32,dual_vertical,3,medium,10,25,22
+1322,33,32,dual_vertical,1,medium,13,20,19
+1323,31,30,dual_vertical,1,medium,12,19,18
+1324,38,35,dual_vertical,3,medium,12,26,23
+1325,26,34,dual_vertical,-8,medium,8,18,26
+1326,31,35,dual_vertical,-4,medium,11,20,24
+1327,23,34,dual_vertical,-11,medium,9,14,25
+1328,28,31,dual_vertical,-3,medium,10,18,21
+1329,29,27,dual_vertical,2,medium,12,17,15
+1330,34,21,dual_vertical,13,quiet,12,22,9
+1331,30,22,dual_vertical,8,quiet,11,19,11
+1332,27,24,dual_vertical,3,quiet,10,17,14
+1333,24,23,dual_vertical,1,quiet,8,16,15
+1334,23,18,dual_vertical,5,quiet,6,17,12
+1335,20,18,dual_vertical,2,quiet,6,14,12
+1336,21,20,dual_vertical,1,quiet,7,14,13
+1337,26,20,dual_vertical,6,quiet,8,18,12
+1338,29,19,dual_vertical,10,quiet,8,21,11
+1339,28,18,dual_vertical,10,quiet,8,20,10
+1340,25,19,dual_vertical,6,quiet,9,16,10
+1341,24,21,dual_vertical,3,quiet,10,14,11
+1342,24,22,dual_vertical,2,quiet,8,16,14
+1343,20,19,dual_vertical,1,quiet,8,12,11
+1344,20,22,dual_vertical,-2,quiet,8,12,14
+1345,24,23,dual_vertical,1,quiet,10,14,13
+1346,26,22,dual_vertical,4,quiet,10,16,12
+1347,24,24,dual_vertical,0,quiet,8,16,16
+1348,26,25,dual_vertical,1,medium,9,17,16
+1349,27,24,dual_vertical,3,quiet,9,18,15
+1350,30,24,dual_vertical,6,quiet,10,20,14
+1351,44,25,dual_vertical,19,medium,17,27,8
+1352,34,26,dual_vertical,8,medium,14,20,12
+1353,31,28,dual_vertical,3,medium,12,19,16
+1354,29,28,dual_vertical,1,medium,14,15,14
+1355,36,31,dual_vertical,5,medium,18,18,13
+1356,30,31,dual_vertical,-1,medium,15,15,16
+1357,32,28,dual_vertical,4,medium,13,19,15
+1358,24,29,dual_vertical,-5,medium,11,13,18
+1359,29,29,dual_vertical,0,medium,10,19,19
+1360,24,26,dual_vertical,-2,medium,8,16,18
+1361,28,28,dual_vertical,0,medium,11,17,17
+1362,25,28,dual_vertical,-3,medium,11,14,17
+1363,29,25,dual_vertical,4,medium,14,15,11
+1364,28,25,dual_vertical,3,medium,10,18,15
+1365,35,26,dual_vertical,9,medium,10,25,16
+1366,25,24,dual_vertical,1,quiet,10,15,14
+1367,33,22,dual_vertical,11,quiet,9,24,13
+1368,27,22,dual_vertical,5,quiet,8,19,14
+1369,22,23,dual_vertical,-1,quiet,8,14,15
+1370,23,23,dual_vertical,0,quiet,10,13,13
+1371,16,19,dual_vertical,-3,quiet,6,10,13
+1372,29,19,dual_vertical,10,quiet,10,19,9
+1373,28,17,dual_vertical,11,quiet,10,18,7
+1374,28,18,dual_vertical,10,quiet,10,18,8
+1375,27,20,dual_vertical,7,quiet,10,17,10
+1376,28,20,dual_vertical,8,quiet,8,20,12
+1377,30,20,dual_vertical,10,quiet,9,21,11
+1378,35,19,dual_vertical,16,quiet,12,23,7
+1379,35,19,dual_vertical,16,quiet,10,25,9
+1380,33,22,dual_vertical,11,quiet,9,24,13
+1381,31,22,dual_vertical,9,quiet,10,21,12
+1382,36,22,dual_vertical,14,quiet,11,25,11
+1383,32,21,dual_vertical,11,quiet,12,20,9
+1384,37,25,dual_vertical,12,medium,14,23,11
+1385,35,28,dual_vertical,7,medium,11,24,17
+1386,39,30,dual_vertical,9,medium,14,25,16
+1387,37,29,dual_vertical,8,medium,12,25,17
+1388,34,26,dual_vertical,8,medium,15,19,11
+1389,40,27,dual_vertical,13,medium,15,25,12
+1390,38,27,dual_vertical,11,medium,13,25,14
+1391,31,30,dual_vertical,1,medium,11,20,19
+1392,28,27,dual_vertical,1,medium,9,19,18
+1393,31,29,dual_vertical,2,medium,11,20,18
+1394,30,26,dual_vertical,4,medium,11,19,15
+1395,35,28,dual_vertical,7,medium,12,23,16
+1396,34,27,dual_vertical,7,medium,11,23,16
+1397,27,25,dual_vertical,2,medium,10,17,15
+1398,28,23,dual_vertical,5,quiet,8,20,15
+1399,28,23,dual_vertical,5,quiet,9,19,14
+1400,34,26,dual_vertical,8,medium,11,23,15
+1401,30,27,dual_vertical,3,medium,10,20,17
+1402,26,25,dual_vertical,1,medium,7,19,18
+1403,35,29,dual_vertical,6,medium,11,24,18
+1404,28,30,dual_vertical,-2,medium,10,18,20
+1405,29,35,dual_vertical,-6,medium,10,19,25
+1406,27,36,dual_vertical,-9,crowded,9,18,27
+1407,30,37,dual_vertical,-7,crowded,8,22,29
+1408,27,37,dual_vertical,-10,crowded,9,18,28
+1409,26,35,dual_vertical,-9,medium,10,16,25
+1410,27,33,dual_vertical,-6,medium,9,18,24
+1411,26,33,dual_vertical,-7,medium,6,20,27
+1412,28,34,dual_vertical,-6,medium,9,19,25
+1413,35,31,dual_vertical,4,medium,11,24,20
+1414,36,33,dual_vertical,3,medium,9,27,24
+1415,30,34,dual_vertical,-4,medium,9,21,25
+1416,37,35,dual_vertical,2,medium,13,24,22
+1417,34,33,dual_vertical,1,medium,9,25,24
+1418,30,38,dual_vertical,-8,crowded,9,21,29
+1419,26,38,dual_vertical,-12,crowded,10,16,28
+1420,29,37,dual_vertical,-8,crowded,13,16,24
+1421,31,39,dual_vertical,-8,crowded,16,15,23
+1422,36,38,dual_vertical,-2,crowded,15,21,23
+1423,31,38,dual_vertical,-7,crowded,13,18,25
+1424,31,38,dual_vertical,-7,crowded,13,18,25
+1425,31,36,dual_vertical,-5,crowded,15,16,21
+1426,34,41,dual_vertical,-7,crowded,16,18,25
+1427,32,44,dual_vertical,-12,crowded,15,17,29
+1428,42,41,dual_vertical,1,crowded,18,24,23
+1429,37,40,dual_vertical,-3,crowded,13,24,27
+1430,38,37,dual_vertical,1,crowded,15,23,22
+1431,30,38,dual_vertical,-8,crowded,15,15,23
+1432,27,36,dual_vertical,-9,crowded,14,13,22
+1433,37,37,dual_vertical,0,crowded,14,23,23
+1434,30,35,dual_vertical,-5,medium,11,19,24
+1435,27,31,dual_vertical,-4,medium,11,16,20
+1436,32,34,dual_vertical,-2,medium,13,19,21
+1437,31,32,dual_vertical,-1,medium,14,17,18
+1438,28,35,dual_vertical,-7,medium,18,10,17
+1439,19,34,dual_vertical,-15,medium,9,10,25
+1440,31,34,dual_vertical,-3,medium,13,18,21
+1441,25,37,dual_vertical,-12,crowded,9,16,28
+1442,27,35,dual_vertical,-8,medium,12,15,23
+1443,25,30,dual_vertical,-5,medium,9,16,21
+1444,30,30,dual_vertical,0,medium,9,21,21
+1445,30,34,dual_vertical,-4,medium,12,18,22
+1446,31,33,dual_vertical,-2,medium,12,19,21
+1447,26,37,dual_vertical,-11,crowded,10,16,27
+1448,24,39,dual_vertical,-15,crowded,12,12,27
+1449,25,36,dual_vertical,-11,crowded,13,12,23
+1450,27,40,dual_vertical,-13,crowded,16,11,24
+1451,28,39,dual_vertical,-11,crowded,13,15,26
+1452,30,40,dual_vertical,-10,crowded,15,15,25
+1453,30,40,dual_vertical,-10,crowded,16,14,24
+1454,27,38,dual_vertical,-11,crowded,17,10,21
+1455,32,40,dual_vertical,-8,crowded,15,17,25
+1456,35,43,dual_vertical,-8,crowded,19,16,24
+1457,29,45,dual_vertical,-16,crowded,17,12,28
+1458,30,48,dual_vertical,-18,crowded,20,10,28
+1459,34,42,dual_vertical,-8,crowded,19,15,23
+1460,35,43,dual_vertical,-8,crowded,18,17,25
+1461,27,36,dual_vertical,-9,crowded,15,12,21
+1462,25,36,dual_vertical,-11,crowded,14,11,22
+1463,32,39,dual_vertical,-7,crowded,16,16,23
+1464,34,39,dual_vertical,-5,crowded,13,21,26
+1465,24,37,dual_vertical,-13,crowded,9,15,28
+1466,25,33,dual_vertical,-8,medium,11,14,22
+1467,26,31,dual_vertical,-5,medium,13,13,18
+1468,25,33,dual_vertical,-8,medium,14,11,19
+1469,28,34,dual_vertical,-6,medium,13,15,21
+1470,22,32,dual_vertical,-10,medium,10,12,22
+1471,24,32,dual_vertical,-8,medium,13,11,19
+1472,30,29,dual_vertical,1,medium,16,14,13
+1473,24,29,dual_vertical,-5,medium,12,12,17
+1474,29,32,dual_vertical,-3,medium,15,14,17
+1475,29,31,dual_vertical,-2,medium,14,15,17
+1476,29,29,dual_vertical,0,medium,14,15,15
+1477,22,29,dual_vertical,-7,medium,12,10,17
+1478,23,26,dual_vertical,-3,medium,11,12,15
+1479,27,28,dual_vertical,-1,medium,12,15,16
+1480,22,29,dual_vertical,-7,medium,9,13,20
+1481,27,28,dual_vertical,-1,medium,10,17,18
+1482,26,27,dual_vertical,-1,medium,15,11,12
+1483,30,31,dual_vertical,-1,medium,15,15,16
+1484,28,30,dual_vertical,-2,medium,10,18,20
+1485,28,34,dual_vertical,-6,medium,11,17,23
+1486,27,30,dual_vertical,-3,medium,9,18,21
+1487,25,37,dual_vertical,-12,crowded,12,13,25
+1488,19,37,dual_vertical,-18,crowded,9,10,28
+1489,19,35,dual_vertical,-16,medium,6,13,29
+1490,20,34,dual_vertical,-14,medium,8,12,26
+1491,30,31,dual_vertical,-1,medium,14,16,17
+1492,24,32,dual_vertical,-8,medium,14,10,18
+1493,27,35,dual_vertical,-8,medium,13,14,22
+1494,25,32,dual_vertical,-7,medium,11,14,21
+1495,25,33,dual_vertical,-8,medium,10,15,23
+1496,23,34,dual_vertical,-11,medium,13,10,21
+1497,30,37,dual_vertical,-7,crowded,17,13,20
+1498,28,39,dual_vertical,-11,crowded,16,12,23
+1499,28,40,dual_vertical,-12,crowded,13,15,27
+1500,26,45,dual_vertical,-19,crowded,12,14,33
+1501,26,45,dual_vertical,-19,crowded,12,14,33
+1502,27,45,dual_vertical,-18,crowded,12,15,33
+1503,31,47,dual_vertical,-16,crowded,15,16,32
+1504,29,47,dual_vertical,-18,crowded,12,17,35
+1505,32,47,dual_vertical,-15,crowded,16,16,31
+1506,38,44,dual_vertical,-6,crowded,18,20,26
+1507,31,41,dual_vertical,-10,crowded,15,16,26
+1508,28,38,dual_vertical,-10,crowded,15,13,23
+1509,28,43,dual_vertical,-15,crowded,15,13,28
+1510,24,43,dual_vertical,-19,crowded,13,11,30
+1511,30,42,dual_vertical,-12,crowded,12,18,30
+1512,26,41,dual_vertical,-15,crowded,14,12,27
+1513,22,39,dual_vertical,-17,crowded,12,10,27
+1514,26,39,dual_vertical,-13,crowded,14,12,25
+1515,24,37,dual_vertical,-13,crowded,11,13,26
+1516,33,37,dual_vertical,-4,crowded,10,23,27
+1517,30,34,dual_vertical,-4,medium,8,22,26
+1518,29,34,dual_vertical,-5,medium,9,20,25
+1519,26,34,dual_vertical,-8,medium,12,14,22
+1520,29,33,dual_vertical,-4,medium,13,16,20
+1521,33,33,dual_vertical,0,medium,12,21,21
+1522,25,31,dual_vertical,-6,medium,12,13,19
+1523,31,33,dual_vertical,-2,medium,14,17,19
+1524,26,30,dual_vertical,-4,medium,14,12,16
+1525,26,29,dual_vertical,-3,medium,10,16,19
+1526,25,30,dual_vertical,-5,medium,8,17,22
+1527,25,27,dual_vertical,-2,medium,8,17,19
+1528,28,27,dual_vertical,1,medium,11,17,16
+1529,33,28,dual_vertical,5,medium,10,23,18
+1530,34,28,dual_vertical,6,medium,10,24,18
+1531,27,31,dual_vertical,-4,medium,14,13,17
+1532,35,33,dual_vertical,2,medium,13,22,20
+1533,30,34,dual_vertical,-4,medium,14,16,20
+1534,32,37,dual_vertical,-5,crowded,15,17,22
+1535,37,34,dual_vertical,3,medium,14,23,20
+1536,37,39,dual_vertical,-2,crowded,15,22,24
+1537,30,34,dual_vertical,-4,medium,8,22,26
+1538,30,39,dual_vertical,-9,crowded,10,20,29
+1539,30,39,dual_vertical,-9,crowded,9,21,30
+1540,32,37,dual_vertical,-5,crowded,16,16,21
+1541,31,33,dual_vertical,-2,medium,10,21,23
+1542,26,35,dual_vertical,-9,medium,12,14,23
+1543,30,41,dual_vertical,-11,crowded,11,19,30
+1544,23,37,dual_vertical,-14,crowded,10,13,27
+1545,29,42,dual_vertical,-13,crowded,12,17,30
+1546,26,41,dual_vertical,-15,crowded,13,13,28
+1547,23,39,dual_vertical,-16,crowded,12,11,27
+1548,25,40,dual_vertical,-15,crowded,12,13,28
+1549,24,39,dual_vertical,-15,crowded,11,13,28
+1550,26,38,dual_vertical,-12,crowded,13,13,25
+1551,25,41,dual_vertical,-16,crowded,11,14,30
+1552,23,40,dual_vertical,-17,crowded,11,12,29
+1553,25,43,dual_vertical,-18,crowded,11,14,32
+1554,26,42,dual_vertical,-16,crowded,12,14,30
+1555,24,44,dual_vertical,-20,crowded,12,12,32
+1556,27,45,dual_vertical,-18,crowded,17,10,28
+1557,29,45,dual_vertical,-16,crowded,13,16,32
+1558,25,47,dual_vertical,-22,crowded,12,13,35
+1559,24,45,dual_vertical,-21,crowded,11,13,34
+1560,33,46,dual_vertical,-13,crowded,15,18,31
+1561,35,46,dual_vertical,-11,crowded,17,18,29
+1562,33,44,dual_vertical,-11,crowded,18,15,26
+1563,33,38,dual_vertical,-5,crowded,14,19,24
+1564,30,34,dual_vertical,-4,medium,13,17,21
+1565,30,33,dual_vertical,-3,medium,14,16,19
+1566,35,32,dual_vertical,3,medium,16,19,16
+1567,31,33,dual_vertical,-2,medium,13,18,20
+1568,28,32,dual_vertical,-4,medium,9,19,23
+1569,25,28,dual_vertical,-3,medium,11,14,17
+1570,21,25,dual_vertical,-4,medium,8,13,17
+1571,20,23,dual_vertical,-3,quiet,8,12,15
+1572,21,22,dual_vertical,-1,quiet,10,11,12
+1573,22,22,dual_vertical,0,quiet,12,10,10
+1574,24,23,dual_vertical,1,quiet,10,14,13
+1575,25,25,dual_vertical,0,medium,12,13,13
+1576,26,27,dual_vertical,-1,medium,12,14,15
+1577,29,26,dual_vertical,3,medium,14,15,12
+1578,30,29,dual_vertical,1,medium,11,19,18
+1579,30,28,dual_vertical,2,medium,11,19,17
+1580,26,29,dual_vertical,-3,medium,12,14,17
+1581,24,30,dual_vertical,-6,medium,11,13,19
+1582,26,30,dual_vertical,-4,medium,11,15,19
+1583,19,30,dual_vertical,-11,medium,8,11,22
+1584,17,31,dual_vertical,-14,medium,10,7,21
+1585,20,29,dual_vertical,-9,medium,9,11,20
+1586,15,32,dual_vertical,-17,medium,8,7,24
+1587,15,31,dual_vertical,-16,medium,6,9,25
+1588,20,30,dual_vertical,-10,medium,9,11,21
+1589,26,32,dual_vertical,-6,medium,16,10,16
+1590,22,32,dual_vertical,-10,medium,13,9,19
+1591,27,34,dual_vertical,-7,medium,15,12,19
+1592,24,33,dual_vertical,-9,medium,12,12,21
+1593,21,33,dual_vertical,-12,medium,11,10,22
+1594,24,32,dual_vertical,-8,medium,15,9,17
+1595,24,30,dual_vertical,-6,medium,14,10,16
+1596,22,28,dual_vertical,-6,medium,11,11,17
+1597,24,30,dual_vertical,-6,medium,12,12,18
+1598,24,36,dual_vertical,-12,crowded,14,10,22
+1599,28,35,dual_vertical,-7,medium,16,12,19
+1600,29,35,dual_vertical,-6,medium,14,15,21
+1601,31,30,dual_vertical,1,medium,14,17,16
+1602,22,29,dual_vertical,-7,medium,10,12,19
+1603,27,29,dual_vertical,-2,medium,12,15,17
+1604,27,33,dual_vertical,-6,medium,10,17,23
+1605,27,32,dual_vertical,-5,medium,14,13,18
+1606,36,34,dual_vertical,2,medium,20,16,14
+1607,32,34,dual_vertical,-2,medium,18,14,16
+1608,31,35,dual_vertical,-4,medium,17,14,18
+1609,29,31,dual_vertical,-2,medium,12,17,19
+1610,28,29,dual_vertical,-1,medium,14,14,15
+1611,27,28,dual_vertical,-1,medium,12,15,16
+1612,34,27,dual_vertical,7,medium,12,22,15
+1613,40,30,dual_vertical,10,medium,14,26,16
+1614,37,31,dual_vertical,6,medium,13,24,18
+1615,35,29,dual_vertical,6,medium,14,21,15
+1616,37,32,dual_vertical,5,medium,14,23,18
+1617,34,36,dual_vertical,-2,crowded,16,18,20
+1618,30,35,dual_vertical,-5,medium,12,18,23
+1619,30,37,dual_vertical,-7,crowded,15,15,22
+1620,25,30,dual_vertical,-5,medium,11,14,19
+1621,25,32,dual_vertical,-7,medium,9,16,23
+1622,29,33,dual_vertical,-4,medium,8,21,25
+1623,26,37,dual_vertical,-11,crowded,10,16,27
+1624,36,37,dual_vertical,-1,crowded,13,23,24
+1625,36,33,dual_vertical,3,medium,11,25,22
+1626,30,40,dual_vertical,-10,crowded,11,19,29
+1627,29,42,dual_vertical,-13,crowded,11,18,31
+1628,30,43,dual_vertical,-13,crowded,11,19,32
+1629,27,41,dual_vertical,-14,crowded,9,18,32
+1630,28,41,dual_vertical,-13,crowded,9,19,32
+1631,29,43,dual_vertical,-14,crowded,9,20,34
+1632,25,42,dual_vertical,-17,crowded,10,15,32
+1633,30,46,dual_vertical,-16,crowded,13,17,33
+1634,28,45,dual_vertical,-17,crowded,13,15,32
+1635,35,44,dual_vertical,-9,crowded,11,24,33
+1636,33,41,dual_vertical,-8,crowded,12,21,29
+1637,37,45,dual_vertical,-8,crowded,19,18,26
+1638,37,41,dual_vertical,-4,crowded,15,22,26
+1639,32,45,dual_vertical,-13,crowded,14,18,31
+1640,30,43,dual_vertical,-13,crowded,14,16,29
+1641,30,40,dual_vertical,-10,crowded,18,12,22
+1642,32,40,dual_vertical,-8,crowded,16,16,24
+1643,31,44,dual_vertical,-13,crowded,10,21,34
+1644,25,45,dual_vertical,-20,crowded,11,14,34
+1645,27,44,dual_vertical,-17,crowded,15,12,29
+1646,32,44,dual_vertical,-12,crowded,14,18,30
+1647,27,44,dual_vertical,-17,crowded,13,14,31
+1648,25,44,dual_vertical,-19,crowded,11,14,33
+1649,24,41,dual_vertical,-17,crowded,13,11,28
+1650,33,45,dual_vertical,-12,crowded,17,16,28
+1651,29,48,dual_vertical,-19,crowded,18,11,30
+1652,26,47,dual_vertical,-21,crowded,14,12,33
+1653,31,44,dual_vertical,-13,crowded,16,15,28
+1654,25,38,dual_vertical,-13,crowded,12,13,26
+1655,35,41,dual_vertical,-6,crowded,13,22,28
+1656,43,43,dual_vertical,0,crowded,16,27,27
+1657,34,39,dual_vertical,-5,crowded,19,15,20
+1658,28,40,dual_vertical,-12,crowded,13,15,27
+1659,37,38,dual_vertical,-1,crowded,11,26,27
+1660,36,34,dual_vertical,2,medium,18,18,16
+1661,30,37,dual_vertical,-7,crowded,10,20,27
+1662,32,35,dual_vertical,-3,medium,10,22,25
+1663,28,33,dual_vertical,-5,medium,11,17,22
+1664,28,36,dual_vertical,-8,crowded,12,16,24
+1665,30,36,dual_vertical,-6,crowded,14,16,22
+1666,29,34,dual_vertical,-5,medium,12,17,22
+1667,30,32,dual_vertical,-2,medium,10,20,22
+1668,26,28,dual_vertical,-2,medium,10,16,18
+1669,31,27,dual_vertical,4,medium,11,20,16
+1670,25,29,dual_vertical,-4,medium,8,17,21
+1671,30,32,dual_vertical,-2,medium,14,16,18
+1672,30,27,dual_vertical,3,medium,10,20,17
+1673,26,30,dual_vertical,-4,medium,14,12,16
+1674,27,28,dual_vertical,-1,medium,15,12,13
+1675,26,31,dual_vertical,-5,medium,13,13,18
+1676,25,28,dual_vertical,-3,medium,14,11,14
+1677,26,28,dual_vertical,-2,medium,12,14,16
+1678,24,27,dual_vertical,-3,medium,8,16,19
+1679,26,28,dual_vertical,-2,medium,11,15,17
+1680,32,29,dual_vertical,3,medium,12,20,17
+1681,26,31,dual_vertical,-5,medium,13,13,18
+1682,30,32,dual_vertical,-2,medium,12,18,20
+1683,26,30,dual_vertical,-4,medium,10,16,20
+1684,21,31,dual_vertical,-10,medium,9,12,22
+1685,26,32,dual_vertical,-6,medium,12,14,20
+1686,30,30,dual_vertical,0,medium,12,18,18
+1687,36,30,dual_vertical,6,medium,16,20,14
+1688,24,26,dual_vertical,-2,medium,9,15,17
+1689,27,26,dual_vertical,1,medium,10,17,16
+1690,23,23,dual_vertical,0,quiet,9,14,14
+1691,21,25,dual_vertical,-4,medium,10,11,15
+1692,23,27,dual_vertical,-4,medium,10,13,17
+1693,25,26,dual_vertical,-1,medium,9,16,17
+1694,26,25,dual_vertical,1,medium,8,18,17
+1695,24,24,dual_vertical,0,quiet,9,15,15
+1696,20,22,dual_vertical,-2,quiet,8,12,14
+1697,22,20,dual_vertical,2,quiet,8,14,12
+1698,28,20,dual_vertical,8,quiet,9,19,11
+1699,22,20,dual_vertical,2,quiet,6,16,14
+1700,21,21,dual_vertical,0,quiet,10,11,11
+1701,21,21,dual_vertical,0,quiet,6,15,15
+1702,23,21,dual_vertical,2,quiet,9,14,12
+1703,24,21,dual_vertical,3,quiet,9,15,12
+1704,23,22,dual_vertical,1,quiet,11,12,11
+1705,27,26,dual_vertical,1,medium,14,13,12
+1706,24,27,dual_vertical,-3,medium,13,11,14
+1707,30,30,dual_vertical,0,medium,13,17,17
+1708,34,30,dual_vertical,4,medium,14,20,16
+1709,30,34,dual_vertical,-4,medium,13,17,21
+1710,34,29,dual_vertical,5,medium,12,22,17
+1711,31,30,dual_vertical,1,medium,11,20,19
+1712,27,32,dual_vertical,-5,medium,12,15,20
+1713,34,29,dual_vertical,5,medium,14,20,15
+1714,31,31,dual_vertical,0,medium,13,18,18
+1715,30,36,dual_vertical,-6,crowded,14,16,22
+1716,32,35,dual_vertical,-3,medium,15,17,20
+1717,38,34,dual_vertical,4,medium,10,28,24
+1718,38,36,dual_vertical,2,crowded,12,26,24
+1719,29,37,dual_vertical,-8,crowded,9,20,28
+1720,33,33,dual_vertical,0,medium,10,23,23
+1721,32,38,dual_vertical,-6,crowded,12,20,26
+1722,33,31,dual_vertical,2,medium,12,21,19
+1723,31,27,dual_vertical,4,medium,11,20,16
+1724,28,28,dual_vertical,0,medium,10,18,18
+1725,27,27,dual_vertical,0,medium,10,17,17
+1726,30,25,dual_vertical,5,medium,7,23,18
+1727,31,27,dual_vertical,4,medium,10,21,17
+1728,34,27,dual_vertical,7,medium,9,25,18
+1729,32,32,dual_vertical,0,medium,13,19,19
+1730,33,32,dual_vertical,1,medium,10,23,22
+1731,33,31,dual_vertical,2,medium,10,23,21
+1732,27,26,dual_vertical,1,medium,8,19,18
+1733,28,26,dual_vertical,2,medium,10,18,16
+1734,23,25,dual_vertical,-2,medium,7,16,18
+1735,24,25,dual_vertical,-1,medium,9,15,16
+1736,29,28,dual_vertical,1,medium,9,20,19
+1737,21,28,dual_vertical,-7,medium,9,12,19
+1738,22,27,dual_vertical,-5,medium,7,15,20
+1739,32,30,dual_vertical,2,medium,10,22,20
+1740,32,33,dual_vertical,-1,medium,11,21,22
+1741,30,34,dual_vertical,-4,medium,11,19,23
+1742,33,31,dual_vertical,2,medium,12,21,19
+1743,37,30,dual_vertical,7,medium,14,23,16
+1744,31,36,dual_vertical,-5,crowded,10,21,26
+1745,27,34,dual_vertical,-7,medium,12,15,22
+1746,26,33,dual_vertical,-7,medium,11,15,22
+1747,30,36,dual_vertical,-6,crowded,12,18,24
+1748,30,33,dual_vertical,-3,medium,12,18,21
+1749,27,33,dual_vertical,-6,medium,12,15,21
+1750,31,29,dual_vertical,2,medium,10,21,19
+1751,32,32,dual_vertical,0,medium,18,14,14
+1752,29,31,dual_vertical,-2,medium,13,16,18
+1753,25,30,dual_vertical,-5,medium,12,13,18
+1754,26,30,dual_vertical,-4,medium,10,16,20
+1755,27,29,dual_vertical,-2,medium,11,16,18
+1756,29,33,dual_vertical,-4,medium,14,15,19
+1757,34,39,dual_vertical,-5,crowded,15,19,24
+1758,41,41,dual_vertical,0,crowded,16,25,25
+1759,42,41,dual_vertical,1,crowded,17,25,24
+1760,38,39,dual_vertical,-1,crowded,18,20,21
+1761,38,37,dual_vertical,1,crowded,15,23,22
+1762,42,38,dual_vertical,4,crowded,15,27,23
+1763,40,34,dual_vertical,6,medium,12,28,22
+1764,36,33,dual_vertical,3,medium,11,25,22
+1765,45,32,dual_vertical,13,medium,16,29,16
+1766,37,34,dual_vertical,3,medium,16,21,18
+1767,33,30,dual_vertical,3,medium,14,19,16
+1768,29,33,dual_vertical,-4,medium,9,20,24
+1769,25,35,dual_vertical,-10,medium,7,18,28
+1770,26,37,dual_vertical,-11,crowded,10,16,27
+1771,23,35,dual_vertical,-12,medium,11,12,24
+1772,29,35,dual_vertical,-6,medium,12,17,23
+1773,25,36,dual_vertical,-11,crowded,8,17,28
+1774,30,34,dual_vertical,-4,medium,9,21,25
+1775,30,33,dual_vertical,-3,medium,9,21,24
+1776,31,32,dual_vertical,-1,medium,8,23,24
+1777,29,32,dual_vertical,-3,medium,7,22,25
+1778,41,32,dual_vertical,9,medium,15,26,17
+1779,37,32,dual_vertical,5,medium,10,27,22
+1780,34,32,dual_vertical,2,medium,10,24,22
+1781,35,35,dual_vertical,0,medium,13,22,22
+1782,35,35,dual_vertical,0,medium,12,23,23
+1783,37,32,dual_vertical,5,medium,15,22,17
+1784,42,34,dual_vertical,8,medium,16,26,18
+1785,35,36,dual_vertical,-1,crowded,16,19,20
+1786,38,35,dual_vertical,3,medium,17,21,18
+1787,35,31,dual_vertical,4,medium,13,22,18
+1788,34,32,dual_vertical,2,medium,11,23,21
+1789,31,32,dual_vertical,-1,medium,9,22,23
+1790,40,31,dual_vertical,9,medium,11,29,20
+1791,34,30,dual_vertical,4,medium,10,24,20
+1792,30,32,dual_vertical,-2,medium,12,18,20
+1793,33,34,dual_vertical,-1,medium,13,20,21
+1794,31,37,dual_vertical,-6,crowded,13,18,24
+1795,42,39,dual_vertical,3,crowded,20,22,19
+1796,40,40,dual_vertical,0,crowded,17,23,23
+1797,43,37,dual_vertical,6,crowded,18,25,19
+1798,45,39,dual_vertical,6,crowded,17,28,22
+1799,38,43,dual_vertical,-5,crowded,16,22,27
+1800,32,38,dual_vertical,-6,crowded,11,21,27
+1801,33,37,dual_vertical,-4,crowded,13,20,24
+1802,32,38,dual_vertical,-6,crowded,11,21,27
+1803,38,37,dual_vertical,1,crowded,10,28,27
+1804,32,34,dual_vertical,-2,medium,12,20,22
+1805,39,37,dual_vertical,2,crowded,11,28,26
+1806,34,36,dual_vertical,-2,crowded,9,25,27
+1807,33,41,dual_vertical,-8,crowded,11,22,30
+1808,36,44,dual_vertical,-8,crowded,11,25,33
+1809,27,45,dual_vertical,-18,crowded,9,18,36
+1810,26,44,dual_vertical,-18,crowded,9,17,35
+1811,25,41,dual_vertical,-16,crowded,9,16,32
+1812,35,43,dual_vertical,-8,crowded,11,24,32
+1813,34,44,dual_vertical,-10,crowded,17,17,27
+1814,35,38,dual_vertical,-3,crowded,16,19,22
+1815,34,37,dual_vertical,-3,crowded,16,18,21
+1816,32,33,dual_vertical,-1,medium,13,19,20
+1817,28,32,dual_vertical,-4,medium,11,17,21
+1818,29,31,dual_vertical,-2,medium,9,20,22
+1819,25,31,dual_vertical,-6,medium,9,16,22
+1820,27,28,dual_vertical,-1,medium,11,16,17
+1821,28,30,dual_vertical,-2,medium,11,17,19
+1822,31,34,dual_vertical,-3,medium,15,16,19
+1823,34,36,dual_vertical,-2,crowded,14,20,22
+1824,36,33,dual_vertical,3,medium,13,23,20
+1825,32,32,dual_vertical,0,medium,12,20,20
+1826,27,32,dual_vertical,-5,medium,10,17,22
+1827,30,31,dual_vertical,-1,medium,12,18,19
+1828,29,27,dual_vertical,2,medium,12,17,15
+1829,27,29,dual_vertical,-2,medium,11,16,18
+1830,26,29,dual_vertical,-3,medium,9,17,20
+1831,32,30,dual_vertical,2,medium,16,16,14
+1832,38,35,dual_vertical,3,medium,15,23,20
+1833,34,40,dual_vertical,-6,crowded,15,19,25
+1834,33,41,dual_vertical,-8,crowded,13,20,28
+1835,39,44,dual_vertical,-5,crowded,15,24,29
+1836,38,42,dual_vertical,-4,crowded,12,26,30
+1837,36,36,dual_vertical,0,crowded,13,23,23
+1838,28,36,dual_vertical,-8,crowded,14,14,22
+1839,30,37,dual_vertical,-7,crowded,11,19,26
+1840,26,35,dual_vertical,-9,medium,10,16,25
+1841,33,37,dual_vertical,-4,crowded,10,23,27
+1842,35,41,dual_vertical,-6,crowded,14,21,27
+1843,28,40,dual_vertical,-12,crowded,10,18,30
+1844,32,40,dual_vertical,-8,crowded,13,19,27
+1845,36,42,dual_vertical,-6,crowded,16,20,26
+1846,37,40,dual_vertical,-3,crowded,13,24,27
+1847,33,41,dual_vertical,-8,crowded,15,18,26
+1848,34,45,dual_vertical,-11,crowded,17,17,28
+1849,39,42,dual_vertical,-3,crowded,14,25,28
+1850,38,39,dual_vertical,-1,crowded,19,19,20
+1851,37,36,dual_vertical,1,crowded,14,23,22
+1852,31,33,dual_vertical,-2,medium,9,22,24
+1853,31,35,dual_vertical,-4,medium,14,17,21
+1854,33,35,dual_vertical,-2,medium,13,20,22
+1855,32,39,dual_vertical,-7,crowded,11,21,28
+1856,33,36,dual_vertical,-3,crowded,14,19,22
+1857,36,33,dual_vertical,3,medium,10,26,23
+1858,33,35,dual_vertical,-2,medium,11,22,24
+1859,32,33,dual_vertical,-1,medium,13,19,20
+1860,33,33,dual_vertical,0,medium,12,21,21
+1861,36,36,dual_vertical,0,crowded,18,18,18
+1862,38,37,dual_vertical,1,crowded,13,25,24
+1863,40,35,dual_vertical,5,medium,17,23,18
+1864,40,31,dual_vertical,9,medium,11,29,20
+1865,35,30,dual_vertical,5,medium,14,21,16
+1866,38,30,dual_vertical,8,medium,15,23,15
+1867,34,26,dual_vertical,8,medium,11,23,15
+1868,31,26,dual_vertical,5,medium,8,23,18
+1869,30,26,dual_vertical,4,medium,8,22,18
+1870,30,28,dual_vertical,2,medium,13,17,15
+1871,27,30,dual_vertical,-3,medium,13,14,17
+1872,27,32,dual_vertical,-5,medium,10,17,22
+1873,24,29,dual_vertical,-5,medium,9,15,20
+1874,24,27,dual_vertical,-3,medium,11,13,16
+1875,28,27,dual_vertical,1,medium,12,16,15
+1876,29,27,dual_vertical,2,medium,13,16,14
+1877,27,27,dual_vertical,0,medium,12,15,15
+1878,26,26,dual_vertical,0,medium,10,16,16
+1879,26,30,dual_vertical,-4,medium,12,14,18
+1880,29,31,dual_vertical,-2,medium,13,16,18
+1881,32,30,dual_vertical,2,medium,9,23,21
+1882,32,30,dual_vertical,2,medium,11,21,19
+1883,26,33,dual_vertical,-7,medium,10,16,23
+1884,27,35,dual_vertical,-8,medium,11,16,24
+1885,32,32,dual_vertical,0,medium,15,17,17
+1886,27,33,dual_vertical,-6,medium,13,14,20
+1887,34,29,dual_vertical,5,medium,11,23,18
+1888,24,26,dual_vertical,-2,medium,9,15,17
+1889,27,30,dual_vertical,-3,medium,10,17,20
+1890,26,28,dual_vertical,-2,medium,9,17,19
+1891,26,29,dual_vertical,-3,medium,13,13,16
+1892,26,28,dual_vertical,-2,medium,15,11,13
+1893,26,27,dual_vertical,-1,medium,14,12,13
+1894,25,26,dual_vertical,-1,medium,11,14,15
+1895,25,29,dual_vertical,-4,medium,11,14,18
+1896,31,30,dual_vertical,1,medium,9,22,21
+1897,30,30,dual_vertical,0,medium,11,19,19
+1898,34,27,dual_vertical,7,medium,12,22,15
+1899,34,30,dual_vertical,4,medium,14,20,16
+1900,28,32,dual_vertical,-4,medium,10,18,22
+1901,34,33,dual_vertical,1,medium,14,20,19
+1902,32,34,dual_vertical,-2,medium,16,16,18
+1903,31,31,dual_vertical,0,medium,12,19,19
+1904,35,30,dual_vertical,5,medium,16,19,14
+1905,33,28,dual_vertical,5,medium,12,21,16
+1906,31,31,dual_vertical,0,medium,12,19,19
+1907,29,33,dual_vertical,-4,medium,12,17,21
+1908,35,33,dual_vertical,2,medium,12,23,21
+1909,33,29,dual_vertical,4,medium,14,19,15
+1910,33,30,dual_vertical,3,medium,15,18,15
+1911,33,29,dual_vertical,4,medium,14,19,15
+1912,31,29,dual_vertical,2,medium,13,18,16
+1913,29,35,dual_vertical,-6,medium,13,16,22
+1914,32,34,dual_vertical,-2,medium,15,17,19
+1915,33,33,dual_vertical,0,medium,14,19,19
+1916,36,31,dual_vertical,5,medium,12,24,19
+1917,28,32,dual_vertical,-4,medium,8,20,24
+1918,34,36,dual_vertical,-2,crowded,11,23,25
+1919,32,39,dual_vertical,-7,crowded,11,21,28
+1920,32,36,dual_vertical,-4,crowded,11,21,25
+1921,29,35,dual_vertical,-6,medium,9,20,26
+1922,23,28,dual_vertical,-5,medium,7,16,21
+1923,23,29,dual_vertical,-6,medium,10,13,19
+1924,22,26,dual_vertical,-4,medium,8,14,18
+1925,27,25,dual_vertical,2,medium,12,15,13
+1926,26,28,dual_vertical,-2,medium,11,15,17
+1927,28,31,dual_vertical,-3,medium,13,15,18
+1928,26,29,dual_vertical,-3,medium,8,18,21
+1929,27,29,dual_vertical,-2,medium,9,18,20
+1930,29,30,dual_vertical,-1,medium,10,19,20
+1931,25,32,dual_vertical,-7,medium,11,14,21
+1932,25,29,dual_vertical,-4,medium,9,16,20
+1933,25,30,dual_vertical,-5,medium,9,16,21
+1934,22,30,dual_vertical,-8,medium,9,13,21
+1935,32,28,dual_vertical,4,medium,9,23,19
+1936,28,26,dual_vertical,2,medium,11,17,15
+1937,25,29,dual_vertical,-4,medium,11,14,18
+1938,33,26,dual_vertical,7,medium,12,21,14
+1939,30,25,dual_vertical,5,medium,10,20,15
+1940,31,28,dual_vertical,3,medium,12,19,16
+1941,29,25,dual_vertical,4,medium,12,17,13
+1942,28,25,dual_vertical,3,medium,10,18,15
+1943,26,24,dual_vertical,2,quiet,10,16,14
+1944,32,24,dual_vertical,8,quiet,12,20,12
+1945,36,27,dual_vertical,9,medium,14,22,13
+1946,33,30,dual_vertical,3,medium,14,19,16
+1947,37,32,dual_vertical,5,medium,15,22,17
+1948,30,29,dual_vertical,1,medium,11,19,18
+1949,31,27,dual_vertical,4,medium,11,20,16
+1950,29,28,dual_vertical,1,medium,13,16,15
+1951,37,32,dual_vertical,5,medium,17,20,15
+1952,37,33,dual_vertical,4,medium,14,23,19
+1953,38,32,dual_vertical,6,medium,15,23,17
+1954,36,28,dual_vertical,8,medium,11,25,17
+1955,29,27,dual_vertical,2,medium,14,15,13
+1956,35,26,dual_vertical,9,medium,13,22,13
+1957,26,28,dual_vertical,-2,medium,13,13,15
+1958,28,26,dual_vertical,2,medium,11,17,15
+1959,32,28,dual_vertical,4,medium,14,18,14
+1960,29,28,dual_vertical,1,medium,12,17,16
+1961,33,29,dual_vertical,4,medium,12,21,17
+1962,29,30,dual_vertical,-1,medium,9,20,21
+1963,33,30,dual_vertical,3,medium,14,19,16
+1964,34,28,dual_vertical,6,medium,12,22,16
+1965,34,32,dual_vertical,2,medium,11,23,21
+1966,36,32,dual_vertical,4,medium,13,23,19
+1967,34,29,dual_vertical,5,medium,12,22,17
+1968,31,29,dual_vertical,2,medium,12,19,17
+1969,38,25,dual_vertical,13,medium,10,28,15
+1970,35,30,dual_vertical,5,medium,13,22,17
+1971,36,29,dual_vertical,7,medium,13,23,16
+1972,34,28,dual_vertical,6,medium,13,21,15
+1973,30,28,dual_vertical,2,medium,10,20,18
+1974,30,27,dual_vertical,3,medium,13,17,14
+1975,27,28,dual_vertical,-1,medium,13,14,15
+1976,24,27,dual_vertical,-3,medium,14,10,13
+1977,31,30,dual_vertical,1,medium,17,14,13
+1978,27,30,dual_vertical,-3,medium,12,15,18
+1979,31,30,dual_vertical,1,medium,10,21,20
+1980,33,30,dual_vertical,3,medium,15,18,15
+1981,30,29,dual_vertical,1,medium,11,19,18
+1982,34,34,dual_vertical,0,medium,16,18,18
+1983,35,33,dual_vertical,2,medium,14,21,19
+1984,38,35,dual_vertical,3,medium,16,22,19
+1985,36,36,dual_vertical,0,crowded,16,20,20
+1986,40,31,dual_vertical,9,medium,14,26,17
+1987,33,26,dual_vertical,7,medium,11,22,15
+1988,31,26,dual_vertical,5,medium,11,20,15
+1989,30,26,dual_vertical,4,medium,11,19,15
+1990,32,28,dual_vertical,4,medium,12,20,16
+1991,28,28,dual_vertical,0,medium,9,19,19
+1992,21,28,dual_vertical,-7,medium,6,15,22
+1993,24,28,dual_vertical,-4,medium,9,15,19
+1994,30,28,dual_vertical,2,medium,10,20,18
+1995,29,29,dual_vertical,0,medium,14,15,15
+1996,27,27,dual_vertical,0,medium,13,14,14
+1997,33,27,dual_vertical,6,medium,13,20,14
+1998,26,25,dual_vertical,1,medium,10,16,15
+1999,30,26,dual_vertical,4,medium,10,20,16
+2000,29,26,dual_vertical,3,medium,13,16,13
+801,34,31,ROI + equalization + dual_vertical,3,medium,13,21,18
+802,31,33,ROI + equalization + dual_vertical,-2,medium,12,19,21
+803,32,36,ROI + equalization + dual_vertical,-4,crowded,16,16,20
+804,36,36,ROI + equalization + dual_vertical,0,crowded,15,21,21
+805,38,38,ROI + equalization + dual_vertical,0,crowded,15,23,23
+806,30,38,ROI + equalization + dual_vertical,-8,crowded,13,17,25
+807,36,38,ROI + equalization + dual_vertical,-2,crowded,15,21,23
+808,32,37,ROI + equalization + dual_vertical,-5,crowded,13,19,24
+809,25,37,ROI + equalization + dual_vertical,-12,crowded,10,15,27
+810,30,38,ROI + equalization + dual_vertical,-8,crowded,10,20,28
+811,35,36,ROI + equalization + dual_vertical,-1,crowded,13,22,23
+812,41,37,ROI + equalization + dual_vertical,4,crowded,14,27,23
+813,42,41,ROI + equalization + dual_vertical,1,crowded,19,23,22
+814,43,39,ROI + equalization + dual_vertical,4,crowded,18,25,21
+815,33,36,ROI + equalization + dual_vertical,-3,crowded,14,19,22
+816,38,37,ROI + equalization + dual_vertical,1,crowded,14,24,23
+817,33,33,ROI + equalization + dual_vertical,0,medium,13,20,20
+818,28,31,ROI + equalization + dual_vertical,-3,medium,11,17,20
+819,37,33,ROI + equalization + dual_vertical,4,medium,16,21,17
+820,36,35,ROI + equalization + dual_vertical,1,medium,13,23,22
+821,34,36,ROI + equalization + dual_vertical,-2,crowded,17,17,19
+822,31,32,ROI + equalization + dual_vertical,-1,medium,12,19,20
+823,28,30,ROI + equalization + dual_vertical,-2,medium,12,16,18
+824,31,31,ROI + equalization + dual_vertical,0,medium,8,23,23
+825,29,32,ROI + equalization + dual_vertical,-3,medium,14,15,18
+826,29,30,ROI + equalization + dual_vertical,-1,medium,9,20,21
+827,23,29,ROI + equalization + dual_vertical,-6,medium,12,11,17
+828,31,29,ROI + equalization + dual_vertical,2,medium,12,19,17
+829,27,30,ROI + equalization + dual_vertical,-3,medium,14,13,16
+830,29,31,ROI + equalization + dual_vertical,-2,medium,14,15,17
+831,39,28,ROI + equalization + dual_vertical,11,medium,16,23,12
+832,29,26,ROI + equalization + dual_vertical,3,medium,10,19,16
+833,35,27,ROI + equalization + dual_vertical,8,medium,15,20,12
+834,25,29,ROI + equalization + dual_vertical,-4,medium,9,16,20
+835,22,31,ROI + equalization + dual_vertical,-9,medium,10,12,21
+836,28,30,ROI + equalization + dual_vertical,-2,medium,13,15,17
+837,31,30,ROI + equalization + dual_vertical,1,medium,12,19,18
+838,27,32,ROI + equalization + dual_vertical,-5,medium,12,15,20
+839,28,32,ROI + equalization + dual_vertical,-4,medium,8,20,24
+840,24,33,ROI + equalization + dual_vertical,-9,medium,9,15,24
+841,25,30,ROI + equalization + dual_vertical,-5,medium,9,16,21
+842,27,28,ROI + equalization + dual_vertical,-1,medium,10,17,18
+843,28,29,ROI + equalization + dual_vertical,-1,medium,11,17,18
+844,30,29,ROI + equalization + dual_vertical,1,medium,13,17,16
+845,33,31,ROI + equalization + dual_vertical,2,medium,14,19,17
+846,35,29,ROI + equalization + dual_vertical,6,medium,14,21,15
+847,31,29,ROI + equalization + dual_vertical,2,medium,13,18,16
+848,33,30,ROI + equalization + dual_vertical,3,medium,14,19,16
+849,43,32,ROI + equalization + dual_vertical,11,medium,17,26,15
+850,31,29,ROI + equalization + dual_vertical,2,medium,12,19,17
+851,28,30,ROI + equalization + dual_vertical,-2,medium,12,16,18
+852,29,29,ROI + equalization + dual_vertical,0,medium,12,17,17
+853,30,32,ROI + equalization + dual_vertical,-2,medium,12,18,20
+854,25,33,ROI + equalization + dual_vertical,-8,medium,11,14,22
+855,25,31,ROI + equalization + dual_vertical,-6,medium,11,14,20
+856,25,32,ROI + equalization + dual_vertical,-7,medium,10,15,22
+857,28,32,ROI + equalization + dual_vertical,-4,medium,12,16,20
+858,35,34,ROI + equalization + dual_vertical,1,medium,17,18,17
+859,31,34,ROI + equalization + dual_vertical,-3,medium,15,16,19
+860,31,36,ROI + equalization + dual_vertical,-5,crowded,13,18,23
+861,31,36,ROI + equalization + dual_vertical,-5,crowded,17,14,19
+862,28,34,ROI + equalization + dual_vertical,-6,medium,12,16,22
+863,32,33,ROI + equalization + dual_vertical,-1,medium,13,19,20
+864,20,29,ROI + equalization + dual_vertical,-9,medium,11,9,18
+865,27,30,ROI + equalization + dual_vertical,-3,medium,13,14,17
+866,27,32,ROI + equalization + dual_vertical,-5,medium,13,14,19
+867,36,36,ROI + equalization + dual_vertical,0,crowded,15,21,21
+868,29,37,ROI + equalization + dual_vertical,-8,crowded,15,14,22
+869,30,35,ROI + equalization + dual_vertical,-5,medium,13,17,22
+870,29,35,ROI + equalization + dual_vertical,-6,medium,12,17,23
+871,43,36,ROI + equalization + dual_vertical,7,crowded,14,29,22
+872,33,31,ROI + equalization + dual_vertical,2,medium,15,18,16
+873,30,30,ROI + equalization + dual_vertical,0,medium,12,18,18
+874,36,28,ROI + equalization + dual_vertical,8,medium,14,22,14
+875,30,28,ROI + equalization + dual_vertical,2,medium,9,21,19
+876,27,27,ROI + equalization + dual_vertical,0,medium,12,15,15
+877,29,26,ROI + equalization + dual_vertical,3,medium,8,21,18
+878,26,28,ROI + equalization + dual_vertical,-2,medium,8,18,20
+879,29,30,ROI + equalization + dual_vertical,-1,medium,14,15,16
+880,32,32,ROI + equalization + dual_vertical,0,medium,11,21,21
+881,34,31,ROI + equalization + dual_vertical,3,medium,11,23,20
+882,31,30,ROI + equalization + dual_vertical,1,medium,14,17,16
+883,27,30,ROI + equalization + dual_vertical,-3,medium,13,14,17
+884,33,31,ROI + equalization + dual_vertical,2,medium,14,19,17
+885,27,31,ROI + equalization + dual_vertical,-4,medium,13,14,18
+886,37,32,ROI + equalization + dual_vertical,5,medium,13,24,19
+887,44,32,ROI + equalization + dual_vertical,12,medium,14,30,18
+888,45,33,ROI + equalization + dual_vertical,12,medium,15,30,18
+889,35,32,ROI + equalization + dual_vertical,3,medium,15,20,17
+890,29,35,ROI + equalization + dual_vertical,-6,medium,16,13,19
+891,27,29,ROI + equalization + dual_vertical,-2,medium,14,13,15
+892,32,30,ROI + equalization + dual_vertical,2,medium,9,23,21
+893,25,33,ROI + equalization + dual_vertical,-8,medium,8,17,25
+894,40,38,ROI + equalization + dual_vertical,2,crowded,14,26,24
+895,33,36,ROI + equalization + dual_vertical,-3,crowded,12,21,24
+896,25,33,ROI + equalization + dual_vertical,-8,medium,9,16,24
+897,25,35,ROI + equalization + dual_vertical,-10,medium,13,12,22
+898,26,34,ROI + equalization + dual_vertical,-8,medium,14,12,20
+899,36,36,ROI + equalization + dual_vertical,0,crowded,14,22,22
+900,33,39,ROI + equalization + dual_vertical,-6,crowded,14,19,25
+901,32,36,ROI + equalization + dual_vertical,-4,crowded,12,20,24
+902,29,35,ROI + equalization + dual_vertical,-6,medium,12,17,23
+903,27,35,ROI + equalization + dual_vertical,-8,medium,13,14,22
+904,40,37,ROI + equalization + dual_vertical,3,crowded,13,27,24
+905,39,37,ROI + equalization + dual_vertical,2,crowded,13,26,24
+906,42,44,ROI + equalization + dual_vertical,-2,crowded,17,25,27
+907,47,42,ROI + equalization + dual_vertical,5,crowded,18,29,24
+908,44,43,ROI + equalization + dual_vertical,1,crowded,16,28,27
+909,55,41,ROI + equalization + dual_vertical,14,crowded,18,37,23
+910,48,42,ROI + equalization + dual_vertical,6,crowded,14,34,28
+911,45,40,ROI + equalization + dual_vertical,5,crowded,16,29,24
+912,46,37,ROI + equalization + dual_vertical,9,crowded,19,27,18
+913,46,39,ROI + equalization + dual_vertical,7,crowded,20,26,19
+914,57,38,ROI + equalization + dual_vertical,19,crowded,20,37,18
+915,53,40,ROI + equalization + dual_vertical,13,crowded,19,34,21
+916,51,40,ROI + equalization + dual_vertical,11,crowded,15,36,25
+917,36,37,ROI + equalization + dual_vertical,-1,crowded,13,23,24
+918,27,34,ROI + equalization + dual_vertical,-7,medium,12,15,22
+919,29,31,ROI + equalization + dual_vertical,-2,medium,15,14,16
+920,28,33,ROI + equalization + dual_vertical,-5,medium,16,12,17
+921,30,34,ROI + equalization + dual_vertical,-4,medium,14,16,20
+922,21,33,ROI + equalization + dual_vertical,-12,medium,11,10,22
+923,28,32,ROI + equalization + dual_vertical,-4,medium,12,16,20
+924,25,32,ROI + equalization + dual_vertical,-7,medium,12,13,20
+925,26,31,ROI + equalization + dual_vertical,-5,medium,13,13,18
+926,20,24,ROI + equalization + dual_vertical,-4,quiet,8,12,16
+927,25,26,ROI + equalization + dual_vertical,-1,medium,9,16,17
+928,20,26,ROI + equalization + dual_vertical,-6,medium,11,9,15
+929,26,26,ROI + equalization + dual_vertical,0,medium,11,15,15
+930,28,28,ROI + equalization + dual_vertical,0,medium,13,15,15
+931,27,31,ROI + equalization + dual_vertical,-4,medium,13,14,18
+932,29,30,ROI + equalization + dual_vertical,-1,medium,11,18,19
+933,39,33,ROI + equalization + dual_vertical,6,medium,17,22,16
+934,45,34,ROI + equalization + dual_vertical,11,medium,17,28,17
+935,33,34,ROI + equalization + dual_vertical,-1,medium,15,18,19
+936,29,33,ROI + equalization + dual_vertical,-4,medium,16,13,17
+937,30,32,ROI + equalization + dual_vertical,-2,medium,13,17,19
+938,28,30,ROI + equalization + dual_vertical,-2,medium,12,16,18
+939,24,29,ROI + equalization + dual_vertical,-5,medium,10,14,19
+940,27,29,ROI + equalization + dual_vertical,-2,medium,11,16,18
+941,24,31,ROI + equalization + dual_vertical,-7,medium,13,11,18
+942,28,32,ROI + equalization + dual_vertical,-4,medium,11,17,21
+943,21,31,ROI + equalization + dual_vertical,-10,medium,10,11,21
+944,15,31,ROI + equalization + dual_vertical,-16,medium,6,9,25
+945,22,33,ROI + equalization + dual_vertical,-11,medium,7,15,26
+946,27,36,ROI + equalization + dual_vertical,-9,crowded,11,16,25
+947,27,36,ROI + equalization + dual_vertical,-9,crowded,11,16,25
+948,35,38,ROI + equalization + dual_vertical,-3,crowded,15,20,23
+949,37,35,ROI + equalization + dual_vertical,2,medium,16,21,19
+950,37,37,ROI + equalization + dual_vertical,0,crowded,14,23,23
+951,42,42,ROI + equalization + dual_vertical,0,crowded,17,25,25
+952,41,44,ROI + equalization + dual_vertical,-3,crowded,15,26,29
+953,50,44,ROI + equalization + dual_vertical,6,crowded,15,35,29
+954,45,47,ROI + equalization + dual_vertical,-2,crowded,18,27,29
+955,51,48,ROI + equalization + dual_vertical,3,crowded,19,32,29
+956,52,43,ROI + equalization + dual_vertical,9,crowded,18,34,25
+957,40,45,ROI + equalization + dual_vertical,-5,crowded,11,29,34
+958,43,46,ROI + equalization + dual_vertical,-3,crowded,13,30,33
+959,44,43,ROI + equalization + dual_vertical,1,crowded,9,35,34
+960,47,42,ROI + equalization + dual_vertical,5,crowded,14,33,28
+961,43,44,ROI + equalization + dual_vertical,-1,crowded,16,27,28
+962,43,45,ROI + equalization + dual_vertical,-2,crowded,14,29,31
+963,60,50,ROI + equalization + dual_vertical,10,crowded,19,41,31
+964,44,53,ROI + equalization + dual_vertical,-9,crowded,17,27,36
+965,50,49,ROI + equalization + dual_vertical,1,crowded,19,31,30
+966,62,46,ROI + equalization + dual_vertical,16,crowded,19,43,27
+967,59,45,ROI + equalization + dual_vertical,14,crowded,24,35,21
+968,57,45,ROI + equalization + dual_vertical,12,crowded,20,37,25
+969,63,47,ROI + equalization + dual_vertical,16,crowded,22,41,25
+970,45,47,ROI + equalization + dual_vertical,-2,crowded,21,24,26
+971,65,47,ROI + equalization + dual_vertical,18,crowded,20,45,27
+972,49,44,ROI + equalization + dual_vertical,5,crowded,17,32,27
+973,38,38,ROI + equalization + dual_vertical,0,crowded,13,25,25
+974,39,38,ROI + equalization + dual_vertical,1,crowded,15,24,23
+975,44,37,ROI + equalization + dual_vertical,7,crowded,11,33,26
+976,54,36,ROI + equalization + dual_vertical,18,crowded,13,41,23
+977,37,35,ROI + equalization + dual_vertical,2,medium,13,24,22
+978,26,32,ROI + equalization + dual_vertical,-6,medium,14,12,18
+979,23,27,ROI + equalization + dual_vertical,-4,medium,11,12,16
+980,28,29,ROI + equalization + dual_vertical,-1,medium,13,15,16
+981,33,29,ROI + equalization + dual_vertical,4,medium,15,18,14
+982,40,28,ROI + equalization + dual_vertical,12,medium,15,25,13
+983,35,29,ROI + equalization + dual_vertical,6,medium,14,21,15
+984,40,28,ROI + equalization + dual_vertical,12,medium,13,27,15
+985,50,28,ROI + equalization + dual_vertical,22,medium,11,39,17
+986,39,29,ROI + equalization + dual_vertical,10,medium,11,28,18
+987,37,31,ROI + equalization + dual_vertical,6,medium,10,27,21
+988,57,31,ROI + equalization + dual_vertical,26,medium,10,47,21
+989,49,34,ROI + equalization + dual_vertical,15,medium,12,37,22
+990,36,35,ROI + equalization + dual_vertical,1,medium,10,26,25
+991,42,35,ROI + equalization + dual_vertical,7,medium,9,33,26
+992,45,35,ROI + equalization + dual_vertical,10,medium,13,32,22
+993,52,37,ROI + equalization + dual_vertical,15,crowded,14,38,23
+994,41,40,ROI + equalization + dual_vertical,1,crowded,12,29,28
+995,42,40,ROI + equalization + dual_vertical,2,crowded,11,31,29
+996,46,38,ROI + equalization + dual_vertical,8,crowded,10,36,28
+997,44,41,ROI + equalization + dual_vertical,3,crowded,10,34,31
+998,40,39,ROI + equalization + dual_vertical,1,crowded,11,29,28
+999,51,36,ROI + equalization + dual_vertical,15,crowded,14,37,22
+1000,42,37,ROI + equalization + dual_vertical,5,crowded,16,26,21
+1001,40,38,ROI + equalization + dual_vertical,2,crowded,10,30,28
+1002,36,32,ROI + equalization + dual_vertical,4,medium,12,24,20
+1003,47,33,ROI + equalization + dual_vertical,14,medium,17,30,16
+1004,40,35,ROI + equalization + dual_vertical,5,medium,18,22,17
+1005,33,34,ROI + equalization + dual_vertical,-1,medium,13,20,21
+1006,35,34,ROI + equalization + dual_vertical,1,medium,12,23,22
+1007,36,32,ROI + equalization + dual_vertical,4,medium,12,24,20
+1008,34,29,ROI + equalization + dual_vertical,5,medium,13,21,16
+1009,29,27,ROI + equalization + dual_vertical,2,medium,12,17,15
+1010,36,26,ROI + equalization + dual_vertical,10,medium,13,23,13
+1011,28,28,ROI + equalization + dual_vertical,0,medium,10,18,18
+1012,33,27,ROI + equalization + dual_vertical,6,medium,13,20,14
+1013,31,26,ROI + equalization + dual_vertical,5,medium,12,19,14
+1014,34,27,ROI + equalization + dual_vertical,7,medium,12,22,15
+1015,32,28,ROI + equalization + dual_vertical,4,medium,14,18,14
+1016,38,28,ROI + equalization + dual_vertical,10,medium,14,24,14
+1017,34,28,ROI + equalization + dual_vertical,6,medium,15,19,13
+1018,28,28,ROI + equalization + dual_vertical,0,medium,15,13,13
+1019,34,29,ROI + equalization + dual_vertical,5,medium,17,17,12
+1020,34,29,ROI + equalization + dual_vertical,5,medium,16,18,13
+1021,32,30,ROI + equalization + dual_vertical,2,medium,16,16,14
+1022,26,31,ROI + equalization + dual_vertical,-5,medium,14,12,17
+1023,25,30,ROI + equalization + dual_vertical,-5,medium,14,11,16
+1024,28,31,ROI + equalization + dual_vertical,-3,medium,15,13,16
+1025,28,33,ROI + equalization + dual_vertical,-5,medium,18,10,15
+1026,27,32,ROI + equalization + dual_vertical,-5,medium,17,10,15
+1027,31,36,ROI + equalization + dual_vertical,-5,crowded,16,15,20
+1028,34,36,ROI + equalization + dual_vertical,-2,crowded,17,17,19
+1029,36,37,ROI + equalization + dual_vertical,-1,crowded,16,20,21
+1030,35,38,ROI + equalization + dual_vertical,-3,crowded,16,19,22
+1031,30,34,ROI + equalization + dual_vertical,-4,medium,12,18,22
+1032,34,34,ROI + equalization + dual_vertical,0,medium,11,23,23
+1033,31,37,ROI + equalization + dual_vertical,-6,crowded,11,20,26
+1034,43,37,ROI + equalization + dual_vertical,6,crowded,14,29,23
+1035,45,35,ROI + equalization + dual_vertical,10,medium,13,32,22
+1036,42,36,ROI + equalization + dual_vertical,6,crowded,13,29,23
+1037,33,35,ROI + equalization + dual_vertical,-2,medium,18,15,17
+1038,23,30,ROI + equalization + dual_vertical,-7,medium,7,16,23
+1039,27,32,ROI + equalization + dual_vertical,-5,medium,9,18,23
+1040,34,32,ROI + equalization + dual_vertical,2,medium,12,22,20
+1041,34,34,ROI + equalization + dual_vertical,0,medium,14,20,20
+1042,35,32,ROI + equalization + dual_vertical,3,medium,14,21,18
+1043,35,31,ROI + equalization + dual_vertical,4,medium,16,19,15
+1044,31,32,ROI + equalization + dual_vertical,-1,medium,17,14,15
+1045,35,27,ROI + equalization + dual_vertical,8,medium,13,22,14
+1046,31,25,ROI + equalization + dual_vertical,6,medium,14,17,11
+1047,28,25,ROI + equalization + dual_vertical,3,medium,13,15,12
+1048,29,27,ROI + equalization + dual_vertical,2,medium,13,16,14
+1049,32,30,ROI + equalization + dual_vertical,2,medium,16,16,14
+1050,34,31,ROI + equalization + dual_vertical,3,medium,12,22,19
+1051,32,29,ROI + equalization + dual_vertical,3,medium,13,19,16
+1052,33,28,ROI + equalization + dual_vertical,5,medium,12,21,16
+1053,41,29,ROI + equalization + dual_vertical,12,medium,16,25,13
+1054,33,31,ROI + equalization + dual_vertical,2,medium,11,22,20
+1055,30,31,ROI + equalization + dual_vertical,-1,medium,12,18,19
+1056,34,32,ROI + equalization + dual_vertical,2,medium,14,20,18
+1057,31,31,ROI + equalization + dual_vertical,0,medium,12,19,19
+1058,36,31,ROI + equalization + dual_vertical,5,medium,15,21,16
+1059,37,30,ROI + equalization + dual_vertical,7,medium,14,23,16
+1060,39,31,ROI + equalization + dual_vertical,8,medium,14,25,17
+1061,34,30,ROI + equalization + dual_vertical,4,medium,12,22,18
+1062,38,30,ROI + equalization + dual_vertical,8,medium,12,26,18
+1063,32,24,ROI + equalization + dual_vertical,8,quiet,7,25,17
+1064,32,26,ROI + equalization + dual_vertical,6,medium,11,21,15
+1065,28,24,ROI + equalization + dual_vertical,4,quiet,10,18,14
+1066,26,21,ROI + equalization + dual_vertical,5,quiet,9,17,12
+1067,31,24,ROI + equalization + dual_vertical,7,quiet,11,20,13
+1068,27,26,ROI + equalization + dual_vertical,1,medium,12,15,14
+1069,26,30,ROI + equalization + dual_vertical,-4,medium,14,12,16
+1070,28,33,ROI + equalization + dual_vertical,-5,medium,10,18,23
+1071,24,37,ROI + equalization + dual_vertical,-13,crowded,12,12,25
+1072,25,33,ROI + equalization + dual_vertical,-8,medium,13,12,20
+1073,28,31,ROI + equalization + dual_vertical,-3,medium,12,16,19
+1074,28,31,ROI + equalization + dual_vertical,-3,medium,11,17,20
+1075,24,30,ROI + equalization + dual_vertical,-6,medium,11,13,19
+1076,24,29,ROI + equalization + dual_vertical,-5,medium,9,15,20
+1077,29,29,ROI + equalization + dual_vertical,0,medium,13,16,16
+1078,28,34,ROI + equalization + dual_vertical,-6,medium,14,14,20
+1079,40,37,ROI + equalization + dual_vertical,3,crowded,14,26,23
+1080,40,33,ROI + equalization + dual_vertical,7,medium,19,21,14
+1081,35,33,ROI + equalization + dual_vertical,2,medium,17,18,16
+1082,36,28,ROI + equalization + dual_vertical,8,medium,19,17,9
+1083,33,29,ROI + equalization + dual_vertical,4,medium,20,13,9
+1084,35,25,ROI + equalization + dual_vertical,10,medium,18,17,7
+1085,31,27,ROI + equalization + dual_vertical,4,medium,15,16,12
+1086,30,24,ROI + equalization + dual_vertical,6,quiet,12,18,12
+1087,28,21,ROI + equalization + dual_vertical,7,quiet,11,17,10
+1088,29,20,ROI + equalization + dual_vertical,9,quiet,13,16,7
+1089,27,22,ROI + equalization + dual_vertical,5,quiet,12,15,10
+1090,30,24,ROI + equalization + dual_vertical,6,quiet,17,13,7
+1091,26,25,ROI + equalization + dual_vertical,1,medium,10,16,15
+1092,31,27,ROI + equalization + dual_vertical,4,medium,13,18,14
+1093,26,24,ROI + equalization + dual_vertical,2,quiet,11,15,13
+1094,25,26,ROI + equalization + dual_vertical,-1,medium,12,13,14
+1095,28,26,ROI + equalization + dual_vertical,2,medium,13,15,13
+1096,32,26,ROI + equalization + dual_vertical,6,medium,13,19,13
+1097,28,23,ROI + equalization + dual_vertical,5,quiet,13,15,10
+1098,31,26,ROI + equalization + dual_vertical,5,medium,15,16,11
+1099,35,27,ROI + equalization + dual_vertical,8,medium,15,20,12
+1100,32,27,ROI + equalization + dual_vertical,5,medium,12,20,15
+1101,31,26,ROI + equalization + dual_vertical,5,medium,12,19,14
+1102,32,25,ROI + equalization + dual_vertical,7,medium,9,23,16
+1103,33,26,ROI + equalization + dual_vertical,7,medium,15,18,11
+1104,36,27,ROI + equalization + dual_vertical,9,medium,14,22,13
+1105,34,28,ROI + equalization + dual_vertical,6,medium,10,24,18
+1106,36,29,ROI + equalization + dual_vertical,7,medium,14,22,15
+1107,31,28,ROI + equalization + dual_vertical,3,medium,13,18,15
+1108,30,27,ROI + equalization + dual_vertical,3,medium,13,17,14
+1109,28,25,ROI + equalization + dual_vertical,3,medium,12,16,13
+1110,29,25,ROI + equalization + dual_vertical,4,medium,11,18,14
+1111,32,25,ROI + equalization + dual_vertical,7,medium,11,21,14
+1112,32,27,ROI + equalization + dual_vertical,5,medium,11,21,16
+1113,39,29,ROI + equalization + dual_vertical,10,medium,13,26,16
+1114,45,29,ROI + equalization + dual_vertical,16,medium,13,32,16
+1115,49,29,ROI + equalization + dual_vertical,20,medium,12,37,17
+1116,41,29,ROI + equalization + dual_vertical,12,medium,14,27,15
+1117,38,30,ROI + equalization + dual_vertical,8,medium,15,23,15
+1118,42,29,ROI + equalization + dual_vertical,13,medium,16,26,13
+1119,39,29,ROI + equalization + dual_vertical,10,medium,13,26,16
+1120,39,31,ROI + equalization + dual_vertical,8,medium,10,29,21
+1121,41,28,ROI + equalization + dual_vertical,13,medium,11,30,17
+1122,33,25,ROI + equalization + dual_vertical,8,medium,12,21,13
+1123,34,26,ROI + equalization + dual_vertical,8,medium,11,23,15
+1124,38,25,ROI + equalization + dual_vertical,13,medium,15,23,10
+1125,40,27,ROI + equalization + dual_vertical,13,medium,14,26,13
+1126,48,27,ROI + equalization + dual_vertical,21,medium,15,33,12
+1127,44,31,ROI + equalization + dual_vertical,13,medium,18,26,13
+1128,42,30,ROI + equalization + dual_vertical,12,medium,15,27,15
+1129,34,30,ROI + equalization + dual_vertical,4,medium,12,22,18
+1130,34,30,ROI + equalization + dual_vertical,4,medium,14,20,16
+1131,43,25,ROI + equalization + dual_vertical,18,medium,13,30,12
+1132,41,25,ROI + equalization + dual_vertical,16,medium,8,33,17
+1133,43,23,ROI + equalization + dual_vertical,20,quiet,9,34,14
+1134,42,21,ROI + equalization + dual_vertical,21,quiet,10,32,11
+1135,40,26,ROI + equalization + dual_vertical,14,medium,15,25,11
+1136,42,27,ROI + equalization + dual_vertical,15,medium,14,28,13
+1137,39,29,ROI + equalization + dual_vertical,10,medium,19,20,10
+1138,35,28,ROI + equalization + dual_vertical,7,medium,17,18,11
+1139,39,29,ROI + equalization + dual_vertical,10,medium,16,23,13
+1140,33,29,ROI + equalization + dual_vertical,4,medium,16,17,13
+1141,37,30,ROI + equalization + dual_vertical,7,medium,13,24,17
+1142,44,33,ROI + equalization + dual_vertical,11,medium,14,30,19
+1143,43,36,ROI + equalization + dual_vertical,7,crowded,14,29,22
+1144,35,36,ROI + equalization + dual_vertical,-1,crowded,9,26,27
+1145,48,40,ROI + equalization + dual_vertical,8,crowded,11,37,29
+1146,44,39,ROI + equalization + dual_vertical,5,crowded,10,34,29
+1147,41,37,ROI + equalization + dual_vertical,4,crowded,11,30,26
+1148,37,42,ROI + equalization + dual_vertical,-5,crowded,12,25,30
+1149,46,44,ROI + equalization + dual_vertical,2,crowded,12,34,32
+1150,48,45,ROI + equalization + dual_vertical,3,crowded,15,33,30
+1151,54,43,ROI + equalization + dual_vertical,11,crowded,22,32,21
+1152,46,41,ROI + equalization + dual_vertical,5,crowded,16,30,25
+1153,38,40,ROI + equalization + dual_vertical,-2,crowded,12,26,28
+1154,45,42,ROI + equalization + dual_vertical,3,crowded,11,34,31
+1155,45,43,ROI + equalization + dual_vertical,2,crowded,17,28,26
+1156,41,45,ROI + equalization + dual_vertical,-4,crowded,16,25,29
+1157,47,39,ROI + equalization + dual_vertical,8,crowded,14,33,25
+1158,42,42,ROI + equalization + dual_vertical,0,crowded,15,27,27
+1159,46,40,ROI + equalization + dual_vertical,6,crowded,14,32,26
+1160,42,33,ROI + equalization + dual_vertical,9,medium,13,29,20
+1161,42,36,ROI + equalization + dual_vertical,6,crowded,17,25,19
+1162,39,38,ROI + equalization + dual_vertical,1,crowded,18,21,20
+1163,42,37,ROI + equalization + dual_vertical,5,crowded,16,26,21
+1164,55,35,ROI + equalization + dual_vertical,20,medium,20,35,15
+1165,56,34,ROI + equalization + dual_vertical,22,medium,19,37,15
+1166,51,38,ROI + equalization + dual_vertical,13,crowded,19,32,19
+1167,54,36,ROI + equalization + dual_vertical,18,crowded,16,38,20
+1168,48,40,ROI + equalization + dual_vertical,8,crowded,14,34,26
+1169,46,41,ROI + equalization + dual_vertical,5,crowded,17,29,24
+1170,48,39,ROI + equalization + dual_vertical,9,crowded,18,30,21
+1171,52,41,ROI + equalization + dual_vertical,11,crowded,17,35,24
+1172,32,40,ROI + equalization + dual_vertical,-8,crowded,11,21,29
+1173,47,40,ROI + equalization + dual_vertical,7,crowded,18,29,22
+1174,46,37,ROI + equalization + dual_vertical,9,crowded,18,28,19
+1175,46,33,ROI + equalization + dual_vertical,13,medium,19,27,14
+1176,42,29,ROI + equalization + dual_vertical,13,medium,16,26,13
+1177,39,28,ROI + equalization + dual_vertical,11,medium,12,27,16
+1178,34,27,ROI + equalization + dual_vertical,7,medium,12,22,15
+1179,40,29,ROI + equalization + dual_vertical,11,medium,15,25,14
+1180,32,31,ROI + equalization + dual_vertical,1,medium,16,16,15
+1181,40,27,ROI + equalization + dual_vertical,13,medium,16,24,11
+1182,36,23,ROI + equalization + dual_vertical,13,quiet,13,23,10
+1183,29,23,ROI + equalization + dual_vertical,6,quiet,8,21,15
+1184,34,24,ROI + equalization + dual_vertical,10,quiet,9,25,15
+1185,39,27,ROI + equalization + dual_vertical,12,medium,16,23,11
+1186,32,26,ROI + equalization + dual_vertical,6,medium,13,19,13
+1187,34,27,ROI + equalization + dual_vertical,7,medium,14,20,13
+1188,36,26,ROI + equalization + dual_vertical,10,medium,14,22,12
+1189,32,27,ROI + equalization + dual_vertical,5,medium,14,18,13
+1190,31,28,ROI + equalization + dual_vertical,3,medium,16,15,12
+1191,39,29,ROI + equalization + dual_vertical,10,medium,18,21,11
+1192,33,30,ROI + equalization + dual_vertical,3,medium,17,16,13
+1193,36,31,ROI + equalization + dual_vertical,5,medium,17,19,14
+1194,37,31,ROI + equalization + dual_vertical,6,medium,17,20,14
+1195,38,30,ROI + equalization + dual_vertical,8,medium,15,23,15
+1196,33,28,ROI + equalization + dual_vertical,5,medium,12,21,16
+1197,33,28,ROI + equalization + dual_vertical,5,medium,13,20,15
+1198,33,28,ROI + equalization + dual_vertical,5,medium,12,21,16
+1199,30,28,ROI + equalization + dual_vertical,2,medium,13,17,15
+1200,29,27,ROI + equalization + dual_vertical,2,medium,12,17,15
+1201,26,29,ROI + equalization + dual_vertical,-3,medium,13,13,16
+1202,37,26,ROI + equalization + dual_vertical,11,medium,15,22,11
+1203,40,30,ROI + equalization + dual_vertical,10,medium,14,26,16
+1204,48,29,ROI + equalization + dual_vertical,19,medium,16,32,13
+1205,40,27,ROI + equalization + dual_vertical,13,medium,11,29,16
+1206,41,29,ROI + equalization + dual_vertical,12,medium,12,29,17
+1207,38,28,ROI + equalization + dual_vertical,10,medium,13,25,15
+1208,32,27,ROI + equalization + dual_vertical,5,medium,13,19,14
+1209,29,28,ROI + equalization + dual_vertical,1,medium,14,15,14
+1210,31,27,ROI + equalization + dual_vertical,4,medium,14,17,13
+1211,22,32,ROI + equalization + dual_vertical,-10,medium,12,10,20
+1212,26,31,ROI + equalization + dual_vertical,-5,medium,10,16,21
+1213,23,30,ROI + equalization + dual_vertical,-7,medium,13,10,17
+1214,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1215,27,23,ROI + equalization + dual_vertical,4,quiet,10,17,13
+1216,31,23,ROI + equalization + dual_vertical,8,quiet,11,20,12
+1217,29,23,ROI + equalization + dual_vertical,6,quiet,12,17,11
+1218,27,23,ROI + equalization + dual_vertical,4,quiet,11,16,12
+1219,36,22,ROI + equalization + dual_vertical,14,quiet,12,24,10
+1220,35,29,ROI + equalization + dual_vertical,6,medium,15,20,14
+1221,38,32,ROI + equalization + dual_vertical,6,medium,15,23,17
+1222,32,29,ROI + equalization + dual_vertical,3,medium,13,19,16
+1223,32,34,ROI + equalization + dual_vertical,-2,medium,18,14,16
+1224,29,34,ROI + equalization + dual_vertical,-5,medium,14,15,20
+1225,29,33,ROI + equalization + dual_vertical,-4,medium,12,17,21
+1226,35,34,ROI + equalization + dual_vertical,1,medium,14,21,20
+1227,44,36,ROI + equalization + dual_vertical,8,crowded,19,25,17
+1228,33,38,ROI + equalization + dual_vertical,-5,crowded,20,13,18
+1229,30,39,ROI + equalization + dual_vertical,-9,crowded,13,17,26
+1230,34,37,ROI + equalization + dual_vertical,-3,crowded,13,21,24
+1231,30,36,ROI + equalization + dual_vertical,-6,crowded,12,18,24
+1232,34,36,ROI + equalization + dual_vertical,-2,crowded,14,20,22
+1233,40,37,ROI + equalization + dual_vertical,3,crowded,19,21,18
+1234,32,36,ROI + equalization + dual_vertical,-4,crowded,18,14,18
+1235,33,32,ROI + equalization + dual_vertical,1,medium,13,20,19
+1236,36,35,ROI + equalization + dual_vertical,1,medium,17,19,18
+1237,30,33,ROI + equalization + dual_vertical,-3,medium,14,16,19
+1238,36,35,ROI + equalization + dual_vertical,1,medium,16,20,19
+1239,30,35,ROI + equalization + dual_vertical,-5,medium,15,15,20
+1240,32,30,ROI + equalization + dual_vertical,2,medium,9,23,21
+1241,37,29,ROI + equalization + dual_vertical,8,medium,11,26,18
+1242,40,30,ROI + equalization + dual_vertical,10,medium,12,28,18
+1243,38,27,ROI + equalization + dual_vertical,11,medium,14,24,13
+1244,33,28,ROI + equalization + dual_vertical,5,medium,13,20,15
+1245,31,28,ROI + equalization + dual_vertical,3,medium,14,17,14
+1246,29,27,ROI + equalization + dual_vertical,2,medium,10,19,17
+1247,27,25,ROI + equalization + dual_vertical,2,medium,8,19,17
+1248,25,24,ROI + equalization + dual_vertical,1,quiet,11,14,13
+1249,28,24,ROI + equalization + dual_vertical,4,quiet,13,15,11
+1250,26,23,ROI + equalization + dual_vertical,3,quiet,10,16,13
+1251,26,23,ROI + equalization + dual_vertical,3,quiet,13,13,10
+1252,29,25,ROI + equalization + dual_vertical,4,medium,14,15,11
+1253,21,26,ROI + equalization + dual_vertical,-5,medium,14,7,12
+1254,28,24,ROI + equalization + dual_vertical,4,quiet,13,15,11
+1255,20,25,ROI + equalization + dual_vertical,-5,medium,10,10,15
+1256,29,23,ROI + equalization + dual_vertical,6,quiet,11,18,12
+1257,27,24,ROI + equalization + dual_vertical,3,quiet,11,16,13
+1258,32,25,ROI + equalization + dual_vertical,7,medium,13,19,12
+1259,34,29,ROI + equalization + dual_vertical,5,medium,14,20,15
+1260,30,29,ROI + equalization + dual_vertical,1,medium,12,18,17
+1261,38,28,ROI + equalization + dual_vertical,10,medium,10,28,18
+1262,48,30,ROI + equalization + dual_vertical,18,medium,12,36,18
+1263,38,27,ROI + equalization + dual_vertical,11,medium,10,28,17
+1264,40,29,ROI + equalization + dual_vertical,11,medium,13,27,16
+1265,36,33,ROI + equalization + dual_vertical,3,medium,10,26,23
+1266,34,29,ROI + equalization + dual_vertical,5,medium,10,24,19
+1267,29,35,ROI + equalization + dual_vertical,-6,medium,12,17,23
+1268,34,37,ROI + equalization + dual_vertical,-3,crowded,14,20,23
+1269,32,37,ROI + equalization + dual_vertical,-5,crowded,12,20,25
+1270,47,34,ROI + equalization + dual_vertical,13,medium,15,32,19
+1271,31,35,ROI + equalization + dual_vertical,-4,medium,15,16,20
+1272,36,33,ROI + equalization + dual_vertical,3,medium,13,23,20
+1273,37,35,ROI + equalization + dual_vertical,2,medium,15,22,20
+1274,43,34,ROI + equalization + dual_vertical,9,medium,17,26,17
+1275,46,36,ROI + equalization + dual_vertical,10,crowded,18,28,18
+1276,37,37,ROI + equalization + dual_vertical,0,crowded,14,23,23
+1277,34,36,ROI + equalization + dual_vertical,-2,crowded,13,21,23
+1278,35,32,ROI + equalization + dual_vertical,3,medium,12,23,20
+1279,38,35,ROI + equalization + dual_vertical,3,medium,12,26,23
+1280,37,35,ROI + equalization + dual_vertical,2,medium,12,25,23
+1281,40,34,ROI + equalization + dual_vertical,6,medium,14,26,20
+1282,47,34,ROI + equalization + dual_vertical,13,medium,14,33,20
+1283,43,35,ROI + equalization + dual_vertical,8,medium,12,31,23
+1284,51,36,ROI + equalization + dual_vertical,15,crowded,18,33,18
+1285,49,38,ROI + equalization + dual_vertical,11,crowded,14,35,24
+1286,35,33,ROI + equalization + dual_vertical,2,medium,14,21,19
+1287,34,31,ROI + equalization + dual_vertical,3,medium,11,23,20
+1288,32,29,ROI + equalization + dual_vertical,3,medium,10,22,19
+1289,32,31,ROI + equalization + dual_vertical,1,medium,13,19,18
+1290,30,30,ROI + equalization + dual_vertical,0,medium,11,19,19
+1291,33,31,ROI + equalization + dual_vertical,2,medium,12,21,19
+1292,32,29,ROI + equalization + dual_vertical,3,medium,12,20,17
+1293,35,28,ROI + equalization + dual_vertical,7,medium,13,22,15
+1294,38,30,ROI + equalization + dual_vertical,8,medium,13,25,17
+1295,38,30,ROI + equalization + dual_vertical,8,medium,15,23,15
+1296,48,33,ROI + equalization + dual_vertical,15,medium,17,31,16
+1297,53,31,ROI + equalization + dual_vertical,22,medium,20,33,11
+1298,46,35,ROI + equalization + dual_vertical,11,medium,16,30,19
+1299,38,34,ROI + equalization + dual_vertical,4,medium,15,23,19
+1300,35,30,ROI + equalization + dual_vertical,5,medium,11,24,19
+1301,31,30,ROI + equalization + dual_vertical,1,medium,12,19,18
+1302,23,30,ROI + equalization + dual_vertical,-7,medium,9,14,21
+1303,22,27,ROI + equalization + dual_vertical,-5,medium,9,13,18
+1304,29,27,ROI + equalization + dual_vertical,2,medium,11,18,16
+1305,31,30,ROI + equalization + dual_vertical,1,medium,15,16,15
+1306,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1307,37,30,ROI + equalization + dual_vertical,7,medium,12,25,18
+1308,30,31,ROI + equalization + dual_vertical,-1,medium,11,19,20
+1309,29,34,ROI + equalization + dual_vertical,-5,medium,15,14,19
+1310,38,37,ROI + equalization + dual_vertical,1,crowded,14,24,23
+1311,39,35,ROI + equalization + dual_vertical,4,medium,12,27,23
+1312,51,35,ROI + equalization + dual_vertical,16,medium,16,35,19
+1313,38,35,ROI + equalization + dual_vertical,3,medium,8,30,27
+1314,42,35,ROI + equalization + dual_vertical,7,medium,16,26,19
+1315,47,34,ROI + equalization + dual_vertical,13,medium,16,31,18
+1316,40,35,ROI + equalization + dual_vertical,5,medium,16,24,19
+1317,37,34,ROI + equalization + dual_vertical,3,medium,12,25,22
+1318,32,32,ROI + equalization + dual_vertical,0,medium,12,20,20
+1319,31,30,ROI + equalization + dual_vertical,1,medium,12,19,18
+1320,35,32,ROI + equalization + dual_vertical,3,medium,14,21,18
+1321,32,32,ROI + equalization + dual_vertical,0,medium,10,22,22
+1322,40,32,ROI + equalization + dual_vertical,8,medium,14,26,18
+1323,28,30,ROI + equalization + dual_vertical,-2,medium,9,19,21
+1324,37,35,ROI + equalization + dual_vertical,2,medium,14,23,21
+1325,45,34,ROI + equalization + dual_vertical,11,medium,13,32,21
+1326,41,35,ROI + equalization + dual_vertical,6,medium,15,26,20
+1327,30,34,ROI + equalization + dual_vertical,-4,medium,10,20,24
+1328,32,31,ROI + equalization + dual_vertical,1,medium,11,21,20
+1329,30,27,ROI + equalization + dual_vertical,3,medium,12,18,15
+1330,35,21,ROI + equalization + dual_vertical,14,quiet,14,21,7
+1331,29,22,ROI + equalization + dual_vertical,7,quiet,12,17,10
+1332,30,24,ROI + equalization + dual_vertical,6,quiet,12,18,12
+1333,29,23,ROI + equalization + dual_vertical,6,quiet,10,19,13
+1334,38,18,ROI + equalization + dual_vertical,20,quiet,8,30,10
+1335,32,18,ROI + equalization + dual_vertical,14,quiet,8,24,10
+1336,33,20,ROI + equalization + dual_vertical,13,quiet,9,24,11
+1337,28,20,ROI + equalization + dual_vertical,8,quiet,9,19,11
+1338,34,19,ROI + equalization + dual_vertical,15,quiet,10,24,9
+1339,31,18,ROI + equalization + dual_vertical,13,quiet,11,20,7
+1340,36,19,ROI + equalization + dual_vertical,17,quiet,9,27,10
+1341,38,21,ROI + equalization + dual_vertical,17,quiet,10,28,11
+1342,33,22,ROI + equalization + dual_vertical,11,quiet,9,24,13
+1343,31,19,ROI + equalization + dual_vertical,12,quiet,8,23,11
+1344,35,22,ROI + equalization + dual_vertical,13,quiet,11,24,11
+1345,29,23,ROI + equalization + dual_vertical,6,quiet,11,18,12
+1346,28,22,ROI + equalization + dual_vertical,6,quiet,11,17,11
+1347,26,24,ROI + equalization + dual_vertical,2,quiet,10,16,14
+1348,30,25,ROI + equalization + dual_vertical,5,medium,12,18,13
+1349,26,24,ROI + equalization + dual_vertical,2,quiet,10,16,14
+1350,26,24,ROI + equalization + dual_vertical,2,quiet,11,15,13
+1351,30,25,ROI + equalization + dual_vertical,5,medium,16,14,9
+1352,28,26,ROI + equalization + dual_vertical,2,medium,14,14,12
+1353,24,28,ROI + equalization + dual_vertical,-4,medium,11,13,17
+1354,25,28,ROI + equalization + dual_vertical,-3,medium,14,11,14
+1355,33,31,ROI + equalization + dual_vertical,2,medium,20,13,11
+1356,33,31,ROI + equalization + dual_vertical,2,medium,17,16,14
+1357,31,28,ROI + equalization + dual_vertical,3,medium,9,22,19
+1358,23,29,ROI + equalization + dual_vertical,-6,medium,9,14,20
+1359,27,29,ROI + equalization + dual_vertical,-2,medium,11,16,18
+1360,22,26,ROI + equalization + dual_vertical,-4,medium,6,16,20
+1361,29,28,ROI + equalization + dual_vertical,1,medium,11,18,17
+1362,28,28,ROI + equalization + dual_vertical,0,medium,11,17,17
+1363,28,25,ROI + equalization + dual_vertical,3,medium,11,17,14
+1364,26,25,ROI + equalization + dual_vertical,1,medium,10,16,15
+1365,36,26,ROI + equalization + dual_vertical,10,medium,13,23,13
+1366,30,24,ROI + equalization + dual_vertical,6,quiet,11,19,13
+1367,40,22,ROI + equalization + dual_vertical,18,quiet,10,30,12
+1368,29,22,ROI + equalization + dual_vertical,7,quiet,8,21,14
+1369,30,23,ROI + equalization + dual_vertical,7,quiet,11,19,12
+1370,27,23,ROI + equalization + dual_vertical,4,quiet,9,18,14
+1371,22,19,ROI + equalization + dual_vertical,3,quiet,9,13,10
+1372,31,19,ROI + equalization + dual_vertical,12,quiet,10,21,9
+1373,32,17,ROI + equalization + dual_vertical,15,quiet,10,22,7
+1374,26,18,ROI + equalization + dual_vertical,8,quiet,10,16,8
+1375,33,20,ROI + equalization + dual_vertical,13,quiet,10,23,10
+1376,35,20,ROI + equalization + dual_vertical,15,quiet,9,26,11
+1377,32,20,ROI + equalization + dual_vertical,12,quiet,11,21,9
+1378,36,19,ROI + equalization + dual_vertical,17,quiet,10,26,9
+1379,38,19,ROI + equalization + dual_vertical,19,quiet,13,25,6
+1380,33,22,ROI + equalization + dual_vertical,11,quiet,10,23,12
+1381,29,22,ROI + equalization + dual_vertical,7,quiet,9,20,13
+1382,28,22,ROI + equalization + dual_vertical,6,quiet,10,18,12
+1383,29,21,ROI + equalization + dual_vertical,8,quiet,11,18,10
+1384,30,25,ROI + equalization + dual_vertical,5,medium,12,18,13
+1385,32,28,ROI + equalization + dual_vertical,4,medium,13,19,15
+1386,32,30,ROI + equalization + dual_vertical,2,medium,15,17,15
+1387,30,29,ROI + equalization + dual_vertical,1,medium,12,18,17
+1388,24,26,ROI + equalization + dual_vertical,-2,medium,12,12,14
+1389,35,27,ROI + equalization + dual_vertical,8,medium,16,19,11
+1390,31,27,ROI + equalization + dual_vertical,4,medium,14,17,13
+1391,27,30,ROI + equalization + dual_vertical,-3,medium,12,15,18
+1392,27,27,ROI + equalization + dual_vertical,0,medium,10,17,17
+1393,30,29,ROI + equalization + dual_vertical,1,medium,12,18,17
+1394,27,26,ROI + equalization + dual_vertical,1,medium,11,16,15
+1395,30,28,ROI + equalization + dual_vertical,2,medium,13,17,15
+1396,37,27,ROI + equalization + dual_vertical,10,medium,11,26,16
+1397,37,25,ROI + equalization + dual_vertical,12,medium,11,26,14
+1398,36,23,ROI + equalization + dual_vertical,13,quiet,9,27,14
+1399,35,23,ROI + equalization + dual_vertical,12,quiet,8,27,15
+1400,38,26,ROI + equalization + dual_vertical,12,medium,13,25,13
+1401,34,27,ROI + equalization + dual_vertical,7,medium,11,23,16
+1402,31,25,ROI + equalization + dual_vertical,6,medium,9,22,16
+1403,34,29,ROI + equalization + dual_vertical,5,medium,11,23,18
+1404,25,30,ROI + equalization + dual_vertical,-5,medium,11,14,19
+1405,30,35,ROI + equalization + dual_vertical,-5,medium,11,19,24
+1406,29,36,ROI + equalization + dual_vertical,-7,crowded,11,18,25
+1407,22,37,ROI + equalization + dual_vertical,-15,crowded,7,15,30
+1408,29,37,ROI + equalization + dual_vertical,-8,crowded,9,20,28
+1409,22,35,ROI + equalization + dual_vertical,-13,medium,8,14,27
+1410,29,33,ROI + equalization + dual_vertical,-4,medium,9,20,24
+1411,25,33,ROI + equalization + dual_vertical,-8,medium,7,18,26
+1412,25,34,ROI + equalization + dual_vertical,-9,medium,9,16,25
+1413,31,31,ROI + equalization + dual_vertical,0,medium,11,20,20
+1414,32,33,ROI + equalization + dual_vertical,-1,medium,8,24,25
+1415,27,34,ROI + equalization + dual_vertical,-7,medium,10,17,24
+1416,31,35,ROI + equalization + dual_vertical,-4,medium,12,19,23
+1417,32,33,ROI + equalization + dual_vertical,-1,medium,10,22,23
+1418,30,38,ROI + equalization + dual_vertical,-8,crowded,13,17,25
+1419,25,38,ROI + equalization + dual_vertical,-13,crowded,10,15,28
+1420,23,37,ROI + equalization + dual_vertical,-14,crowded,15,8,22
+1421,30,39,ROI + equalization + dual_vertical,-9,crowded,17,13,22
+1422,32,38,ROI + equalization + dual_vertical,-6,crowded,15,17,23
+1423,30,38,ROI + equalization + dual_vertical,-8,crowded,14,16,24
+1424,39,38,ROI + equalization + dual_vertical,1,crowded,15,24,23
+1425,35,36,ROI + equalization + dual_vertical,-1,crowded,15,20,21
+1426,40,41,ROI + equalization + dual_vertical,-1,crowded,16,24,25
+1427,43,44,ROI + equalization + dual_vertical,-1,crowded,18,25,26
+1428,34,41,ROI + equalization + dual_vertical,-7,crowded,16,18,25
+1429,41,40,ROI + equalization + dual_vertical,1,crowded,15,26,25
+1430,40,37,ROI + equalization + dual_vertical,3,crowded,17,23,20
+1431,28,38,ROI + equalization + dual_vertical,-10,crowded,14,14,24
+1432,27,36,ROI + equalization + dual_vertical,-9,crowded,17,10,19
+1433,38,37,ROI + equalization + dual_vertical,1,crowded,15,23,22
+1434,30,35,ROI + equalization + dual_vertical,-5,medium,12,18,23
+1435,24,31,ROI + equalization + dual_vertical,-7,medium,10,14,21
+1436,28,34,ROI + equalization + dual_vertical,-6,medium,12,16,22
+1437,33,32,ROI + equalization + dual_vertical,1,medium,15,18,17
+1438,30,35,ROI + equalization + dual_vertical,-5,medium,17,13,18
+1439,20,34,ROI + equalization + dual_vertical,-14,medium,13,7,21
+1440,34,34,ROI + equalization + dual_vertical,0,medium,18,16,16
+1441,22,37,ROI + equalization + dual_vertical,-15,crowded,13,9,24
+1442,28,35,ROI + equalization + dual_vertical,-7,medium,14,14,21
+1443,23,30,ROI + equalization + dual_vertical,-7,medium,10,13,20
+1444,33,30,ROI + equalization + dual_vertical,3,medium,13,20,17
+1445,34,34,ROI + equalization + dual_vertical,0,medium,13,21,21
+1446,27,33,ROI + equalization + dual_vertical,-6,medium,12,15,21
+1447,27,37,ROI + equalization + dual_vertical,-10,crowded,10,17,27
+1448,23,39,ROI + equalization + dual_vertical,-16,crowded,13,10,26
+1449,25,36,ROI + equalization + dual_vertical,-11,crowded,15,10,21
+1450,27,40,ROI + equalization + dual_vertical,-13,crowded,16,11,24
+1451,32,39,ROI + equalization + dual_vertical,-7,crowded,16,16,23
+1452,28,40,ROI + equalization + dual_vertical,-12,crowded,17,11,23
+1453,35,40,ROI + equalization + dual_vertical,-5,crowded,17,18,23
+1454,35,38,ROI + equalization + dual_vertical,-3,crowded,18,17,20
+1455,34,40,ROI + equalization + dual_vertical,-6,crowded,16,18,24
+1456,34,43,ROI + equalization + dual_vertical,-9,crowded,18,16,25
+1457,34,45,ROI + equalization + dual_vertical,-11,crowded,15,19,30
+1458,35,48,ROI + equalization + dual_vertical,-13,crowded,17,18,31
+1459,32,42,ROI + equalization + dual_vertical,-10,crowded,16,16,26
+1460,38,43,ROI + equalization + dual_vertical,-5,crowded,17,21,26
+1461,29,36,ROI + equalization + dual_vertical,-7,crowded,15,14,21
+1462,26,36,ROI + equalization + dual_vertical,-10,crowded,12,14,24
+1463,27,39,ROI + equalization + dual_vertical,-12,crowded,13,14,26
+1464,31,39,ROI + equalization + dual_vertical,-8,crowded,12,19,27
+1465,23,37,ROI + equalization + dual_vertical,-14,crowded,11,12,26
+1466,27,33,ROI + equalization + dual_vertical,-6,medium,12,15,21
+1467,23,31,ROI + equalization + dual_vertical,-8,medium,13,10,18
+1468,28,33,ROI + equalization + dual_vertical,-5,medium,13,15,20
+1469,28,34,ROI + equalization + dual_vertical,-6,medium,14,14,20
+1470,22,32,ROI + equalization + dual_vertical,-10,medium,11,11,21
+1471,27,32,ROI + equalization + dual_vertical,-5,medium,15,12,17
+1472,29,29,ROI + equalization + dual_vertical,0,medium,16,13,13
+1473,21,29,ROI + equalization + dual_vertical,-8,medium,11,10,18
+1474,25,32,ROI + equalization + dual_vertical,-7,medium,14,11,18
+1475,29,31,ROI + equalization + dual_vertical,-2,medium,12,17,19
+1476,37,29,ROI + equalization + dual_vertical,8,medium,15,22,14
+1477,29,29,ROI + equalization + dual_vertical,0,medium,12,17,17
+1478,20,26,ROI + equalization + dual_vertical,-6,medium,10,10,16
+1479,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1480,25,29,ROI + equalization + dual_vertical,-4,medium,11,14,18
+1481,25,28,ROI + equalization + dual_vertical,-3,medium,9,16,19
+1482,24,27,ROI + equalization + dual_vertical,-3,medium,11,13,16
+1483,24,31,ROI + equalization + dual_vertical,-7,medium,11,13,20
+1484,29,30,ROI + equalization + dual_vertical,-1,medium,6,23,24
+1485,24,34,ROI + equalization + dual_vertical,-10,medium,11,13,23
+1486,26,30,ROI + equalization + dual_vertical,-4,medium,9,17,21
+1487,29,37,ROI + equalization + dual_vertical,-8,crowded,12,17,25
+1488,29,37,ROI + equalization + dual_vertical,-8,crowded,9,20,28
+1489,15,35,ROI + equalization + dual_vertical,-20,medium,7,8,28
+1490,23,34,ROI + equalization + dual_vertical,-11,medium,10,13,24
+1491,28,31,ROI + equalization + dual_vertical,-3,medium,13,15,18
+1492,23,32,ROI + equalization + dual_vertical,-9,medium,16,7,16
+1493,24,35,ROI + equalization + dual_vertical,-11,medium,13,11,22
+1494,26,32,ROI + equalization + dual_vertical,-6,medium,14,12,18
+1495,19,33,ROI + equalization + dual_vertical,-14,medium,8,11,25
+1496,18,34,ROI + equalization + dual_vertical,-16,medium,10,8,24
+1497,26,37,ROI + equalization + dual_vertical,-11,crowded,14,12,23
+1498,24,39,ROI + equalization + dual_vertical,-15,crowded,13,11,26
+1499,33,40,ROI + equalization + dual_vertical,-7,crowded,11,22,29
+1500,32,45,ROI + equalization + dual_vertical,-13,crowded,13,19,32
+1501,38,45,ROI + equalization + dual_vertical,-7,crowded,15,23,30
+1502,31,45,ROI + equalization + dual_vertical,-14,crowded,12,19,33
+1503,37,47,ROI + equalization + dual_vertical,-10,crowded,12,25,35
+1504,31,47,ROI + equalization + dual_vertical,-16,crowded,14,17,33
+1505,44,47,ROI + equalization + dual_vertical,-3,crowded,16,28,31
+1506,44,44,ROI + equalization + dual_vertical,0,crowded,19,25,25
+1507,47,41,ROI + equalization + dual_vertical,6,crowded,17,30,24
+1508,39,38,ROI + equalization + dual_vertical,1,crowded,15,24,23
+1509,43,43,ROI + equalization + dual_vertical,0,crowded,12,31,31
+1510,44,43,ROI + equalization + dual_vertical,1,crowded,11,33,32
+1511,44,42,ROI + equalization + dual_vertical,2,crowded,10,34,32
+1512,40,41,ROI + equalization + dual_vertical,-1,crowded,12,28,29
+1513,28,39,ROI + equalization + dual_vertical,-11,crowded,10,18,29
+1514,26,39,ROI + equalization + dual_vertical,-13,crowded,12,14,27
+1515,28,37,ROI + equalization + dual_vertical,-9,crowded,11,17,26
+1516,32,37,ROI + equalization + dual_vertical,-5,crowded,11,21,26
+1517,32,34,ROI + equalization + dual_vertical,-2,medium,7,25,27
+1518,31,34,ROI + equalization + dual_vertical,-3,medium,10,21,24
+1519,28,34,ROI + equalization + dual_vertical,-6,medium,12,16,22
+1520,29,33,ROI + equalization + dual_vertical,-4,medium,12,17,21
+1521,29,33,ROI + equalization + dual_vertical,-4,medium,14,15,19
+1522,25,31,ROI + equalization + dual_vertical,-6,medium,13,12,18
+1523,28,33,ROI + equalization + dual_vertical,-5,medium,13,15,20
+1524,26,30,ROI + equalization + dual_vertical,-4,medium,12,14,18
+1525,24,29,ROI + equalization + dual_vertical,-5,medium,11,13,18
+1526,22,30,ROI + equalization + dual_vertical,-8,medium,9,13,21
+1527,27,27,ROI + equalization + dual_vertical,0,medium,8,19,19
+1528,34,27,ROI + equalization + dual_vertical,7,medium,12,22,15
+1529,29,28,ROI + equalization + dual_vertical,1,medium,11,18,17
+1530,31,28,ROI + equalization + dual_vertical,3,medium,11,20,17
+1531,27,31,ROI + equalization + dual_vertical,-4,medium,15,12,16
+1532,32,33,ROI + equalization + dual_vertical,-1,medium,13,19,20
+1533,28,34,ROI + equalization + dual_vertical,-6,medium,13,15,21
+1534,32,37,ROI + equalization + dual_vertical,-5,crowded,15,17,22
+1535,38,34,ROI + equalization + dual_vertical,4,medium,14,24,20
+1536,35,39,ROI + equalization + dual_vertical,-4,crowded,15,20,24
+1537,25,34,ROI + equalization + dual_vertical,-9,medium,7,18,27
+1538,35,39,ROI + equalization + dual_vertical,-4,crowded,9,26,30
+1539,31,39,ROI + equalization + dual_vertical,-8,crowded,9,22,30
+1540,29,37,ROI + equalization + dual_vertical,-8,crowded,14,15,23
+1541,26,33,ROI + equalization + dual_vertical,-7,medium,9,17,24
+1542,21,35,ROI + equalization + dual_vertical,-14,medium,10,11,25
+1543,31,41,ROI + equalization + dual_vertical,-10,crowded,12,19,29
+1544,24,37,ROI + equalization + dual_vertical,-13,crowded,10,14,27
+1545,32,42,ROI + equalization + dual_vertical,-10,crowded,11,21,31
+1546,27,41,ROI + equalization + dual_vertical,-14,crowded,11,16,30
+1547,23,39,ROI + equalization + dual_vertical,-16,crowded,10,13,29
+1548,23,40,ROI + equalization + dual_vertical,-17,crowded,10,13,30
+1549,26,39,ROI + equalization + dual_vertical,-13,crowded,11,15,28
+1550,27,38,ROI + equalization + dual_vertical,-11,crowded,12,15,26
+1551,34,41,ROI + equalization + dual_vertical,-7,crowded,13,21,28
+1552,34,40,ROI + equalization + dual_vertical,-6,crowded,13,21,27
+1553,40,43,ROI + equalization + dual_vertical,-3,crowded,17,23,26
+1554,35,42,ROI + equalization + dual_vertical,-7,crowded,17,18,25
+1555,31,44,ROI + equalization + dual_vertical,-13,crowded,14,17,30
+1556,38,45,ROI + equalization + dual_vertical,-7,crowded,17,21,28
+1557,36,45,ROI + equalization + dual_vertical,-9,crowded,12,24,33
+1558,46,47,ROI + equalization + dual_vertical,-1,crowded,16,30,31
+1559,49,45,ROI + equalization + dual_vertical,4,crowded,13,36,32
+1560,46,46,ROI + equalization + dual_vertical,0,crowded,17,29,29
+1561,46,46,ROI + equalization + dual_vertical,0,crowded,17,29,29
+1562,47,44,ROI + equalization + dual_vertical,3,crowded,16,31,28
+1563,35,38,ROI + equalization + dual_vertical,-3,crowded,13,22,25
+1564,34,34,ROI + equalization + dual_vertical,0,medium,17,17,17
+1565,31,33,ROI + equalization + dual_vertical,-2,medium,14,17,19
+1566,25,32,ROI + equalization + dual_vertical,-7,medium,12,13,20
+1567,26,33,ROI + equalization + dual_vertical,-7,medium,12,14,21
+1568,27,32,ROI + equalization + dual_vertical,-5,medium,12,15,20
+1569,23,28,ROI + equalization + dual_vertical,-5,medium,12,11,16
+1570,30,25,ROI + equalization + dual_vertical,5,medium,10,20,15
+1571,29,23,ROI + equalization + dual_vertical,6,quiet,10,19,13
+1572,24,22,ROI + equalization + dual_vertical,2,quiet,11,13,11
+1573,23,22,ROI + equalization + dual_vertical,1,quiet,12,11,10
+1574,27,23,ROI + equalization + dual_vertical,4,quiet,9,18,14
+1575,22,25,ROI + equalization + dual_vertical,-3,medium,12,10,13
+1576,23,27,ROI + equalization + dual_vertical,-4,medium,12,11,15
+1577,29,26,ROI + equalization + dual_vertical,3,medium,13,16,13
+1578,27,29,ROI + equalization + dual_vertical,-2,medium,12,15,17
+1579,27,28,ROI + equalization + dual_vertical,-1,medium,11,16,17
+1580,28,29,ROI + equalization + dual_vertical,-1,medium,12,16,17
+1581,23,30,ROI + equalization + dual_vertical,-7,medium,10,13,20
+1582,25,30,ROI + equalization + dual_vertical,-5,medium,11,14,19
+1583,16,30,ROI + equalization + dual_vertical,-14,medium,7,9,23
+1584,16,31,ROI + equalization + dual_vertical,-15,medium,10,6,21
+1585,16,29,ROI + equalization + dual_vertical,-13,medium,8,8,21
+1586,13,32,ROI + equalization + dual_vertical,-19,medium,7,6,25
+1587,14,31,ROI + equalization + dual_vertical,-17,medium,8,6,23
+1588,22,30,ROI + equalization + dual_vertical,-8,medium,9,13,21
+1589,24,32,ROI + equalization + dual_vertical,-8,medium,15,9,17
+1590,20,32,ROI + equalization + dual_vertical,-12,medium,10,10,22
+1591,23,34,ROI + equalization + dual_vertical,-11,medium,12,11,22
+1592,19,33,ROI + equalization + dual_vertical,-14,medium,11,8,22
+1593,19,33,ROI + equalization + dual_vertical,-14,medium,10,9,23
+1594,23,32,ROI + equalization + dual_vertical,-9,medium,14,9,18
+1595,23,30,ROI + equalization + dual_vertical,-7,medium,14,9,16
+1596,18,28,ROI + equalization + dual_vertical,-10,medium,13,5,15
+1597,22,30,ROI + equalization + dual_vertical,-8,medium,13,9,17
+1598,26,36,ROI + equalization + dual_vertical,-10,crowded,16,10,20
+1599,26,35,ROI + equalization + dual_vertical,-9,medium,15,11,20
+1600,28,35,ROI + equalization + dual_vertical,-7,medium,15,13,20
+1601,28,30,ROI + equalization + dual_vertical,-2,medium,15,13,15
+1602,23,29,ROI + equalization + dual_vertical,-6,medium,13,10,16
+1603,28,29,ROI + equalization + dual_vertical,-1,medium,11,17,18
+1604,26,33,ROI + equalization + dual_vertical,-7,medium,10,16,23
+1605,29,32,ROI + equalization + dual_vertical,-3,medium,12,17,20
+1606,34,34,ROI + equalization + dual_vertical,0,medium,19,15,15
+1607,31,34,ROI + equalization + dual_vertical,-3,medium,16,15,18
+1608,29,35,ROI + equalization + dual_vertical,-6,medium,15,14,20
+1609,30,31,ROI + equalization + dual_vertical,-1,medium,12,18,19
+1610,25,29,ROI + equalization + dual_vertical,-4,medium,11,14,18
+1611,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1612,33,27,ROI + equalization + dual_vertical,6,medium,13,20,14
+1613,35,30,ROI + equalization + dual_vertical,5,medium,15,20,15
+1614,32,31,ROI + equalization + dual_vertical,1,medium,11,21,20
+1615,40,29,ROI + equalization + dual_vertical,11,medium,15,25,14
+1616,36,32,ROI + equalization + dual_vertical,4,medium,13,23,19
+1617,33,36,ROI + equalization + dual_vertical,-3,crowded,16,17,20
+1618,32,35,ROI + equalization + dual_vertical,-3,medium,15,17,20
+1619,37,37,ROI + equalization + dual_vertical,0,crowded,17,20,20
+1620,35,30,ROI + equalization + dual_vertical,5,medium,12,23,18
+1621,29,32,ROI + equalization + dual_vertical,-3,medium,8,21,24
+1622,28,33,ROI + equalization + dual_vertical,-5,medium,12,16,21
+1623,32,37,ROI + equalization + dual_vertical,-5,crowded,11,21,26
+1624,34,37,ROI + equalization + dual_vertical,-3,crowded,13,21,24
+1625,33,33,ROI + equalization + dual_vertical,0,medium,13,20,20
+1626,35,40,ROI + equalization + dual_vertical,-5,crowded,10,25,30
+1627,36,42,ROI + equalization + dual_vertical,-6,crowded,13,23,29
+1628,39,43,ROI + equalization + dual_vertical,-4,crowded,13,26,30
+1629,42,41,ROI + equalization + dual_vertical,1,crowded,9,33,32
+1630,42,41,ROI + equalization + dual_vertical,1,crowded,8,34,33
+1631,38,43,ROI + equalization + dual_vertical,-5,crowded,10,28,33
+1632,35,42,ROI + equalization + dual_vertical,-7,crowded,10,25,32
+1633,37,46,ROI + equalization + dual_vertical,-9,crowded,12,25,34
+1634,36,45,ROI + equalization + dual_vertical,-9,crowded,10,26,35
+1635,30,44,ROI + equalization + dual_vertical,-14,crowded,10,20,34
+1636,34,41,ROI + equalization + dual_vertical,-7,crowded,14,20,27
+1637,40,45,ROI + equalization + dual_vertical,-5,crowded,19,21,26
+1638,42,41,ROI + equalization + dual_vertical,1,crowded,15,27,26
+1639,49,45,ROI + equalization + dual_vertical,4,crowded,14,35,31
+1640,43,43,ROI + equalization + dual_vertical,0,crowded,12,31,31
+1641,38,40,ROI + equalization + dual_vertical,-2,crowded,17,21,23
+1642,42,40,ROI + equalization + dual_vertical,2,crowded,14,28,26
+1643,39,44,ROI + equalization + dual_vertical,-5,crowded,12,27,32
+1644,31,45,ROI + equalization + dual_vertical,-14,crowded,11,20,34
+1645,28,44,ROI + equalization + dual_vertical,-16,crowded,12,16,32
+1646,36,44,ROI + equalization + dual_vertical,-8,crowded,12,24,32
+1647,40,44,ROI + equalization + dual_vertical,-4,crowded,13,27,31
+1648,31,44,ROI + equalization + dual_vertical,-13,crowded,11,20,33
+1649,32,41,ROI + equalization + dual_vertical,-9,crowded,12,20,29
+1650,44,45,ROI + equalization + dual_vertical,-1,crowded,16,28,29
+1651,44,48,ROI + equalization + dual_vertical,-4,crowded,17,27,31
+1652,52,47,ROI + equalization + dual_vertical,5,crowded,16,36,31
+1653,51,44,ROI + equalization + dual_vertical,7,crowded,16,35,28
+1654,41,38,ROI + equalization + dual_vertical,3,crowded,10,31,28
+1655,34,41,ROI + equalization + dual_vertical,-7,crowded,12,22,29
+1656,49,43,ROI + equalization + dual_vertical,6,crowded,20,29,23
+1657,60,39,ROI + equalization + dual_vertical,21,crowded,22,38,17
+1658,43,40,ROI + equalization + dual_vertical,3,crowded,12,31,28
+1659,30,38,ROI + equalization + dual_vertical,-8,crowded,11,19,27
+1660,30,34,ROI + equalization + dual_vertical,-4,medium,13,17,21
+1661,31,37,ROI + equalization + dual_vertical,-6,crowded,11,20,26
+1662,24,35,ROI + equalization + dual_vertical,-11,medium,8,16,27
+1663,30,33,ROI + equalization + dual_vertical,-3,medium,8,22,25
+1664,25,36,ROI + equalization + dual_vertical,-11,crowded,10,15,26
+1665,28,36,ROI + equalization + dual_vertical,-8,crowded,14,14,22
+1666,28,34,ROI + equalization + dual_vertical,-6,medium,11,17,23
+1667,31,32,ROI + equalization + dual_vertical,-1,medium,11,20,21
+1668,30,28,ROI + equalization + dual_vertical,2,medium,10,20,18
+1669,25,27,ROI + equalization + dual_vertical,-2,medium,10,15,17
+1670,22,29,ROI + equalization + dual_vertical,-7,medium,10,12,19
+1671,32,32,ROI + equalization + dual_vertical,0,medium,13,19,19
+1672,30,27,ROI + equalization + dual_vertical,3,medium,12,18,15
+1673,27,30,ROI + equalization + dual_vertical,-3,medium,14,13,16
+1674,26,28,ROI + equalization + dual_vertical,-2,medium,15,11,13
+1675,23,31,ROI + equalization + dual_vertical,-8,medium,12,11,19
+1676,23,28,ROI + equalization + dual_vertical,-5,medium,12,11,16
+1677,17,28,ROI + equalization + dual_vertical,-11,medium,10,7,18
+1678,20,27,ROI + equalization + dual_vertical,-7,medium,8,12,19
+1679,22,28,ROI + equalization + dual_vertical,-6,medium,11,11,17
+1680,28,29,ROI + equalization + dual_vertical,-1,medium,10,18,19
+1681,30,31,ROI + equalization + dual_vertical,-1,medium,14,16,17
+1682,24,32,ROI + equalization + dual_vertical,-8,medium,12,12,20
+1683,22,30,ROI + equalization + dual_vertical,-8,medium,11,11,19
+1684,23,31,ROI + equalization + dual_vertical,-8,medium,10,13,21
+1685,26,32,ROI + equalization + dual_vertical,-6,medium,11,15,21
+1686,26,30,ROI + equalization + dual_vertical,-4,medium,11,15,19
+1687,28,30,ROI + equalization + dual_vertical,-2,medium,14,14,16
+1688,23,26,ROI + equalization + dual_vertical,-3,medium,9,14,17
+1689,23,26,ROI + equalization + dual_vertical,-3,medium,8,15,18
+1690,19,23,ROI + equalization + dual_vertical,-4,quiet,8,11,15
+1691,21,25,ROI + equalization + dual_vertical,-4,medium,9,12,16
+1692,21,27,ROI + equalization + dual_vertical,-6,medium,12,9,15
+1693,18,26,ROI + equalization + dual_vertical,-8,medium,7,11,19
+1694,24,25,ROI + equalization + dual_vertical,-1,medium,7,17,18
+1695,18,24,ROI + equalization + dual_vertical,-6,quiet,5,13,19
+1696,23,22,ROI + equalization + dual_vertical,1,quiet,9,14,13
+1697,30,20,ROI + equalization + dual_vertical,10,quiet,9,21,11
+1698,30,20,ROI + equalization + dual_vertical,10,quiet,10,20,10
+1699,29,20,ROI + equalization + dual_vertical,9,quiet,7,22,13
+1700,30,21,ROI + equalization + dual_vertical,9,quiet,11,19,10
+1701,23,21,ROI + equalization + dual_vertical,2,quiet,9,14,12
+1702,24,21,ROI + equalization + dual_vertical,3,quiet,10,14,11
+1703,23,21,ROI + equalization + dual_vertical,2,quiet,9,14,12
+1704,23,22,ROI + equalization + dual_vertical,1,quiet,10,13,12
+1705,25,26,ROI + equalization + dual_vertical,-1,medium,12,13,14
+1706,25,27,ROI + equalization + dual_vertical,-2,medium,12,13,15
+1707,33,30,ROI + equalization + dual_vertical,3,medium,14,19,16
+1708,28,30,ROI + equalization + dual_vertical,-2,medium,12,16,18
+1709,27,34,ROI + equalization + dual_vertical,-7,medium,11,16,23
+1710,26,29,ROI + equalization + dual_vertical,-3,medium,10,16,19
+1711,26,30,ROI + equalization + dual_vertical,-4,medium,10,16,20
+1712,24,32,ROI + equalization + dual_vertical,-8,medium,10,14,22
+1713,28,29,ROI + equalization + dual_vertical,-1,medium,13,15,16
+1714,28,31,ROI + equalization + dual_vertical,-3,medium,13,15,18
+1715,27,36,ROI + equalization + dual_vertical,-9,crowded,12,15,24
+1716,32,35,ROI + equalization + dual_vertical,-3,medium,17,15,18
+1717,35,34,ROI + equalization + dual_vertical,1,medium,14,21,20
+1718,30,36,ROI + equalization + dual_vertical,-6,crowded,10,20,26
+1719,24,37,ROI + equalization + dual_vertical,-13,crowded,11,13,26
+1720,23,33,ROI + equalization + dual_vertical,-10,medium,9,14,24
+1721,31,38,ROI + equalization + dual_vertical,-7,crowded,11,20,27
+1722,35,31,ROI + equalization + dual_vertical,4,medium,12,23,19
+1723,36,27,ROI + equalization + dual_vertical,9,medium,12,24,15
+1724,31,28,ROI + equalization + dual_vertical,3,medium,9,22,19
+1725,26,27,ROI + equalization + dual_vertical,-1,medium,9,17,18
+1726,27,25,ROI + equalization + dual_vertical,2,medium,7,20,18
+1727,27,27,ROI + equalization + dual_vertical,0,medium,9,18,18
+1728,30,27,ROI + equalization + dual_vertical,3,medium,9,21,18
+1729,31,32,ROI + equalization + dual_vertical,-1,medium,11,20,21
+1730,34,32,ROI + equalization + dual_vertical,2,medium,10,24,22
+1731,28,31,ROI + equalization + dual_vertical,-3,medium,9,19,22
+1732,29,26,ROI + equalization + dual_vertical,3,medium,8,21,18
+1733,24,26,ROI + equalization + dual_vertical,-2,medium,7,17,19
+1734,23,25,ROI + equalization + dual_vertical,-2,medium,6,17,19
+1735,23,25,ROI + equalization + dual_vertical,-2,medium,9,14,16
+1736,28,28,ROI + equalization + dual_vertical,0,medium,7,21,21
+1737,18,28,ROI + equalization + dual_vertical,-10,medium,6,12,22
+1738,26,27,ROI + equalization + dual_vertical,-1,medium,8,18,19
+1739,28,30,ROI + equalization + dual_vertical,-2,medium,9,19,21
+1740,30,33,ROI + equalization + dual_vertical,-3,medium,12,18,21
+1741,31,34,ROI + equalization + dual_vertical,-3,medium,12,19,22
+1742,28,31,ROI + equalization + dual_vertical,-3,medium,11,17,20
+1743,35,30,ROI + equalization + dual_vertical,5,medium,16,19,14
+1744,28,36,ROI + equalization + dual_vertical,-8,crowded,10,18,26
+1745,22,34,ROI + equalization + dual_vertical,-12,medium,11,11,23
+1746,25,33,ROI + equalization + dual_vertical,-8,medium,11,14,22
+1747,29,36,ROI + equalization + dual_vertical,-7,crowded,11,18,25
+1748,28,33,ROI + equalization + dual_vertical,-5,medium,12,16,21
+1749,22,33,ROI + equalization + dual_vertical,-11,medium,11,11,22
+1750,29,29,ROI + equalization + dual_vertical,0,medium,11,18,18
+1751,25,32,ROI + equalization + dual_vertical,-7,medium,13,12,19
+1752,30,31,ROI + equalization + dual_vertical,-1,medium,14,16,17
+1753,19,30,ROI + equalization + dual_vertical,-11,medium,11,8,19
+1754,21,30,ROI + equalization + dual_vertical,-9,medium,9,12,21
+1755,21,29,ROI + equalization + dual_vertical,-8,medium,11,10,18
+1756,27,33,ROI + equalization + dual_vertical,-6,medium,15,12,18
+1757,30,39,ROI + equalization + dual_vertical,-9,crowded,13,17,26
+1758,36,41,ROI + equalization + dual_vertical,-5,crowded,15,21,26
+1759,38,41,ROI + equalization + dual_vertical,-3,crowded,16,22,25
+1760,33,39,ROI + equalization + dual_vertical,-6,crowded,19,14,20
+1761,33,37,ROI + equalization + dual_vertical,-4,crowded,16,17,21
+1762,41,38,ROI + equalization + dual_vertical,3,crowded,16,25,22
+1763,43,34,ROI + equalization + dual_vertical,9,medium,15,28,19
+1764,37,33,ROI + equalization + dual_vertical,4,medium,12,25,21
+1765,34,32,ROI + equalization + dual_vertical,2,medium,15,19,17
+1766,36,34,ROI + equalization + dual_vertical,2,medium,15,21,19
+1767,34,30,ROI + equalization + dual_vertical,4,medium,14,20,16
+1768,29,33,ROI + equalization + dual_vertical,-4,medium,11,18,22
+1769,23,35,ROI + equalization + dual_vertical,-12,medium,7,16,28
+1770,27,37,ROI + equalization + dual_vertical,-10,crowded,13,14,24
+1771,24,35,ROI + equalization + dual_vertical,-11,medium,12,12,23
+1772,28,35,ROI + equalization + dual_vertical,-7,medium,11,17,24
+1773,30,36,ROI + equalization + dual_vertical,-6,crowded,10,20,26
+1774,27,34,ROI + equalization + dual_vertical,-7,medium,12,15,22
+1775,26,33,ROI + equalization + dual_vertical,-7,medium,10,16,23
+1776,26,32,ROI + equalization + dual_vertical,-6,medium,8,18,24
+1777,27,32,ROI + equalization + dual_vertical,-5,medium,9,18,23
+1778,37,32,ROI + equalization + dual_vertical,5,medium,14,23,18
+1779,38,32,ROI + equalization + dual_vertical,6,medium,14,24,18
+1780,30,32,ROI + equalization + dual_vertical,-2,medium,12,18,20
+1781,31,35,ROI + equalization + dual_vertical,-4,medium,13,18,22
+1782,32,35,ROI + equalization + dual_vertical,-3,medium,11,21,24
+1783,30,32,ROI + equalization + dual_vertical,-2,medium,12,18,20
+1784,33,34,ROI + equalization + dual_vertical,-1,medium,15,18,19
+1785,35,36,ROI + equalization + dual_vertical,-1,crowded,17,18,19
+1786,35,35,ROI + equalization + dual_vertical,0,medium,16,19,19
+1787,33,31,ROI + equalization + dual_vertical,2,medium,12,21,19
+1788,30,32,ROI + equalization + dual_vertical,-2,medium,12,18,20
+1789,34,32,ROI + equalization + dual_vertical,2,medium,10,24,22
+1790,43,31,ROI + equalization + dual_vertical,12,medium,14,29,17
+1791,33,30,ROI + equalization + dual_vertical,3,medium,10,23,20
+1792,35,32,ROI + equalization + dual_vertical,3,medium,12,23,20
+1793,38,34,ROI + equalization + dual_vertical,4,medium,16,22,18
+1794,40,37,ROI + equalization + dual_vertical,3,crowded,14,26,23
+1795,39,39,ROI + equalization + dual_vertical,0,crowded,19,20,20
+1796,36,40,ROI + equalization + dual_vertical,-4,crowded,16,20,24
+1797,46,37,ROI + equalization + dual_vertical,9,crowded,13,33,24
+1798,50,39,ROI + equalization + dual_vertical,11,crowded,14,36,25
+1799,49,43,ROI + equalization + dual_vertical,6,crowded,18,31,25
+1800,54,38,ROI + equalization + dual_vertical,16,crowded,13,41,25
+1801,43,37,ROI + equalization + dual_vertical,6,crowded,11,32,26
+1802,37,38,ROI + equalization + dual_vertical,-1,crowded,12,25,26
+1803,42,37,ROI + equalization + dual_vertical,5,crowded,8,34,29
+1804,44,34,ROI + equalization + dual_vertical,10,medium,13,31,21
+1805,44,37,ROI + equalization + dual_vertical,7,crowded,11,33,26
+1806,39,36,ROI + equalization + dual_vertical,3,crowded,13,26,23
+1807,34,41,ROI + equalization + dual_vertical,-7,crowded,12,22,29
+1808,48,44,ROI + equalization + dual_vertical,4,crowded,10,38,34
+1809,41,45,ROI + equalization + dual_vertical,-4,crowded,9,32,36
+1810,33,44,ROI + equalization + dual_vertical,-11,crowded,8,25,36
+1811,32,41,ROI + equalization + dual_vertical,-9,crowded,12,20,29
+1812,42,43,ROI + equalization + dual_vertical,-1,crowded,12,30,31
+1813,44,44,ROI + equalization + dual_vertical,0,crowded,16,28,28
+1814,44,38,ROI + equalization + dual_vertical,6,crowded,13,31,25
+1815,43,37,ROI + equalization + dual_vertical,6,crowded,16,27,21
+1816,33,33,ROI + equalization + dual_vertical,0,medium,10,23,23
+1817,38,32,ROI + equalization + dual_vertical,6,medium,11,27,21
+1818,42,31,ROI + equalization + dual_vertical,11,medium,9,33,22
+1819,35,31,ROI + equalization + dual_vertical,4,medium,9,26,22
+1820,28,28,ROI + equalization + dual_vertical,0,medium,11,17,17
+1821,31,30,ROI + equalization + dual_vertical,1,medium,10,21,20
+1822,37,34,ROI + equalization + dual_vertical,3,medium,15,22,19
+1823,44,36,ROI + equalization + dual_vertical,8,crowded,16,28,20
+1824,34,33,ROI + equalization + dual_vertical,1,medium,14,20,19
+1825,36,32,ROI + equalization + dual_vertical,4,medium,12,24,20
+1826,28,32,ROI + equalization + dual_vertical,-4,medium,9,19,23
+1827,32,31,ROI + equalization + dual_vertical,1,medium,12,20,19
+1828,29,27,ROI + equalization + dual_vertical,2,medium,11,18,16
+1829,34,29,ROI + equalization + dual_vertical,5,medium,12,22,17
+1830,37,29,ROI + equalization + dual_vertical,8,medium,8,29,21
+1831,35,30,ROI + equalization + dual_vertical,5,medium,15,20,15
+1832,33,35,ROI + equalization + dual_vertical,-2,medium,16,17,19
+1833,43,40,ROI + equalization + dual_vertical,3,crowded,17,26,23
+1834,41,41,ROI + equalization + dual_vertical,0,crowded,10,31,31
+1835,49,44,ROI + equalization + dual_vertical,5,crowded,12,37,32
+1836,44,42,ROI + equalization + dual_vertical,2,crowded,13,31,29
+1837,47,36,ROI + equalization + dual_vertical,11,crowded,14,33,22
+1838,37,36,ROI + equalization + dual_vertical,1,crowded,15,22,21
+1839,33,37,ROI + equalization + dual_vertical,-4,crowded,12,21,25
+1840,35,35,ROI + equalization + dual_vertical,0,medium,10,25,25
+1841,34,37,ROI + equalization + dual_vertical,-3,crowded,9,25,28
+1842,34,41,ROI + equalization + dual_vertical,-7,crowded,11,23,30
+1843,42,40,ROI + equalization + dual_vertical,2,crowded,12,30,28
+1844,37,40,ROI + equalization + dual_vertical,-3,crowded,11,26,29
+1845,45,42,ROI + equalization + dual_vertical,3,crowded,14,31,28
+1846,48,40,ROI + equalization + dual_vertical,8,crowded,12,36,28
+1847,38,41,ROI + equalization + dual_vertical,-3,crowded,12,26,29
+1848,43,45,ROI + equalization + dual_vertical,-2,crowded,15,28,30
+1849,45,42,ROI + equalization + dual_vertical,3,crowded,14,31,28
+1850,46,39,ROI + equalization + dual_vertical,7,crowded,18,28,21
+1851,36,36,ROI + equalization + dual_vertical,0,crowded,14,22,22
+1852,33,33,ROI + equalization + dual_vertical,0,medium,10,23,23
+1853,36,35,ROI + equalization + dual_vertical,1,medium,14,22,21
+1854,40,35,ROI + equalization + dual_vertical,5,medium,12,28,23
+1855,38,39,ROI + equalization + dual_vertical,-1,crowded,11,27,28
+1856,40,36,ROI + equalization + dual_vertical,4,crowded,13,27,23
+1857,45,33,ROI + equalization + dual_vertical,12,medium,13,32,20
+1858,33,35,ROI + equalization + dual_vertical,-2,medium,11,22,24
+1859,38,33,ROI + equalization + dual_vertical,5,medium,12,26,21
+1860,35,33,ROI + equalization + dual_vertical,2,medium,10,25,23
+1861,38,36,ROI + equalization + dual_vertical,2,crowded,16,22,20
+1862,32,37,ROI + equalization + dual_vertical,-5,crowded,12,20,25
+1863,36,35,ROI + equalization + dual_vertical,1,medium,13,23,22
+1864,33,31,ROI + equalization + dual_vertical,2,medium,12,21,19
+1865,34,30,ROI + equalization + dual_vertical,4,medium,14,20,16
+1866,36,30,ROI + equalization + dual_vertical,6,medium,14,22,16
+1867,29,26,ROI + equalization + dual_vertical,3,medium,12,17,14
+1868,32,26,ROI + equalization + dual_vertical,6,medium,8,24,18
+1869,33,26,ROI + equalization + dual_vertical,7,medium,9,24,17
+1870,34,28,ROI + equalization + dual_vertical,6,medium,12,22,16
+1871,34,30,ROI + equalization + dual_vertical,4,medium,13,21,17
+1872,27,32,ROI + equalization + dual_vertical,-5,medium,9,18,23
+1873,27,29,ROI + equalization + dual_vertical,-2,medium,10,17,19
+1874,25,27,ROI + equalization + dual_vertical,-2,medium,11,14,16
+1875,28,27,ROI + equalization + dual_vertical,1,medium,11,17,16
+1876,31,27,ROI + equalization + dual_vertical,4,medium,12,19,15
+1877,29,27,ROI + equalization + dual_vertical,2,medium,13,16,14
+1878,27,26,ROI + equalization + dual_vertical,1,medium,10,17,16
+1879,28,30,ROI + equalization + dual_vertical,-2,medium,12,16,18
+1880,27,31,ROI + equalization + dual_vertical,-4,medium,10,17,21
+1881,33,30,ROI + equalization + dual_vertical,3,medium,9,24,21
+1882,35,30,ROI + equalization + dual_vertical,5,medium,11,24,19
+1883,29,33,ROI + equalization + dual_vertical,-4,medium,10,19,23
+1884,32,35,ROI + equalization + dual_vertical,-3,medium,12,20,23
+1885,37,32,ROI + equalization + dual_vertical,5,medium,14,23,18
+1886,33,33,ROI + equalization + dual_vertical,0,medium,14,19,19
+1887,32,29,ROI + equalization + dual_vertical,3,medium,10,22,19
+1888,28,26,ROI + equalization + dual_vertical,2,medium,6,22,20
+1889,29,30,ROI + equalization + dual_vertical,-1,medium,11,18,19
+1890,28,28,ROI + equalization + dual_vertical,0,medium,8,20,20
+1891,32,29,ROI + equalization + dual_vertical,3,medium,12,20,17
+1892,29,28,ROI + equalization + dual_vertical,1,medium,15,14,13
+1893,28,27,ROI + equalization + dual_vertical,1,medium,14,14,13
+1894,29,26,ROI + equalization + dual_vertical,3,medium,9,20,17
+1895,24,29,ROI + equalization + dual_vertical,-5,medium,10,14,19
+1896,23,30,ROI + equalization + dual_vertical,-7,medium,10,13,20
+1897,24,30,ROI + equalization + dual_vertical,-6,medium,11,13,19
+1898,31,27,ROI + equalization + dual_vertical,4,medium,10,21,17
+1899,34,30,ROI + equalization + dual_vertical,4,medium,13,21,17
+1900,32,32,ROI + equalization + dual_vertical,0,medium,11,21,21
+1901,35,33,ROI + equalization + dual_vertical,2,medium,13,22,20
+1902,38,34,ROI + equalization + dual_vertical,4,medium,15,23,19
+1903,32,31,ROI + equalization + dual_vertical,1,medium,13,19,18
+1904,31,30,ROI + equalization + dual_vertical,1,medium,16,15,14
+1905,32,28,ROI + equalization + dual_vertical,4,medium,13,19,15
+1906,27,31,ROI + equalization + dual_vertical,-4,medium,11,16,20
+1907,28,33,ROI + equalization + dual_vertical,-5,medium,9,19,24
+1908,34,33,ROI + equalization + dual_vertical,1,medium,13,21,20
+1909,30,29,ROI + equalization + dual_vertical,1,medium,12,18,17
+1910,35,30,ROI + equalization + dual_vertical,5,medium,15,20,15
+1911,31,29,ROI + equalization + dual_vertical,2,medium,13,18,16
+1912,29,29,ROI + equalization + dual_vertical,0,medium,15,14,14
+1913,30,35,ROI + equalization + dual_vertical,-5,medium,11,19,24
+1914,31,34,ROI + equalization + dual_vertical,-3,medium,15,16,19
+1915,36,33,ROI + equalization + dual_vertical,3,medium,15,21,18
+1916,31,31,ROI + equalization + dual_vertical,0,medium,12,19,19
+1917,27,32,ROI + equalization + dual_vertical,-5,medium,8,19,24
+1918,39,36,ROI + equalization + dual_vertical,3,crowded,12,27,24
+1919,35,39,ROI + equalization + dual_vertical,-4,crowded,10,25,29
+1920,34,36,ROI + equalization + dual_vertical,-2,crowded,9,25,27
+1921,28,35,ROI + equalization + dual_vertical,-7,medium,6,22,29
+1922,24,28,ROI + equalization + dual_vertical,-4,medium,6,18,22
+1923,21,29,ROI + equalization + dual_vertical,-8,medium,10,11,19
+1924,23,26,ROI + equalization + dual_vertical,-3,medium,9,14,17
+1925,21,25,ROI + equalization + dual_vertical,-4,medium,9,12,16
+1926,26,28,ROI + equalization + dual_vertical,-2,medium,10,16,18
+1927,23,31,ROI + equalization + dual_vertical,-8,medium,10,13,21
+1928,28,29,ROI + equalization + dual_vertical,-1,medium,9,19,20
+1929,26,29,ROI + equalization + dual_vertical,-3,medium,8,18,21
+1930,28,30,ROI + equalization + dual_vertical,-2,medium,8,20,22
+1931,26,32,ROI + equalization + dual_vertical,-6,medium,10,16,22
+1932,26,29,ROI + equalization + dual_vertical,-3,medium,9,17,20
+1933,30,30,ROI + equalization + dual_vertical,0,medium,10,20,20
+1934,27,30,ROI + equalization + dual_vertical,-3,medium,12,15,18
+1935,27,28,ROI + equalization + dual_vertical,-1,medium,8,19,20
+1936,30,26,ROI + equalization + dual_vertical,4,medium,10,20,16
+1937,28,29,ROI + equalization + dual_vertical,-1,medium,11,17,18
+1938,36,26,ROI + equalization + dual_vertical,10,medium,11,25,15
+1939,35,25,ROI + equalization + dual_vertical,10,medium,12,23,13
+1940,34,28,ROI + equalization + dual_vertical,6,medium,10,24,18
+1941,37,25,ROI + equalization + dual_vertical,12,medium,12,25,13
+1942,36,25,ROI + equalization + dual_vertical,11,medium,9,27,16
+1943,27,24,ROI + equalization + dual_vertical,3,quiet,10,17,14
+1944,34,24,ROI + equalization + dual_vertical,10,quiet,13,21,11
+1945,34,27,ROI + equalization + dual_vertical,7,medium,15,19,12
+1946,28,30,ROI + equalization + dual_vertical,-2,medium,13,15,17
+1947,36,32,ROI + equalization + dual_vertical,4,medium,14,22,18
+1948,31,29,ROI + equalization + dual_vertical,2,medium,12,19,17
+1949,29,27,ROI + equalization + dual_vertical,2,medium,11,18,16
+1950,34,28,ROI + equalization + dual_vertical,6,medium,15,19,13
+1951,40,32,ROI + equalization + dual_vertical,8,medium,15,25,17
+1952,33,33,ROI + equalization + dual_vertical,0,medium,11,22,22
+1953,39,32,ROI + equalization + dual_vertical,7,medium,13,26,19
+1954,35,28,ROI + equalization + dual_vertical,7,medium,13,22,15
+1955,27,27,ROI + equalization + dual_vertical,0,medium,15,12,12
+1956,32,26,ROI + equalization + dual_vertical,6,medium,12,20,14
+1957,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1958,27,26,ROI + equalization + dual_vertical,1,medium,13,14,13
+1959,34,28,ROI + equalization + dual_vertical,6,medium,16,18,12
+1960,27,28,ROI + equalization + dual_vertical,-1,medium,12,15,16
+1961,35,29,ROI + equalization + dual_vertical,6,medium,11,24,18
+1962,29,30,ROI + equalization + dual_vertical,-1,medium,10,19,20
+1963,32,30,ROI + equalization + dual_vertical,2,medium,14,18,16
+1964,33,28,ROI + equalization + dual_vertical,5,medium,12,21,16
+1965,28,32,ROI + equalization + dual_vertical,-4,medium,14,14,18
+1966,36,32,ROI + equalization + dual_vertical,4,medium,14,22,18
+1967,33,29,ROI + equalization + dual_vertical,4,medium,12,21,17
+1968,29,29,ROI + equalization + dual_vertical,0,medium,11,18,18
+1969,28,25,ROI + equalization + dual_vertical,3,medium,6,22,19
+1970,33,30,ROI + equalization + dual_vertical,3,medium,13,20,17
+1971,36,29,ROI + equalization + dual_vertical,7,medium,14,22,15
+1972,31,28,ROI + equalization + dual_vertical,3,medium,13,18,15
+1973,26,28,ROI + equalization + dual_vertical,-2,medium,11,15,17
+1974,30,27,ROI + equalization + dual_vertical,3,medium,11,19,16
+1975,28,28,ROI + equalization + dual_vertical,0,medium,16,12,12
+1976,27,27,ROI + equalization + dual_vertical,0,medium,12,15,15
+1977,27,30,ROI + equalization + dual_vertical,-3,medium,15,12,15
+1978,27,30,ROI + equalization + dual_vertical,-3,medium,11,16,19
+1979,25,30,ROI + equalization + dual_vertical,-5,medium,13,12,17
+1980,31,30,ROI + equalization + dual_vertical,1,medium,12,19,18
+1981,33,29,ROI + equalization + dual_vertical,4,medium,11,22,18
+1982,43,34,ROI + equalization + dual_vertical,9,medium,15,28,19
+1983,42,33,ROI + equalization + dual_vertical,9,medium,14,28,19
+1984,39,35,ROI + equalization + dual_vertical,4,medium,17,22,18
+1985,34,36,ROI + equalization + dual_vertical,-2,crowded,15,19,21
+1986,40,31,ROI + equalization + dual_vertical,9,medium,14,26,17
+1987,34,26,ROI + equalization + dual_vertical,8,medium,14,20,12
+1988,29,26,ROI + equalization + dual_vertical,3,medium,12,17,14
+1989,26,26,ROI + equalization + dual_vertical,0,medium,11,15,15
+1990,29,28,ROI + equalization + dual_vertical,1,medium,13,16,15
+1991,30,28,ROI + equalization + dual_vertical,2,medium,11,19,17
+1992,24,28,ROI + equalization + dual_vertical,-4,medium,9,15,19
+1993,24,28,ROI + equalization + dual_vertical,-4,medium,8,16,20
+1994,26,28,ROI + equalization + dual_vertical,-2,medium,11,15,17
+1995,30,29,ROI + equalization + dual_vertical,1,medium,14,16,15
+1996,30,27,ROI + equalization + dual_vertical,3,medium,13,17,14
+1997,31,27,ROI + equalization + dual_vertical,4,medium,14,17,13
+1998,28,25,ROI + equalization + dual_vertical,3,medium,12,16,13
+1999,31,26,ROI + equalization + dual_vertical,5,medium,11,20,15
+2000,32,26,ROI + equalization + dual_vertical,6,medium,14,18,12
+801,31,31,YOLO26s,0,medium,26,5,5
+802,35,33,YOLO26s,2,medium,28,7,5
+803,35,36,YOLO26s,-1,crowded,27,8,9
+804,39,36,YOLO26s,3,crowded,29,10,7
+805,38,38,YOLO26s,0,crowded,27,11,11
+806,41,38,YOLO26s,3,crowded,32,9,6
+807,34,38,YOLO26s,-4,crowded,31,3,7
+808,40,37,YOLO26s,3,crowded,31,9,6
+809,42,37,YOLO26s,5,crowded,31,11,6
+810,38,38,YOLO26s,0,crowded,32,6,6
+811,33,36,YOLO26s,-3,crowded,30,3,6
+812,35,37,YOLO26s,-2,crowded,29,6,8
+813,40,41,YOLO26s,-1,crowded,34,6,7
+814,39,39,YOLO26s,0,crowded,35,4,4
+815,35,36,YOLO26s,-1,crowded,30,5,6
+816,35,37,YOLO26s,-2,crowded,32,3,5
+817,33,33,YOLO26s,0,medium,28,5,5
+818,26,31,YOLO26s,-5,medium,23,3,8
+819,35,33,YOLO26s,2,medium,24,11,9
+820,30,35,YOLO26s,-5,medium,24,6,11
+821,36,36,YOLO26s,0,crowded,30,6,6
+822,33,32,YOLO26s,1,medium,25,8,7
+823,26,30,YOLO26s,-4,medium,23,3,7
+824,29,31,YOLO26s,-2,medium,23,6,8
+825,31,32,YOLO26s,-1,medium,27,4,5
+826,27,30,YOLO26s,-3,medium,21,6,9
+827,28,29,YOLO26s,-1,medium,20,8,9
+828,27,29,YOLO26s,-2,medium,20,7,9
+829,31,30,YOLO26s,1,medium,22,9,8
+830,28,31,YOLO26s,-3,medium,22,6,9
+831,29,28,YOLO26s,1,medium,22,7,6
+832,28,26,YOLO26s,2,medium,18,10,8
+833,24,27,YOLO26s,-3,medium,16,8,11
+834,24,29,YOLO26s,-5,medium,20,4,9
+835,27,31,YOLO26s,-4,medium,22,5,9
+836,29,30,YOLO26s,-1,medium,23,6,7
+837,29,30,YOLO26s,-1,medium,23,6,7
+838,34,32,YOLO26s,2,medium,25,9,7
+839,33,32,YOLO26s,1,medium,25,8,7
+840,29,33,YOLO26s,-4,medium,22,7,11
+841,28,30,YOLO26s,-2,medium,21,7,9
+842,31,28,YOLO26s,3,medium,20,11,8
+843,26,29,YOLO26s,-3,medium,20,6,9
+844,32,29,YOLO26s,3,medium,23,9,6
+845,29,31,YOLO26s,-2,medium,21,8,10
+846,31,29,YOLO26s,2,medium,21,10,8
+847,30,29,YOLO26s,1,medium,22,8,7
+848,28,30,YOLO26s,-2,medium,20,8,10
+849,29,32,YOLO26s,-3,medium,22,7,10
+850,30,29,YOLO26s,1,medium,21,9,8
+851,31,30,YOLO26s,1,medium,20,11,10
+852,30,29,YOLO26s,1,medium,21,9,8
+853,29,32,YOLO26s,-3,medium,22,7,10
+854,34,33,YOLO26s,1,medium,26,8,7
+855,33,31,YOLO26s,2,medium,23,10,8
+856,30,32,YOLO26s,-2,medium,24,6,8
+857,33,32,YOLO26s,1,medium,25,8,7
+858,32,34,YOLO26s,-2,medium,26,6,8
+859,36,34,YOLO26s,2,medium,25,11,9
+860,41,36,YOLO26s,5,crowded,30,11,6
+861,39,36,YOLO26s,3,crowded,29,10,7
+862,33,34,YOLO26s,-1,medium,27,6,7
+863,30,33,YOLO26s,-3,medium,25,5,8
+864,28,29,YOLO26s,-1,medium,20,8,9
+865,37,30,YOLO26s,7,medium,24,13,6
+866,32,32,YOLO26s,0,medium,25,7,7
+867,39,36,YOLO26s,3,crowded,29,10,7
+868,39,37,YOLO26s,2,crowded,31,8,6
+869,41,35,YOLO26s,6,medium,30,11,5
+870,40,35,YOLO26s,5,medium,29,11,6
+871,40,36,YOLO26s,4,crowded,30,10,6
+872,40,31,YOLO26s,9,medium,24,16,7
+873,31,30,YOLO26s,1,medium,25,6,5
+874,29,28,YOLO26s,1,medium,22,7,6
+875,29,28,YOLO26s,1,medium,22,7,6
+876,29,27,YOLO26s,2,medium,22,7,5
+877,32,26,YOLO26s,6,medium,20,12,6
+878,30,28,YOLO26s,2,medium,22,8,6
+879,35,30,YOLO26s,5,medium,26,9,4
+880,31,32,YOLO26s,-1,medium,26,5,6
+881,35,31,YOLO26s,4,medium,26,9,5
+882,33,30,YOLO26s,3,medium,25,8,5
+883,31,30,YOLO26s,1,medium,22,9,8
+884,34,31,YOLO26s,3,medium,23,11,8
+885,32,31,YOLO26s,1,medium,24,8,7
+886,31,32,YOLO26s,-1,medium,21,10,11
+887,34,32,YOLO26s,2,medium,24,10,8
+888,33,33,YOLO26s,0,medium,26,7,7
+889,30,32,YOLO26s,-2,medium,25,5,7
+890,33,35,YOLO26s,-2,medium,27,6,8
+891,30,29,YOLO26s,1,medium,20,10,9
+892,29,30,YOLO26s,-1,medium,22,7,8
+893,30,33,YOLO26s,-3,medium,23,7,10
+894,36,38,YOLO26s,-2,crowded,27,9,11
+895,36,36,YOLO26s,0,crowded,28,8,8
+896,33,33,YOLO26s,0,medium,27,6,6
+897,32,35,YOLO26s,-3,medium,26,6,9
+898,37,34,YOLO26s,3,medium,27,10,7
+899,41,36,YOLO26s,5,crowded,28,13,8
+900,41,39,YOLO26s,2,crowded,29,12,10
+901,37,36,YOLO26s,1,crowded,27,10,9
+902,30,35,YOLO26s,-5,medium,26,4,9
+903,32,35,YOLO26s,-3,medium,25,7,10
+904,37,37,YOLO26s,0,crowded,26,11,11
+905,39,37,YOLO26s,2,crowded,28,11,9
+906,42,44,YOLO26s,-2,crowded,34,8,10
+907,40,42,YOLO26s,-2,crowded,33,7,9
+908,45,43,YOLO26s,2,crowded,35,10,8
+909,44,41,YOLO26s,3,crowded,34,10,7
+910,43,42,YOLO26s,1,crowded,33,10,9
+911,39,40,YOLO26s,-1,crowded,33,6,7
+912,40,37,YOLO26s,3,crowded,32,8,5
+913,41,39,YOLO26s,2,crowded,31,10,8
+914,41,38,YOLO26s,3,crowded,30,11,8
+915,40,40,YOLO26s,0,crowded,32,8,8
+916,34,40,YOLO26s,-6,crowded,32,2,8
+917,35,37,YOLO26s,-2,crowded,28,7,9
+918,37,34,YOLO26s,3,medium,26,11,8
+919,32,31,YOLO26s,1,medium,21,11,10
+920,32,33,YOLO26s,-1,medium,25,7,8
+921,33,34,YOLO26s,-1,medium,24,9,10
+922,32,33,YOLO26s,-1,medium,25,7,8
+923,33,32,YOLO26s,1,medium,23,10,9
+924,35,32,YOLO26s,3,medium,23,12,9
+925,29,31,YOLO26s,-2,medium,22,7,9
+926,30,24,YOLO26s,6,quiet,19,11,5
+927,24,26,YOLO26s,-2,medium,17,7,9
+928,26,26,YOLO26s,0,medium,19,7,7
+929,28,26,YOLO26s,2,medium,20,8,6
+930,27,28,YOLO26s,-1,medium,19,8,9
+931,31,31,YOLO26s,0,medium,22,9,9
+932,25,30,YOLO26s,-5,medium,20,5,10
+933,33,33,YOLO26s,0,medium,26,7,7
+934,33,34,YOLO26s,-1,medium,26,7,8
+935,31,34,YOLO26s,-3,medium,25,6,9
+936,35,33,YOLO26s,2,medium,26,9,7
+937,33,32,YOLO26s,1,medium,23,10,9
+938,31,30,YOLO26s,1,medium,22,9,8
+939,24,29,YOLO26s,-5,medium,20,4,9
+940,27,29,YOLO26s,-2,medium,23,4,6
+941,30,31,YOLO26s,-1,medium,24,6,7
+942,35,32,YOLO26s,3,medium,26,9,6
+943,31,31,YOLO26s,0,medium,23,8,8
+944,27,31,YOLO26s,-4,medium,20,7,11
+945,29,33,YOLO26s,-4,medium,26,3,7
+946,33,36,YOLO26s,-3,crowded,26,7,10
+947,35,36,YOLO26s,-1,crowded,26,9,10
+948,38,38,YOLO26s,0,crowded,27,11,11
+949,35,35,YOLO26s,0,medium,28,7,7
+950,34,37,YOLO26s,-3,crowded,27,7,10
+951,41,42,YOLO26s,-1,crowded,33,8,9
+952,44,44,YOLO26s,0,crowded,34,10,10
+953,45,44,YOLO26s,1,crowded,37,8,7
+954,43,47,YOLO26s,-4,crowded,33,10,14
+955,48,48,YOLO26s,0,crowded,35,13,13
+956,45,43,YOLO26s,2,crowded,34,11,9
+957,47,45,YOLO26s,2,crowded,34,13,11
+958,45,46,YOLO26s,-1,crowded,38,7,8
+959,38,43,YOLO26s,-5,crowded,32,6,11
+960,40,42,YOLO26s,-2,crowded,31,9,11
+961,39,44,YOLO26s,-5,crowded,32,7,12
+962,40,45,YOLO26s,-5,crowded,34,6,11
+963,42,50,YOLO26s,-8,crowded,39,3,11
+964,42,53,YOLO26s,-11,crowded,37,5,16
+965,43,49,YOLO26s,-6,crowded,35,8,14
+966,40,46,YOLO26s,-6,crowded,33,7,13
+967,42,45,YOLO26s,-3,crowded,33,9,12
+968,39,45,YOLO26s,-6,crowded,35,4,10
+969,43,47,YOLO26s,-4,crowded,36,7,11
+970,48,47,YOLO26s,1,crowded,41,7,6
+971,47,47,YOLO26s,0,crowded,38,9,9
+972,42,44,YOLO26s,-2,crowded,33,9,11
+973,38,38,YOLO26s,0,crowded,28,10,10
+974,39,38,YOLO26s,1,crowded,30,9,8
+975,35,37,YOLO26s,-2,crowded,28,7,9
+976,36,36,YOLO26s,0,crowded,29,7,7
+977,33,35,YOLO26s,-2,medium,27,6,8
+978,35,32,YOLO26s,3,medium,29,6,3
+979,32,27,YOLO26s,5,medium,24,8,3
+980,34,29,YOLO26s,5,medium,23,11,6
+981,32,29,YOLO26s,3,medium,25,7,4
+982,29,28,YOLO26s,1,medium,23,6,5
+983,27,29,YOLO26s,-2,medium,22,5,7
+984,32,28,YOLO26s,4,medium,23,9,5
+985,31,28,YOLO26s,3,medium,22,9,6
+986,24,29,YOLO26s,-5,medium,22,2,7
+987,34,31,YOLO26s,3,medium,25,9,6
+988,36,31,YOLO26s,5,medium,27,9,4
+989,38,34,YOLO26s,4,medium,29,9,5
+990,38,35,YOLO26s,3,medium,29,9,6
+991,32,35,YOLO26s,-3,medium,28,4,7
+992,39,35,YOLO26s,4,medium,29,10,6
+993,37,37,YOLO26s,0,crowded,27,10,10
+994,38,40,YOLO26s,-2,crowded,31,7,9
+995,39,40,YOLO26s,-1,crowded,35,4,5
+996,38,38,YOLO26s,0,crowded,30,8,8
+997,42,41,YOLO26s,1,crowded,33,9,8
+998,39,39,YOLO26s,0,crowded,32,7,7
+999,37,36,YOLO26s,1,crowded,29,8,7
+1000,37,37,YOLO26s,0,crowded,29,8,8
+1001,40,38,YOLO26s,2,crowded,35,5,3
+1002,40,32,YOLO26s,8,medium,30,10,2
+1003,35,33,YOLO26s,2,medium,26,9,7
+1004,34,35,YOLO26s,-1,medium,29,5,6
+1005,39,34,YOLO26s,5,medium,28,11,6
+1006,35,34,YOLO26s,1,medium,27,8,7
+1007,31,32,YOLO26s,-1,medium,25,6,7
+1008,32,29,YOLO26s,3,medium,24,8,5
+1009,29,27,YOLO26s,2,medium,21,8,6
+1010,26,26,YOLO26s,0,medium,20,6,6
+1011,27,28,YOLO26s,-1,medium,20,7,8
+1012,28,27,YOLO26s,1,medium,20,8,7
+1013,30,26,YOLO26s,4,medium,21,9,5
+1014,25,27,YOLO26s,-2,medium,19,6,8
+1015,26,28,YOLO26s,-2,medium,19,7,9
+1016,28,28,YOLO26s,0,medium,21,7,7
+1017,29,28,YOLO26s,1,medium,20,9,8
+1018,26,28,YOLO26s,-2,medium,20,6,8
+1019,26,29,YOLO26s,-3,medium,19,7,10
+1020,29,29,YOLO26s,0,medium,19,10,10
+1021,30,30,YOLO26s,0,medium,23,7,7
+1022,32,31,YOLO26s,1,medium,24,8,7
+1023,29,30,YOLO26s,-1,medium,24,5,6
+1024,32,31,YOLO26s,1,medium,26,6,5
+1025,34,33,YOLO26s,1,medium,28,6,5
+1026,32,32,YOLO26s,0,medium,26,6,6
+1027,35,36,YOLO26s,-1,crowded,29,6,7
+1028,37,36,YOLO26s,1,crowded,28,9,8
+1029,42,37,YOLO26s,5,crowded,33,9,4
+1030,32,38,YOLO26s,-6,crowded,26,6,12
+1031,39,34,YOLO26s,5,medium,28,11,6
+1032,36,34,YOLO26s,2,medium,28,8,6
+1033,36,37,YOLO26s,-1,crowded,30,6,7
+1034,35,37,YOLO26s,-2,crowded,30,5,7
+1035,39,35,YOLO26s,4,medium,31,8,4
+1036,37,36,YOLO26s,1,crowded,30,7,6
+1037,35,35,YOLO26s,0,medium,29,6,6
+1038,36,30,YOLO26s,6,medium,25,11,5
+1039,29,32,YOLO26s,-3,medium,24,5,8
+1040,38,32,YOLO26s,6,medium,29,9,3
+1041,29,34,YOLO26s,-5,medium,25,4,9
+1042,33,32,YOLO26s,1,medium,26,7,6
+1043,36,31,YOLO26s,5,medium,24,12,7
+1044,33,32,YOLO26s,1,medium,25,8,7
+1045,24,27,YOLO26s,-3,medium,21,3,6
+1046,32,25,YOLO26s,7,medium,24,8,1
+1047,29,25,YOLO26s,4,medium,21,8,4
+1048,30,27,YOLO26s,3,medium,22,8,5
+1049,30,30,YOLO26s,0,medium,23,7,7
+1050,31,31,YOLO26s,0,medium,22,9,9
+1051,30,29,YOLO26s,1,medium,22,8,7
+1052,24,28,YOLO26s,-4,medium,19,5,9
+1053,35,29,YOLO26s,6,medium,25,10,4
+1054,33,31,YOLO26s,2,medium,22,11,9
+1055,29,31,YOLO26s,-2,medium,22,7,9
+1056,33,32,YOLO26s,1,medium,26,7,6
+1057,36,31,YOLO26s,5,medium,28,8,3
+1058,37,31,YOLO26s,6,medium,27,10,4
+1059,33,30,YOLO26s,3,medium,24,9,6
+1060,26,31,YOLO26s,-5,medium,21,5,10
+1061,24,30,YOLO26s,-6,medium,21,3,9
+1062,28,30,YOLO26s,-2,medium,21,7,9
+1063,27,24,YOLO26s,3,quiet,20,7,4
+1064,23,26,YOLO26s,-3,medium,18,5,8
+1065,28,24,YOLO26s,4,quiet,19,9,5
+1066,25,21,YOLO26s,4,quiet,19,6,2
+1067,23,24,YOLO26s,-1,quiet,19,4,5
+1068,27,26,YOLO26s,1,medium,20,7,6
+1069,31,30,YOLO26s,1,medium,24,7,6
+1070,33,33,YOLO26s,0,medium,27,6,6
+1071,30,37,YOLO26s,-7,crowded,25,5,12
+1072,32,33,YOLO26s,-1,medium,26,6,7
+1073,35,31,YOLO26s,4,medium,27,8,4
+1074,35,31,YOLO26s,4,medium,27,8,4
+1075,31,30,YOLO26s,1,medium,23,8,7
+1076,30,29,YOLO26s,1,medium,25,5,4
+1077,34,29,YOLO26s,5,medium,26,8,3
+1078,33,34,YOLO26s,-1,medium,27,6,7
+1079,34,37,YOLO26s,-3,crowded,29,5,8
+1080,35,33,YOLO26s,2,medium,25,10,8
+1081,30,33,YOLO26s,-3,medium,23,7,10
+1082,32,28,YOLO26s,4,medium,24,8,4
+1083,26,29,YOLO26s,-3,medium,24,2,5
+1084,29,25,YOLO26s,4,medium,22,7,3
+1085,27,27,YOLO26s,0,medium,22,5,5
+1086,23,24,YOLO26s,-1,quiet,18,5,6
+1087,28,21,YOLO26s,7,quiet,17,11,4
+1088,20,20,YOLO26s,0,quiet,16,4,4
+1089,25,22,YOLO26s,3,quiet,18,7,4
+1090,29,24,YOLO26s,5,quiet,18,11,6
+1091,24,25,YOLO26s,-1,medium,18,6,7
+1092,24,27,YOLO26s,-3,medium,19,5,8
+1093,28,24,YOLO26s,4,quiet,18,10,6
+1094,28,26,YOLO26s,2,medium,19,9,7
+1095,29,26,YOLO26s,3,medium,22,7,4
+1096,27,26,YOLO26s,1,medium,21,6,5
+1097,26,23,YOLO26s,3,quiet,17,9,6
+1098,29,26,YOLO26s,3,medium,21,8,5
+1099,26,27,YOLO26s,-1,medium,22,4,5
+1100,26,27,YOLO26s,-1,medium,21,5,6
+1101,27,26,YOLO26s,1,medium,21,6,5
+1102,32,25,YOLO26s,7,medium,21,11,4
+1103,35,26,YOLO26s,9,medium,22,13,4
+1104,33,27,YOLO26s,6,medium,21,12,6
+1105,31,28,YOLO26s,3,medium,24,7,4
+1106,28,29,YOLO26s,-1,medium,23,5,6
+1107,29,28,YOLO26s,1,medium,22,7,6
+1108,29,27,YOLO26s,2,medium,22,7,5
+1109,30,25,YOLO26s,5,medium,21,9,4
+1110,26,25,YOLO26s,1,medium,20,6,5
+1111,26,25,YOLO26s,1,medium,21,5,4
+1112,28,27,YOLO26s,1,medium,21,7,6
+1113,32,29,YOLO26s,3,medium,24,8,5
+1114,36,29,YOLO26s,7,medium,26,10,3
+1115,32,29,YOLO26s,3,medium,24,8,5
+1116,29,29,YOLO26s,0,medium,23,6,6
+1117,32,30,YOLO26s,2,medium,24,8,6
+1118,30,29,YOLO26s,1,medium,24,6,5
+1119,30,29,YOLO26s,1,medium,24,6,5
+1120,32,31,YOLO26s,1,medium,24,8,7
+1121,31,28,YOLO26s,3,medium,26,5,2
+1122,27,25,YOLO26s,2,medium,22,5,3
+1123,29,26,YOLO26s,3,medium,23,6,3
+1124,33,25,YOLO26s,8,medium,23,10,2
+1125,30,27,YOLO26s,3,medium,24,6,3
+1126,33,27,YOLO26s,6,medium,24,9,3
+1127,34,31,YOLO26s,3,medium,24,10,7
+1128,31,30,YOLO26s,1,medium,27,4,3
+1129,32,30,YOLO26s,2,medium,24,8,6
+1130,32,30,YOLO26s,2,medium,23,9,7
+1131,29,25,YOLO26s,4,medium,22,7,3
+1132,29,25,YOLO26s,4,medium,22,7,3
+1133,31,23,YOLO26s,8,quiet,20,11,3
+1134,29,21,YOLO26s,8,quiet,15,14,6
+1135,27,26,YOLO26s,1,medium,19,8,7
+1136,23,27,YOLO26s,-4,medium,20,3,7
+1137,32,29,YOLO26s,3,medium,23,9,6
+1138,30,28,YOLO26s,2,medium,22,8,6
+1139,34,29,YOLO26s,5,medium,22,12,7
+1140,28,29,YOLO26s,-1,medium,21,7,8
+1141,37,30,YOLO26s,7,medium,26,11,4
+1142,34,33,YOLO26s,1,medium,26,8,7
+1143,38,36,YOLO26s,2,crowded,31,7,5
+1144,42,36,YOLO26s,6,crowded,29,13,7
+1145,45,40,YOLO26s,5,crowded,35,10,5
+1146,40,39,YOLO26s,1,crowded,33,7,6
+1147,45,37,YOLO26s,8,crowded,31,14,6
+1148,44,42,YOLO26s,2,crowded,32,12,10
+1149,44,44,YOLO26s,0,crowded,36,8,8
+1150,44,45,YOLO26s,-1,crowded,41,3,4
+1151,42,43,YOLO26s,-1,crowded,35,7,8
+1152,41,41,YOLO26s,0,crowded,35,6,6
+1153,45,40,YOLO26s,5,crowded,36,9,4
+1154,40,42,YOLO26s,-2,crowded,34,6,8
+1155,46,43,YOLO26s,3,crowded,35,11,8
+1156,44,45,YOLO26s,-1,crowded,35,9,10
+1157,38,39,YOLO26s,-1,crowded,31,7,8
+1158,45,42,YOLO26s,3,crowded,33,12,9
+1159,44,40,YOLO26s,4,crowded,34,10,6
+1160,35,33,YOLO26s,2,medium,26,9,7
+1161,39,36,YOLO26s,3,crowded,29,10,7
+1162,37,38,YOLO26s,-1,crowded,28,9,10
+1163,37,37,YOLO26s,0,crowded,30,7,7
+1164,39,35,YOLO26s,4,medium,27,12,8
+1165,33,34,YOLO26s,-1,medium,23,10,11
+1166,33,38,YOLO26s,-5,crowded,25,8,13
+1167,34,36,YOLO26s,-2,crowded,28,6,8
+1168,35,40,YOLO26s,-5,crowded,28,7,12
+1169,40,41,YOLO26s,-1,crowded,33,7,8
+1170,41,39,YOLO26s,2,crowded,32,9,7
+1171,40,41,YOLO26s,-1,crowded,32,8,9
+1172,40,40,YOLO26s,0,crowded,32,8,8
+1173,38,40,YOLO26s,-2,crowded,32,6,8
+1174,36,37,YOLO26s,-1,crowded,33,3,4
+1175,37,33,YOLO26s,4,medium,31,6,2
+1176,33,29,YOLO26s,4,medium,24,9,5
+1177,32,28,YOLO26s,4,medium,25,7,3
+1178,30,27,YOLO26s,3,medium,22,8,5
+1179,31,29,YOLO26s,2,medium,24,7,5
+1180,31,31,YOLO26s,0,medium,26,5,5
+1181,28,27,YOLO26s,1,medium,22,6,5
+1182,22,23,YOLO26s,-1,quiet,18,4,5
+1183,23,23,YOLO26s,0,quiet,17,6,6
+1184,26,24,YOLO26s,2,quiet,20,6,4
+1185,30,27,YOLO26s,3,medium,22,8,5
+1186,32,26,YOLO26s,6,medium,24,8,2
+1187,31,27,YOLO26s,4,medium,25,6,2
+1188,35,26,YOLO26s,9,medium,24,11,2
+1189,30,27,YOLO26s,3,medium,25,5,2
+1190,31,28,YOLO26s,3,medium,24,7,4
+1191,34,29,YOLO26s,5,medium,26,8,3
+1192,28,30,YOLO26s,-2,medium,25,3,5
+1193,37,31,YOLO26s,6,medium,26,11,5
+1194,36,31,YOLO26s,5,medium,25,11,6
+1195,26,30,YOLO26s,-4,medium,22,4,8
+1196,26,28,YOLO26s,-2,medium,23,3,5
+1197,29,28,YOLO26s,1,medium,23,6,5
+1198,27,28,YOLO26s,-1,medium,23,4,5
+1199,28,28,YOLO26s,0,medium,22,6,6
+1200,24,27,YOLO26s,-3,medium,22,2,5
+1201,26,29,YOLO26s,-3,medium,22,4,7
+1202,32,26,YOLO26s,6,medium,23,9,3
+1203,31,30,YOLO26s,1,medium,27,4,3
+1204,30,29,YOLO26s,1,medium,23,7,6
+1205,29,27,YOLO26s,2,medium,24,5,3
+1206,30,29,YOLO26s,1,medium,24,6,5
+1207,31,28,YOLO26s,3,medium,24,7,4
+1208,28,27,YOLO26s,1,medium,21,7,6
+1209,28,28,YOLO26s,0,medium,23,5,5
+1210,30,27,YOLO26s,3,medium,23,7,4
+1211,34,32,YOLO26s,2,medium,25,9,7
+1212,33,31,YOLO26s,2,medium,26,7,5
+1213,31,30,YOLO26s,1,medium,26,5,4
+1214,30,28,YOLO26s,2,medium,22,8,6
+1215,32,23,YOLO26s,9,quiet,20,12,3
+1216,24,23,YOLO26s,1,quiet,16,8,7
+1217,26,23,YOLO26s,3,quiet,20,6,3
+1218,28,23,YOLO26s,5,quiet,19,9,4
+1219,28,22,YOLO26s,6,quiet,18,10,4
+1220,32,29,YOLO26s,3,medium,24,8,5
+1221,31,32,YOLO26s,-1,medium,22,9,10
+1222,40,29,YOLO26s,11,medium,25,15,4
+1223,40,34,YOLO26s,6,medium,31,9,3
+1224,35,34,YOLO26s,1,medium,29,6,5
+1225,36,33,YOLO26s,3,medium,28,8,5
+1226,36,34,YOLO26s,2,medium,27,9,7
+1227,40,36,YOLO26s,4,crowded,31,9,5
+1228,44,38,YOLO26s,6,crowded,33,11,5
+1229,43,39,YOLO26s,4,crowded,29,14,10
+1230,39,37,YOLO26s,2,crowded,28,11,9
+1231,44,36,YOLO26s,8,crowded,29,15,7
+1232,40,36,YOLO26s,4,crowded,32,8,4
+1233,41,37,YOLO26s,4,crowded,32,9,5
+1234,40,36,YOLO26s,4,crowded,30,10,6
+1235,40,32,YOLO26s,8,medium,26,14,6
+1236,35,35,YOLO26s,0,medium,27,8,8
+1237,33,33,YOLO26s,0,medium,27,6,6
+1238,31,35,YOLO26s,-4,medium,23,8,12
+1239,36,35,YOLO26s,1,medium,27,9,8
+1240,31,30,YOLO26s,1,medium,22,9,8
+1241,31,29,YOLO26s,2,medium,22,9,7
+1242,31,30,YOLO26s,1,medium,23,8,7
+1243,28,27,YOLO26s,1,medium,22,6,5
+1244,31,28,YOLO26s,3,medium,22,9,6
+1245,28,28,YOLO26s,0,medium,21,7,7
+1246,22,27,YOLO26s,-5,medium,16,6,11
+1247,29,25,YOLO26s,4,medium,19,10,6
+1248,27,24,YOLO26s,3,quiet,18,9,6
+1249,23,24,YOLO26s,-1,quiet,18,5,6
+1250,26,23,YOLO26s,3,quiet,20,6,3
+1251,26,23,YOLO26s,3,quiet,20,6,3
+1252,28,25,YOLO26s,3,medium,23,5,2
+1253,29,26,YOLO26s,3,medium,23,6,3
+1254,29,24,YOLO26s,5,quiet,21,8,3
+1255,29,25,YOLO26s,4,medium,21,8,4
+1256,31,23,YOLO26s,8,quiet,21,10,2
+1257,23,24,YOLO26s,-1,quiet,20,3,4
+1258,30,25,YOLO26s,5,medium,22,8,3
+1259,30,29,YOLO26s,1,medium,23,7,6
+1260,31,29,YOLO26s,2,medium,25,6,4
+1261,29,28,YOLO26s,1,medium,21,8,7
+1262,30,30,YOLO26s,0,medium,22,8,8
+1263,23,27,YOLO26s,-4,medium,20,3,7
+1264,30,29,YOLO26s,1,medium,23,7,6
+1265,36,33,YOLO26s,3,medium,28,8,5
+1266,35,29,YOLO26s,6,medium,25,10,4
+1267,41,35,YOLO26s,6,medium,30,11,5
+1268,34,37,YOLO26s,-3,crowded,27,7,10
+1269,37,37,YOLO26s,0,crowded,31,6,6
+1270,36,34,YOLO26s,2,medium,26,10,8
+1271,35,35,YOLO26s,0,medium,28,7,7
+1272,33,33,YOLO26s,0,medium,28,5,5
+1273,34,35,YOLO26s,-1,medium,26,8,9
+1274,36,34,YOLO26s,2,medium,26,10,8
+1275,40,36,YOLO26s,4,crowded,30,10,6
+1276,39,37,YOLO26s,2,crowded,30,9,7
+1277,34,36,YOLO26s,-2,crowded,27,7,9
+1278,34,32,YOLO26s,2,medium,25,9,7
+1279,36,35,YOLO26s,1,medium,29,7,6
+1280,36,35,YOLO26s,1,medium,30,6,5
+1281,39,34,YOLO26s,5,medium,30,9,4
+1282,36,34,YOLO26s,2,medium,28,8,6
+1283,38,35,YOLO26s,3,medium,30,8,5
+1284,44,36,YOLO26s,8,crowded,32,12,4
+1285,36,38,YOLO26s,-2,crowded,31,5,7
+1286,42,33,YOLO26s,9,medium,30,12,3
+1287,35,31,YOLO26s,4,medium,26,9,5
+1288,33,29,YOLO26s,4,medium,24,9,5
+1289,33,31,YOLO26s,2,medium,28,5,3
+1290,34,30,YOLO26s,4,medium,27,7,3
+1291,35,31,YOLO26s,4,medium,26,9,5
+1292,29,29,YOLO26s,0,medium,23,6,6
+1293,31,28,YOLO26s,3,medium,23,8,5
+1294,34,30,YOLO26s,4,medium,26,8,4
+1295,29,30,YOLO26s,-1,medium,24,5,6
+1296,31,33,YOLO26s,-2,medium,26,5,7
+1297,29,31,YOLO26s,-2,medium,25,4,6
+1298,34,35,YOLO26s,-1,medium,27,7,8
+1299,33,34,YOLO26s,-1,medium,25,8,9
+1300,31,30,YOLO26s,1,medium,26,5,4
+1301,29,30,YOLO26s,-1,medium,24,5,6
+1302,28,30,YOLO26s,-2,medium,21,7,9
+1303,27,27,YOLO26s,0,medium,22,5,5
+1304,27,27,YOLO26s,0,medium,22,5,5
+1305,30,30,YOLO26s,0,medium,27,3,3
+1306,34,28,YOLO26s,6,medium,25,9,3
+1307,31,30,YOLO26s,1,medium,24,7,6
+1308,33,31,YOLO26s,2,medium,25,8,6
+1309,35,34,YOLO26s,1,medium,29,6,5
+1310,34,37,YOLO26s,-3,crowded,28,6,9
+1311,38,35,YOLO26s,3,medium,29,9,6
+1312,39,35,YOLO26s,4,medium,32,7,3
+1313,35,35,YOLO26s,0,medium,28,7,7
+1314,35,35,YOLO26s,0,medium,30,5,5
+1315,39,34,YOLO26s,5,medium,25,14,9
+1316,36,35,YOLO26s,1,medium,28,8,7
+1317,35,34,YOLO26s,1,medium,30,5,4
+1318,33,32,YOLO26s,1,medium,28,5,4
+1319,29,30,YOLO26s,-1,medium,24,5,6
+1320,34,32,YOLO26s,2,medium,28,6,4
+1321,35,32,YOLO26s,3,medium,26,9,6
+1322,33,32,YOLO26s,1,medium,25,8,7
+1323,37,30,YOLO26s,7,medium,26,11,4
+1324,41,35,YOLO26s,6,medium,28,13,7
+1325,38,34,YOLO26s,4,medium,27,11,7
+1326,37,35,YOLO26s,2,medium,28,9,7
+1327,33,34,YOLO26s,-1,medium,27,6,7
+1328,33,31,YOLO26s,2,medium,25,8,6
+1329,29,27,YOLO26s,2,medium,21,8,6
+1330,23,21,YOLO26s,2,quiet,16,7,5
+1331,28,22,YOLO26s,6,quiet,19,9,3
+1332,23,24,YOLO26s,-1,quiet,16,7,8
+1333,25,23,YOLO26s,2,quiet,19,6,4
+1334,20,18,YOLO26s,2,quiet,15,5,3
+1335,21,18,YOLO26s,3,quiet,16,5,2
+1336,20,20,YOLO26s,0,quiet,15,5,5
+1337,22,20,YOLO26s,2,quiet,15,7,5
+1338,21,19,YOLO26s,2,quiet,13,8,6
+1339,20,18,YOLO26s,2,quiet,13,7,5
+1340,21,19,YOLO26s,2,quiet,14,7,5
+1341,20,21,YOLO26s,-1,quiet,15,5,6
+1342,25,22,YOLO26s,3,quiet,17,8,5
+1343,24,19,YOLO26s,5,quiet,16,8,3
+1344,24,22,YOLO26s,2,quiet,18,6,4
+1345,23,23,YOLO26s,0,quiet,16,7,7
+1346,24,22,YOLO26s,2,quiet,16,8,6
+1347,24,24,YOLO26s,0,quiet,17,7,7
+1348,23,25,YOLO26s,-2,medium,16,7,9
+1349,30,24,YOLO26s,6,quiet,19,11,5
+1350,29,24,YOLO26s,5,quiet,19,10,5
+1351,33,25,YOLO26s,8,medium,20,13,5
+1352,30,26,YOLO26s,4,medium,20,10,6
+1353,27,28,YOLO26s,-1,medium,23,4,5
+1354,30,28,YOLO26s,2,medium,21,9,7
+1355,34,31,YOLO26s,3,medium,28,6,3
+1356,30,31,YOLO26s,-1,medium,24,6,7
+1357,30,28,YOLO26s,2,medium,23,7,5
+1358,33,29,YOLO26s,4,medium,22,11,7
+1359,32,29,YOLO26s,3,medium,22,10,7
+1360,30,26,YOLO26s,4,medium,19,11,7
+1361,29,28,YOLO26s,1,medium,20,9,8
+1362,23,28,YOLO26s,-5,medium,19,4,9
+1363,24,25,YOLO26s,-1,medium,18,6,7
+1364,29,25,YOLO26s,4,medium,18,11,7
+1365,29,26,YOLO26s,3,medium,18,11,8
+1366,27,24,YOLO26s,3,quiet,18,9,6
+1367,24,22,YOLO26s,2,quiet,16,8,6
+1368,25,22,YOLO26s,3,quiet,16,9,6
+1369,26,23,YOLO26s,3,quiet,19,7,4
+1370,25,23,YOLO26s,2,quiet,18,7,5
+1371,20,19,YOLO26s,1,quiet,14,6,5
+1372,18,19,YOLO26s,-1,quiet,13,5,6
+1373,15,17,YOLO26s,-2,quiet,11,4,6
+1374,17,18,YOLO26s,-1,quiet,12,5,6
+1375,20,20,YOLO26s,0,quiet,15,5,5
+1376,22,20,YOLO26s,2,quiet,14,8,6
+1377,22,20,YOLO26s,2,quiet,15,7,5
+1378,19,19,YOLO26s,0,quiet,13,6,6
+1379,20,19,YOLO26s,1,quiet,14,6,5
+1380,23,22,YOLO26s,1,quiet,15,8,7
+1381,23,22,YOLO26s,1,quiet,16,7,6
+1382,27,22,YOLO26s,5,quiet,17,10,5
+1383,26,21,YOLO26s,5,quiet,16,10,5
+1384,27,25,YOLO26s,2,medium,18,9,7
+1385,33,28,YOLO26s,5,medium,22,11,6
+1386,36,30,YOLO26s,6,medium,23,13,7
+1387,35,29,YOLO26s,6,medium,25,10,4
+1388,34,26,YOLO26s,8,medium,20,14,6
+1389,29,27,YOLO26s,2,medium,23,6,4
+1390,34,27,YOLO26s,7,medium,22,12,5
+1391,33,30,YOLO26s,3,medium,24,9,6
+1392,29,27,YOLO26s,2,medium,18,11,9
+1393,35,29,YOLO26s,6,medium,25,10,4
+1394,29,26,YOLO26s,3,medium,19,10,7
+1395,32,28,YOLO26s,4,medium,21,11,7
+1396,30,27,YOLO26s,3,medium,20,10,7
+1397,22,25,YOLO26s,-3,medium,15,7,10
+1398,24,23,YOLO26s,1,quiet,18,6,5
+1399,24,23,YOLO26s,1,quiet,17,7,6
+1400,31,26,YOLO26s,5,medium,18,13,8
+1401,30,27,YOLO26s,3,medium,20,10,7
+1402,27,25,YOLO26s,2,medium,19,8,6
+1403,31,29,YOLO26s,2,medium,21,10,8
+1404,30,30,YOLO26s,0,medium,23,7,7
+1405,34,35,YOLO26s,-1,medium,27,7,8
+1406,35,36,YOLO26s,-1,crowded,27,8,9
+1407,35,37,YOLO26s,-2,crowded,26,9,11
+1408,35,37,YOLO26s,-2,crowded,28,7,9
+1409,35,35,YOLO26s,0,medium,26,9,9
+1410,35,33,YOLO26s,2,medium,25,10,8
+1411,29,33,YOLO26s,-4,medium,22,7,11
+1412,30,34,YOLO26s,-4,medium,22,8,12
+1413,33,31,YOLO26s,2,medium,22,11,9
+1414,30,33,YOLO26s,-3,medium,24,6,9
+1415,31,34,YOLO26s,-3,medium,22,9,12
+1416,32,35,YOLO26s,-3,medium,25,7,10
+1417,34,33,YOLO26s,1,medium,26,8,7
+1418,38,38,YOLO26s,0,crowded,30,8,8
+1419,37,38,YOLO26s,-1,crowded,28,9,10
+1420,36,37,YOLO26s,-1,crowded,30,6,7
+1421,33,39,YOLO26s,-6,crowded,27,6,12
+1422,35,38,YOLO26s,-3,crowded,28,7,10
+1423,38,38,YOLO26s,0,crowded,27,11,11
+1424,40,38,YOLO26s,2,crowded,30,10,8
+1425,28,36,YOLO26s,-8,crowded,24,4,12
+1426,40,41,YOLO26s,-1,crowded,29,11,12
+1427,39,44,YOLO26s,-5,crowded,34,5,10
+1428,38,41,YOLO26s,-3,crowded,29,9,12
+1429,32,40,YOLO26s,-8,crowded,23,9,17
+1430,34,37,YOLO26s,-3,crowded,27,7,10
+1431,41,38,YOLO26s,3,crowded,30,11,8
+1432,38,36,YOLO26s,2,crowded,29,9,7
+1433,32,37,YOLO26s,-5,crowded,24,8,13
+1434,33,35,YOLO26s,-2,medium,24,9,11
+1435,28,31,YOLO26s,-3,medium,23,5,8
+1436,34,34,YOLO26s,0,medium,25,9,9
+1437,36,32,YOLO26s,4,medium,26,10,6
+1438,34,35,YOLO26s,-1,medium,25,9,10
+1439,33,34,YOLO26s,-1,medium,25,8,9
+1440,32,34,YOLO26s,-2,medium,29,3,5
+1441,31,37,YOLO26s,-6,crowded,25,6,12
+1442,36,35,YOLO26s,1,medium,26,10,9
+1443,33,30,YOLO26s,3,medium,25,8,5
+1444,28,30,YOLO26s,-2,medium,20,8,10
+1445,35,34,YOLO26s,1,medium,27,8,7
+1446,31,33,YOLO26s,-2,medium,25,6,8
+1447,35,37,YOLO26s,-2,crowded,26,9,11
+1448,34,39,YOLO26s,-5,crowded,29,5,10
+1449,31,36,YOLO26s,-5,crowded,24,7,12
+1450,41,40,YOLO26s,1,crowded,31,10,9
+1451,36,39,YOLO26s,-3,crowded,30,6,9
+1452,39,40,YOLO26s,-1,crowded,32,7,8
+1453,39,40,YOLO26s,-1,crowded,31,8,9
+1454,41,38,YOLO26s,3,crowded,31,10,7
+1455,41,40,YOLO26s,1,crowded,34,7,6
+1456,43,43,YOLO26s,0,crowded,35,8,8
+1457,41,45,YOLO26s,-4,crowded,33,8,12
+1458,37,48,YOLO26s,-11,crowded,33,4,15
+1459,40,42,YOLO26s,-2,crowded,31,9,11
+1460,37,43,YOLO26s,-6,crowded,30,7,13
+1461,33,36,YOLO26s,-3,crowded,27,6,9
+1462,36,36,YOLO26s,0,crowded,27,9,9
+1463,35,39,YOLO26s,-4,crowded,30,5,9
+1464,37,39,YOLO26s,-2,crowded,31,6,8
+1465,40,37,YOLO26s,3,crowded,29,11,8
+1466,33,33,YOLO26s,0,medium,25,8,8
+1467,33,31,YOLO26s,2,medium,25,8,6
+1468,30,33,YOLO26s,-3,medium,23,7,10
+1469,35,34,YOLO26s,1,medium,28,7,6
+1470,30,32,YOLO26s,-2,medium,27,3,5
+1471,34,32,YOLO26s,2,medium,26,8,6
+1472,27,29,YOLO26s,-2,medium,21,6,8
+1473,30,29,YOLO26s,1,medium,25,5,4
+1474,28,32,YOLO26s,-4,medium,23,5,9
+1475,32,31,YOLO26s,1,medium,25,7,6
+1476,31,29,YOLO26s,2,medium,24,7,5
+1477,31,29,YOLO26s,2,medium,25,6,4
+1478,28,26,YOLO26s,2,medium,20,8,6
+1479,26,28,YOLO26s,-2,medium,22,4,6
+1480,34,29,YOLO26s,5,medium,23,11,6
+1481,26,28,YOLO26s,-2,medium,21,5,7
+1482,28,27,YOLO26s,1,medium,21,7,6
+1483,35,31,YOLO26s,4,medium,25,10,6
+1484,30,30,YOLO26s,0,medium,23,7,7
+1485,32,34,YOLO26s,-2,medium,26,6,8
+1486,35,30,YOLO26s,5,medium,25,10,5
+1487,34,37,YOLO26s,-3,crowded,28,6,9
+1488,35,37,YOLO26s,-2,crowded,28,7,9
+1489,33,35,YOLO26s,-2,medium,27,6,8
+1490,34,34,YOLO26s,0,medium,25,9,9
+1491,35,31,YOLO26s,4,medium,25,10,6
+1492,33,32,YOLO26s,1,medium,24,9,8
+1493,30,35,YOLO26s,-5,medium,25,5,10
+1494,33,32,YOLO26s,1,medium,25,8,7
+1495,36,33,YOLO26s,3,medium,24,12,9
+1496,35,34,YOLO26s,1,medium,24,11,10
+1497,35,37,YOLO26s,-2,crowded,26,9,11
+1498,36,39,YOLO26s,-3,crowded,26,10,13
+1499,31,40,YOLO26s,-9,crowded,26,5,14
+1500,38,45,YOLO26s,-7,crowded,31,7,14
+1501,36,45,YOLO26s,-9,crowded,34,2,11
+1502,41,45,YOLO26s,-4,crowded,35,6,10
+1503,41,47,YOLO26s,-6,crowded,36,5,11
+1504,36,47,YOLO26s,-11,crowded,30,6,17
+1505,41,47,YOLO26s,-6,crowded,36,5,11
+1506,48,44,YOLO26s,4,crowded,35,13,9
+1507,43,41,YOLO26s,2,crowded,35,8,6
+1508,35,38,YOLO26s,-3,crowded,30,5,8
+1509,42,43,YOLO26s,-1,crowded,35,7,8
+1510,38,43,YOLO26s,-5,crowded,31,7,12
+1511,37,42,YOLO26s,-5,crowded,31,6,11
+1512,40,41,YOLO26s,-1,crowded,32,8,9
+1513,40,39,YOLO26s,1,crowded,32,8,7
+1514,36,39,YOLO26s,-3,crowded,30,6,9
+1515,36,37,YOLO26s,-1,crowded,28,8,9
+1516,32,37,YOLO26s,-5,crowded,26,6,11
+1517,35,34,YOLO26s,1,medium,28,7,6
+1518,29,34,YOLO26s,-5,medium,24,5,10
+1519,31,34,YOLO26s,-3,medium,25,6,9
+1520,35,33,YOLO26s,2,medium,22,13,11
+1521,36,33,YOLO26s,3,medium,24,12,9
+1522,32,31,YOLO26s,1,medium,26,6,5
+1523,34,33,YOLO26s,1,medium,28,6,5
+1524,27,30,YOLO26s,-3,medium,22,5,8
+1525,27,29,YOLO26s,-2,medium,22,5,7
+1526,29,30,YOLO26s,-1,medium,22,7,8
+1527,30,27,YOLO26s,3,medium,21,9,6
+1528,28,27,YOLO26s,1,medium,21,7,6
+1529,29,28,YOLO26s,1,medium,21,8,7
+1530,30,28,YOLO26s,2,medium,22,8,6
+1531,29,31,YOLO26s,-2,medium,24,5,7
+1532,33,33,YOLO26s,0,medium,25,8,8
+1533,38,34,YOLO26s,4,medium,26,12,8
+1534,32,37,YOLO26s,-5,crowded,27,5,10
+1535,36,34,YOLO26s,2,medium,28,8,6
+1536,43,39,YOLO26s,4,crowded,32,11,7
+1537,34,34,YOLO26s,0,medium,26,8,8
+1538,40,39,YOLO26s,1,crowded,30,10,9
+1539,34,39,YOLO26s,-5,crowded,27,7,12
+1540,37,37,YOLO26s,0,crowded,26,11,11
+1541,33,33,YOLO26s,0,medium,25,8,8
+1542,35,35,YOLO26s,0,medium,27,8,8
+1543,37,41,YOLO26s,-4,crowded,33,4,8
+1544,38,37,YOLO26s,1,crowded,29,9,8
+1545,39,42,YOLO26s,-3,crowded,31,8,11
+1546,39,41,YOLO26s,-2,crowded,30,9,11
+1547,35,39,YOLO26s,-4,crowded,29,6,10
+1548,35,40,YOLO26s,-5,crowded,30,5,10
+1549,36,39,YOLO26s,-3,crowded,30,6,9
+1550,37,38,YOLO26s,-1,crowded,29,8,9
+1551,39,41,YOLO26s,-2,crowded,32,7,9
+1552,38,40,YOLO26s,-2,crowded,29,9,11
+1553,41,43,YOLO26s,-2,crowded,29,12,14
+1554,41,42,YOLO26s,-1,crowded,30,11,12
+1555,44,44,YOLO26s,0,crowded,34,10,10
+1556,40,45,YOLO26s,-5,crowded,33,7,12
+1557,39,45,YOLO26s,-6,crowded,32,7,13
+1558,41,47,YOLO26s,-6,crowded,34,7,13
+1559,41,45,YOLO26s,-4,crowded,34,7,11
+1560,42,46,YOLO26s,-4,crowded,33,9,13
+1561,43,46,YOLO26s,-3,crowded,35,8,11
+1562,32,44,YOLO26s,-12,crowded,29,3,15
+1563,36,38,YOLO26s,-2,crowded,30,6,8
+1564,34,34,YOLO26s,0,medium,27,7,7
+1565,32,33,YOLO26s,-1,medium,24,8,9
+1566,29,32,YOLO26s,-3,medium,23,6,9
+1567,29,33,YOLO26s,-4,medium,23,6,10
+1568,31,32,YOLO26s,-1,medium,24,7,8
+1569,22,28,YOLO26s,-6,medium,18,4,10
+1570,16,25,YOLO26s,-9,medium,12,4,13
+1571,13,23,YOLO26s,-10,quiet,12,1,11
+1572,16,22,YOLO26s,-6,quiet,14,2,8
+1573,18,22,YOLO26s,-4,quiet,14,4,8
+1574,26,23,YOLO26s,3,quiet,17,9,6
+1575,25,25,YOLO26s,0,medium,19,6,6
+1576,27,27,YOLO26s,0,medium,20,7,7
+1577,27,26,YOLO26s,1,medium,21,6,5
+1578,25,29,YOLO26s,-4,medium,21,4,8
+1579,26,28,YOLO26s,-2,medium,20,6,8
+1580,25,29,YOLO26s,-4,medium,21,4,8
+1581,23,30,YOLO26s,-7,medium,19,4,11
+1582,27,30,YOLO26s,-3,medium,22,5,8
+1583,29,30,YOLO26s,-1,medium,22,7,8
+1584,23,31,YOLO26s,-8,medium,20,3,11
+1585,23,29,YOLO26s,-6,medium,19,4,10
+1586,27,32,YOLO26s,-5,medium,21,6,11
+1587,26,31,YOLO26s,-5,medium,21,5,10
+1588,27,30,YOLO26s,-3,medium,21,6,9
+1589,30,32,YOLO26s,-2,medium,24,6,8
+1590,29,32,YOLO26s,-3,medium,24,5,8
+1591,32,34,YOLO26s,-2,medium,26,6,8
+1592,30,33,YOLO26s,-3,medium,23,7,10
+1593,26,33,YOLO26s,-7,medium,23,3,10
+1594,32,32,YOLO26s,0,medium,24,8,8
+1595,28,30,YOLO26s,-2,medium,21,7,9
+1596,22,28,YOLO26s,-6,medium,16,6,12
+1597,23,30,YOLO26s,-7,medium,20,3,10
+1598,31,36,YOLO26s,-5,crowded,25,6,11
+1599,32,35,YOLO26s,-3,medium,27,5,8
+1600,34,35,YOLO26s,-1,medium,25,9,10
+1601,36,30,YOLO26s,6,medium,22,14,8
+1602,31,29,YOLO26s,2,medium,21,10,8
+1603,29,29,YOLO26s,0,medium,23,6,6
+1604,31,33,YOLO26s,-2,medium,23,8,10
+1605,30,32,YOLO26s,-2,medium,23,7,9
+1606,30,34,YOLO26s,-4,medium,25,5,9
+1607,35,34,YOLO26s,1,medium,25,10,9
+1608,30,35,YOLO26s,-5,medium,26,4,9
+1609,27,31,YOLO26s,-4,medium,22,5,9
+1610,26,29,YOLO26s,-3,medium,21,5,8
+1611,24,28,YOLO26s,-4,medium,21,3,7
+1612,28,27,YOLO26s,1,medium,22,6,5
+1613,32,30,YOLO26s,2,medium,21,11,9
+1614,28,31,YOLO26s,-3,medium,21,7,10
+1615,37,29,YOLO26s,8,medium,23,14,6
+1616,36,32,YOLO26s,4,medium,25,11,7
+1617,41,36,YOLO26s,5,crowded,29,12,7
+1618,40,35,YOLO26s,5,medium,30,10,5
+1619,37,37,YOLO26s,0,crowded,27,10,10
+1620,32,30,YOLO26s,2,medium,24,8,6
+1621,32,32,YOLO26s,0,medium,22,10,10
+1622,31,33,YOLO26s,-2,medium,23,8,10
+1623,39,37,YOLO26s,2,crowded,29,10,8
+1624,38,37,YOLO26s,1,crowded,26,12,11
+1625,43,33,YOLO26s,10,medium,25,18,8
+1626,38,40,YOLO26s,-2,crowded,27,11,13
+1627,46,42,YOLO26s,4,crowded,33,13,9
+1628,45,43,YOLO26s,2,crowded,35,10,8
+1629,37,41,YOLO26s,-4,crowded,31,6,10
+1630,49,41,YOLO26s,8,crowded,34,15,7
+1631,41,43,YOLO26s,-2,crowded,31,10,12
+1632,39,42,YOLO26s,-3,crowded,33,6,9
+1633,44,46,YOLO26s,-2,crowded,37,7,9
+1634,46,45,YOLO26s,1,crowded,36,10,9
+1635,48,44,YOLO26s,4,crowded,35,13,9
+1636,42,41,YOLO26s,1,crowded,36,6,5
+1637,39,45,YOLO26s,-6,crowded,35,4,10
+1638,40,41,YOLO26s,-1,crowded,32,8,9
+1639,42,45,YOLO26s,-3,crowded,37,5,8
+1640,43,43,YOLO26s,0,crowded,35,8,8
+1641,35,40,YOLO26s,-5,crowded,30,5,10
+1642,40,40,YOLO26s,0,crowded,30,10,10
+1643,38,44,YOLO26s,-6,crowded,33,5,11
+1644,43,45,YOLO26s,-2,crowded,36,7,9
+1645,41,44,YOLO26s,-3,crowded,36,5,8
+1646,48,44,YOLO26s,4,crowded,37,11,7
+1647,47,44,YOLO26s,3,crowded,39,8,5
+1648,49,44,YOLO26s,5,crowded,39,10,5
+1649,39,41,YOLO26s,-2,crowded,35,4,6
+1650,48,45,YOLO26s,3,crowded,38,10,7
+1651,52,48,YOLO26s,4,crowded,40,12,8
+1652,46,47,YOLO26s,-1,crowded,38,8,9
+1653,40,44,YOLO26s,-4,crowded,35,5,9
+1654,35,38,YOLO26s,-3,crowded,30,5,8
+1655,40,41,YOLO26s,-1,crowded,30,10,11
+1656,44,43,YOLO26s,1,crowded,35,9,8
+1657,41,39,YOLO26s,2,crowded,33,8,6
+1658,37,40,YOLO26s,-3,crowded,29,8,11
+1659,42,38,YOLO26s,4,crowded,31,11,7
+1660,45,34,YOLO26s,11,medium,32,13,2
+1661,35,37,YOLO26s,-2,crowded,28,7,9
+1662,36,35,YOLO26s,1,medium,29,7,6
+1663,32,33,YOLO26s,-1,medium,27,5,6
+1664,28,36,YOLO26s,-8,crowded,22,6,14
+1665,31,36,YOLO26s,-5,crowded,26,5,10
+1666,29,34,YOLO26s,-5,medium,25,4,9
+1667,29,32,YOLO26s,-3,medium,22,7,10
+1668,27,28,YOLO26s,-1,medium,19,8,9
+1669,23,27,YOLO26s,-4,medium,18,5,9
+1670,24,29,YOLO26s,-5,medium,17,7,12
+1671,29,32,YOLO26s,-3,medium,23,6,9
+1672,23,27,YOLO26s,-4,medium,18,5,9
+1673,26,30,YOLO26s,-4,medium,22,4,8
+1674,27,28,YOLO26s,-1,medium,21,6,7
+1675,31,31,YOLO26s,0,medium,22,9,9
+1676,30,28,YOLO26s,2,medium,23,7,5
+1677,29,28,YOLO26s,1,medium,20,9,8
+1678,25,27,YOLO26s,-2,medium,17,8,10
+1679,31,28,YOLO26s,3,medium,21,10,7
+1680,31,29,YOLO26s,2,medium,23,8,6
+1681,31,31,YOLO26s,0,medium,24,7,7
+1682,33,32,YOLO26s,1,medium,25,8,7
+1683,30,30,YOLO26s,0,medium,24,6,6
+1684,33,31,YOLO26s,2,medium,24,9,7
+1685,33,32,YOLO26s,1,medium,24,9,8
+1686,31,30,YOLO26s,1,medium,23,8,7
+1687,31,30,YOLO26s,1,medium,23,8,7
+1688,28,26,YOLO26s,2,medium,20,8,6
+1689,24,26,YOLO26s,-2,medium,19,5,7
+1690,24,23,YOLO26s,1,quiet,18,6,5
+1691,20,25,YOLO26s,-5,medium,16,4,9
+1692,25,27,YOLO26s,-2,medium,21,4,6
+1693,27,26,YOLO26s,1,medium,18,9,8
+1694,20,25,YOLO26s,-5,medium,15,5,10
+1695,22,24,YOLO26s,-2,quiet,16,6,8
+1696,20,22,YOLO26s,-2,quiet,15,5,7
+1697,22,20,YOLO26s,2,quiet,14,8,6
+1698,23,20,YOLO26s,3,quiet,15,8,5
+1699,20,20,YOLO26s,0,quiet,13,7,7
+1700,23,21,YOLO26s,2,quiet,17,6,4
+1701,18,21,YOLO26s,-3,quiet,14,4,7
+1702,19,21,YOLO26s,-2,quiet,14,5,7
+1703,19,21,YOLO26s,-2,quiet,11,8,10
+1704,20,22,YOLO26s,-2,quiet,16,4,6
+1705,30,26,YOLO26s,4,medium,19,11,7
+1706,29,27,YOLO26s,2,medium,21,8,6
+1707,30,30,YOLO26s,0,medium,23,7,7
+1708,32,30,YOLO26s,2,medium,24,8,6
+1709,37,34,YOLO26s,3,medium,25,12,9
+1710,30,29,YOLO26s,1,medium,23,7,6
+1711,28,30,YOLO26s,-2,medium,21,7,9
+1712,30,32,YOLO26s,-2,medium,22,8,10
+1713,30,29,YOLO26s,1,medium,22,8,7
+1714,32,31,YOLO26s,1,medium,24,8,7
+1715,37,36,YOLO26s,1,crowded,28,9,8
+1716,39,35,YOLO26s,4,medium,31,8,4
+1717,42,34,YOLO26s,8,medium,27,15,7
+1718,36,36,YOLO26s,0,crowded,26,10,10
+1719,35,37,YOLO26s,-2,crowded,24,11,13
+1720,40,33,YOLO26s,7,medium,23,17,10
+1721,41,38,YOLO26s,3,crowded,25,16,13
+1722,38,31,YOLO26s,7,medium,22,16,9
+1723,30,27,YOLO26s,3,medium,20,10,7
+1724,30,28,YOLO26s,2,medium,22,8,6
+1725,29,27,YOLO26s,2,medium,18,11,9
+1726,28,25,YOLO26s,3,medium,18,10,7
+1727,26,27,YOLO26s,-1,medium,18,8,9
+1728,31,27,YOLO26s,4,medium,18,13,9
+1729,41,32,YOLO26s,9,medium,27,14,5
+1730,37,32,YOLO26s,5,medium,24,13,8
+1731,38,31,YOLO26s,7,medium,28,10,3
+1732,34,26,YOLO26s,8,medium,21,13,5
+1733,32,26,YOLO26s,6,medium,20,12,6
+1734,28,25,YOLO26s,3,medium,19,9,6
+1735,25,25,YOLO26s,0,medium,16,9,9
+1736,25,28,YOLO26s,-3,medium,19,6,9
+1737,27,28,YOLO26s,-1,medium,17,10,11
+1738,31,27,YOLO26s,4,medium,22,9,5
+1739,32,30,YOLO26s,2,medium,24,8,6
+1740,40,33,YOLO26s,7,medium,27,13,6
+1741,44,34,YOLO26s,10,medium,27,17,7
+1742,32,31,YOLO26s,1,medium,23,9,8
+1743,36,30,YOLO26s,6,medium,23,13,7
+1744,35,36,YOLO26s,-1,crowded,27,8,9
+1745,35,34,YOLO26s,1,medium,27,8,7
+1746,31,33,YOLO26s,-2,medium,25,6,8
+1747,35,36,YOLO26s,-1,crowded,28,7,8
+1748,31,33,YOLO26s,-2,medium,24,7,9
+1749,31,33,YOLO26s,-2,medium,24,7,9
+1750,42,29,YOLO26s,13,medium,25,17,4
+1751,30,32,YOLO26s,-2,medium,23,7,9
+1752,38,31,YOLO26s,7,medium,25,13,6
+1753,30,30,YOLO26s,0,medium,24,6,6
+1754,38,30,YOLO26s,8,medium,25,13,5
+1755,36,29,YOLO26s,7,medium,27,9,2
+1756,35,33,YOLO26s,2,medium,27,8,6
+1757,42,39,YOLO26s,3,crowded,29,13,10
+1758,45,41,YOLO26s,4,crowded,33,12,8
+1759,42,41,YOLO26s,1,crowded,34,8,7
+1760,45,39,YOLO26s,6,crowded,30,15,9
+1761,43,37,YOLO26s,6,crowded,31,12,6
+1762,44,38,YOLO26s,6,crowded,31,13,7
+1763,42,34,YOLO26s,8,medium,30,12,4
+1764,34,33,YOLO26s,1,medium,25,9,8
+1765,31,32,YOLO26s,-1,medium,24,7,8
+1766,36,34,YOLO26s,2,medium,27,9,7
+1767,34,30,YOLO26s,4,medium,25,9,5
+1768,37,33,YOLO26s,4,medium,25,12,8
+1769,36,35,YOLO26s,1,medium,28,8,7
+1770,35,37,YOLO26s,-2,crowded,28,7,9
+1771,32,35,YOLO26s,-3,medium,25,7,10
+1772,38,35,YOLO26s,3,medium,30,8,5
+1773,39,36,YOLO26s,3,crowded,29,10,7
+1774,30,34,YOLO26s,-4,medium,25,5,9
+1775,39,33,YOLO26s,6,medium,27,12,6
+1776,32,32,YOLO26s,0,medium,28,4,4
+1777,39,32,YOLO26s,7,medium,27,12,5
+1778,38,32,YOLO26s,6,medium,24,14,8
+1779,39,32,YOLO26s,7,medium,25,14,7
+1780,39,32,YOLO26s,7,medium,28,11,4
+1781,34,35,YOLO26s,-1,medium,26,8,9
+1782,39,35,YOLO26s,4,medium,26,13,9
+1783,34,32,YOLO26s,2,medium,21,13,11
+1784,32,34,YOLO26s,-2,medium,26,6,8
+1785,40,36,YOLO26s,4,crowded,28,12,8
+1786,40,35,YOLO26s,5,medium,28,12,7
+1787,38,31,YOLO26s,7,medium,28,10,3
+1788,35,32,YOLO26s,3,medium,23,12,9
+1789,35,32,YOLO26s,3,medium,25,10,7
+1790,37,31,YOLO26s,6,medium,26,11,5
+1791,37,30,YOLO26s,7,medium,26,11,4
+1792,32,32,YOLO26s,0,medium,27,5,5
+1793,41,34,YOLO26s,7,medium,30,11,4
+1794,41,37,YOLO26s,4,crowded,31,10,6
+1795,41,39,YOLO26s,2,crowded,33,8,6
+1796,39,40,YOLO26s,-1,crowded,31,8,9
+1797,41,37,YOLO26s,4,crowded,34,7,3
+1798,43,39,YOLO26s,4,crowded,34,9,5
+1799,40,43,YOLO26s,-3,crowded,34,6,9
+1800,43,38,YOLO26s,5,crowded,32,11,6
+1801,41,37,YOLO26s,4,crowded,33,8,4
+1802,44,38,YOLO26s,6,crowded,34,10,4
+1803,43,37,YOLO26s,6,crowded,34,9,3
+1804,44,34,YOLO26s,10,medium,30,14,4
+1805,42,37,YOLO26s,5,crowded,33,9,4
+1806,41,36,YOLO26s,5,crowded,31,10,5
+1807,45,41,YOLO26s,4,crowded,36,9,5
+1808,44,44,YOLO26s,0,crowded,34,10,10
+1809,40,45,YOLO26s,-5,crowded,33,7,12
+1810,46,44,YOLO26s,2,crowded,37,9,7
+1811,44,41,YOLO26s,3,crowded,35,9,6
+1812,48,43,YOLO26s,5,crowded,38,10,5
+1813,46,44,YOLO26s,2,crowded,38,8,6
+1814,41,38,YOLO26s,3,crowded,33,8,5
+1815,37,37,YOLO26s,0,crowded,31,6,6
+1816,37,33,YOLO26s,4,medium,26,11,7
+1817,36,32,YOLO26s,4,medium,27,9,5
+1818,33,31,YOLO26s,2,medium,27,6,4
+1819,32,31,YOLO26s,1,medium,27,5,4
+1820,35,28,YOLO26s,7,medium,25,10,3
+1821,33,30,YOLO26s,3,medium,24,9,6
+1822,37,34,YOLO26s,3,medium,30,7,4
+1823,39,36,YOLO26s,3,crowded,31,8,5
+1824,36,33,YOLO26s,3,medium,29,7,4
+1825,34,32,YOLO26s,2,medium,26,8,6
+1826,37,32,YOLO26s,5,medium,26,11,6
+1827,31,31,YOLO26s,0,medium,22,9,9
+1828,26,27,YOLO26s,-1,medium,19,7,8
+1829,26,29,YOLO26s,-3,medium,21,5,8
+1830,36,29,YOLO26s,7,medium,24,12,5
+1831,36,30,YOLO26s,6,medium,25,11,5
+1832,40,35,YOLO26s,5,medium,27,13,8
+1833,43,40,YOLO26s,3,crowded,33,10,7
+1834,42,41,YOLO26s,1,crowded,33,9,8
+1835,46,44,YOLO26s,2,crowded,35,11,9
+1836,44,42,YOLO26s,2,crowded,33,11,9
+1837,47,36,YOLO26s,11,crowded,30,17,6
+1838,39,36,YOLO26s,3,crowded,29,10,7
+1839,33,37,YOLO26s,-4,crowded,27,6,10
+1840,36,35,YOLO26s,1,medium,30,6,5
+1841,36,37,YOLO26s,-1,crowded,29,7,8
+1842,41,41,YOLO26s,0,crowded,35,6,6
+1843,44,40,YOLO26s,4,crowded,33,11,7
+1844,45,40,YOLO26s,5,crowded,34,11,6
+1845,48,42,YOLO26s,6,crowded,38,10,4
+1846,45,40,YOLO26s,5,crowded,36,9,4
+1847,42,41,YOLO26s,1,crowded,34,8,7
+1848,49,45,YOLO26s,4,crowded,38,11,7
+1849,40,42,YOLO26s,-2,crowded,32,8,10
+1850,41,39,YOLO26s,2,crowded,31,10,8
+1851,38,36,YOLO26s,2,crowded,31,7,5
+1852,42,33,YOLO26s,9,medium,29,13,4
+1853,43,35,YOLO26s,8,medium,28,15,7
+1854,38,35,YOLO26s,3,medium,30,8,5
+1855,38,39,YOLO26s,-1,crowded,30,8,9
+1856,39,36,YOLO26s,3,crowded,32,7,4
+1857,36,33,YOLO26s,3,medium,28,8,5
+1858,37,35,YOLO26s,2,medium,29,8,6
+1859,36,33,YOLO26s,3,medium,29,7,4
+1860,38,33,YOLO26s,5,medium,28,10,5
+1861,39,36,YOLO26s,3,crowded,28,11,8
+1862,33,37,YOLO26s,-4,crowded,25,8,12
+1863,41,35,YOLO26s,6,medium,26,15,9
+1864,39,31,YOLO26s,8,medium,26,13,5
+1865,31,30,YOLO26s,1,medium,25,6,5
+1866,39,30,YOLO26s,9,medium,26,13,4
+1867,34,26,YOLO26s,8,medium,21,13,5
+1868,35,26,YOLO26s,9,medium,21,14,5
+1869,33,26,YOLO26s,7,medium,24,9,2
+1870,30,28,YOLO26s,2,medium,23,7,5
+1871,35,30,YOLO26s,5,medium,26,9,4
+1872,35,32,YOLO26s,3,medium,27,8,5
+1873,31,29,YOLO26s,2,medium,21,10,8
+1874,30,27,YOLO26s,3,medium,22,8,5
+1875,31,27,YOLO26s,4,medium,23,8,4
+1876,33,27,YOLO26s,6,medium,23,10,4
+1877,34,27,YOLO26s,7,medium,23,11,4
+1878,28,26,YOLO26s,2,medium,20,8,6
+1879,29,30,YOLO26s,-1,medium,20,9,10
+1880,34,31,YOLO26s,3,medium,26,8,5
+1881,36,30,YOLO26s,6,medium,25,11,5
+1882,39,30,YOLO26s,9,medium,27,12,3
+1883,39,33,YOLO26s,6,medium,31,8,2
+1884,36,35,YOLO26s,1,medium,28,8,7
+1885,37,32,YOLO26s,5,medium,27,10,5
+1886,37,33,YOLO26s,4,medium,27,10,6
+1887,33,29,YOLO26s,4,medium,23,10,6
+1888,31,26,YOLO26s,5,medium,24,7,2
+1889,32,30,YOLO26s,2,medium,25,7,5
+1890,34,28,YOLO26s,6,medium,26,8,2
+1891,37,29,YOLO26s,8,medium,27,10,2
+1892,30,28,YOLO26s,2,medium,24,6,4
+1893,33,27,YOLO26s,6,medium,25,8,2
+1894,30,26,YOLO26s,4,medium,23,7,3
+1895,34,29,YOLO26s,5,medium,25,9,4
+1896,31,30,YOLO26s,1,medium,25,6,5
+1897,37,30,YOLO26s,7,medium,25,12,5
+1898,30,27,YOLO26s,3,medium,22,8,5
+1899,38,30,YOLO26s,8,medium,24,14,6
+1900,40,32,YOLO26s,8,medium,28,12,4
+1901,42,33,YOLO26s,9,medium,29,13,4
+1902,43,34,YOLO26s,9,medium,29,14,5
+1903,44,31,YOLO26s,13,medium,30,14,1
+1904,35,30,YOLO26s,5,medium,25,10,5
+1905,33,28,YOLO26s,5,medium,22,11,6
+1906,30,31,YOLO26s,-1,medium,21,9,10
+1907,36,33,YOLO26s,3,medium,26,10,7
+1908,30,33,YOLO26s,-3,medium,24,6,9
+1909,30,29,YOLO26s,1,medium,22,8,7
+1910,37,30,YOLO26s,7,medium,27,10,3
+1911,35,29,YOLO26s,6,medium,26,9,3
+1912,35,29,YOLO26s,6,medium,25,10,4
+1913,34,35,YOLO26s,-1,medium,27,7,8
+1914,40,34,YOLO26s,6,medium,30,10,4
+1915,38,33,YOLO26s,5,medium,29,9,4
+1916,33,31,YOLO26s,2,medium,26,7,5
+1917,39,32,YOLO26s,7,medium,26,13,6
+1918,41,36,YOLO26s,5,crowded,31,10,5
+1919,40,39,YOLO26s,1,crowded,34,6,5
+1920,39,36,YOLO26s,3,crowded,31,8,5
+1921,38,35,YOLO26s,3,medium,29,9,6
+1922,30,28,YOLO26s,2,medium,22,8,6
+1923,26,29,YOLO26s,-3,medium,22,4,7
+1924,25,26,YOLO26s,-1,medium,21,4,5
+1925,27,25,YOLO26s,2,medium,20,7,5
+1926,32,28,YOLO26s,4,medium,24,8,4
+1927,33,31,YOLO26s,2,medium,26,7,5
+1928,29,29,YOLO26s,0,medium,24,5,5
+1929,30,29,YOLO26s,1,medium,24,6,5
+1930,35,30,YOLO26s,5,medium,24,11,6
+1931,32,32,YOLO26s,0,medium,26,6,6
+1932,34,29,YOLO26s,5,medium,26,8,3
+1933,31,30,YOLO26s,1,medium,26,5,4
+1934,32,30,YOLO26s,2,medium,26,6,4
+1935,29,28,YOLO26s,1,medium,20,9,8
+1936,31,26,YOLO26s,5,medium,22,9,4
+1937,33,29,YOLO26s,4,medium,23,10,6
+1938,26,26,YOLO26s,0,medium,19,7,7
+1939,32,25,YOLO26s,7,medium,21,11,4
+1940,35,28,YOLO26s,7,medium,24,11,4
+1941,28,25,YOLO26s,3,medium,19,9,6
+1942,32,25,YOLO26s,7,medium,22,10,3
+1943,29,24,YOLO26s,5,quiet,18,11,6
+1944,29,24,YOLO26s,5,quiet,21,8,3
+1945,32,27,YOLO26s,5,medium,22,10,5
+1946,32,30,YOLO26s,2,medium,23,9,7
+1947,38,32,YOLO26s,6,medium,26,12,6
+1948,34,29,YOLO26s,5,medium,22,12,7
+1949,29,27,YOLO26s,2,medium,21,8,6
+1950,33,28,YOLO26s,5,medium,25,8,3
+1951,33,32,YOLO26s,1,medium,25,8,7
+1952,34,33,YOLO26s,1,medium,25,9,8
+1953,34,32,YOLO26s,2,medium,26,8,6
+1954,30,28,YOLO26s,2,medium,22,8,6
+1955,31,27,YOLO26s,4,medium,23,8,4
+1956,26,26,YOLO26s,0,medium,20,6,6
+1957,30,28,YOLO26s,2,medium,23,7,5
+1958,33,26,YOLO26s,7,medium,24,9,2
+1959,34,28,YOLO26s,6,medium,25,9,3
+1960,32,28,YOLO26s,4,medium,21,11,7
+1961,35,29,YOLO26s,6,medium,23,12,6
+1962,35,30,YOLO26s,5,medium,27,8,3
+1963,31,30,YOLO26s,1,medium,25,6,5
+1964,31,28,YOLO26s,3,medium,25,6,3
+1965,35,32,YOLO26s,3,medium,27,8,5
+1966,33,32,YOLO26s,1,medium,27,6,5
+1967,31,29,YOLO26s,2,medium,22,9,7
+1968,34,29,YOLO26s,5,medium,24,10,5
+1969,33,25,YOLO26s,8,medium,21,12,4
+1970,36,30,YOLO26s,6,medium,23,13,7
+1971,32,29,YOLO26s,3,medium,21,11,8
+1972,33,28,YOLO26s,5,medium,24,9,4
+1973,30,28,YOLO26s,2,medium,21,9,7
+1974,31,27,YOLO26s,4,medium,22,9,5
+1975,30,28,YOLO26s,2,medium,20,10,8
+1976,29,27,YOLO26s,2,medium,20,9,7
+1977,31,30,YOLO26s,1,medium,25,6,5
+1978,31,30,YOLO26s,1,medium,23,8,7
+1979,30,30,YOLO26s,0,medium,25,5,5
+1980,34,30,YOLO26s,4,medium,24,10,6
+1981,36,29,YOLO26s,7,medium,24,12,5
+1982,37,34,YOLO26s,3,medium,27,10,7
+1983,34,33,YOLO26s,1,medium,26,8,7
+1984,45,35,YOLO26s,10,medium,31,14,4
+1985,44,36,YOLO26s,8,crowded,31,13,5
+1986,31,31,YOLO26s,0,medium,25,6,6
+1987,31,26,YOLO26s,5,medium,22,9,4
+1988,30,26,YOLO26s,4,medium,21,9,5
+1989,28,26,YOLO26s,2,medium,19,9,7
+1990,28,28,YOLO26s,0,medium,20,8,8
+1991,29,28,YOLO26s,1,medium,19,10,9
+1992,27,28,YOLO26s,-1,medium,18,9,10
+1993,28,28,YOLO26s,0,medium,19,9,9
+1994,27,28,YOLO26s,-1,medium,20,7,8
+1995,29,29,YOLO26s,0,medium,20,9,9
+1996,25,27,YOLO26s,-2,medium,17,8,10
+1997,27,27,YOLO26s,0,medium,18,9,9
+1998,23,25,YOLO26s,-2,medium,18,5,7
+1999,26,26,YOLO26s,0,medium,17,9,9
+2000,31,26,YOLO26s,5,medium,19,12,7

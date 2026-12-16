@@ -1,0 +1,4 @@
+method,family,frames,MAE,MSE,RMSE,bias,mean_predicted,mean_true
+dual_vertical,Classical: background subtraction,400,5.73,56.305,7.503665770808292,-2.72,30.475,33.195
+ROI + equalization + dual_vertical,Classical: background subtraction,400,4.7525,37.0875,6.089950738717022,0.2875,33.4825,33.195
+YOLO26s,Deep learning (benchmark),400,2.2175,7.9675,2.8226760352544886,0.1875,33.3825,33.195
