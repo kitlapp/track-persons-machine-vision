@@ -132,9 +132,8 @@ Vision Conference (BMVC).
 ### 3.1. Traditional Machine Vision Approach 1
 
 ### 3.2. Traditional machine Vision Approach 2
-## P3 – Traditional methods (Katerina Psallida)
 
-Final P3 method: gray → ROI → histogram equalization (ROI pixels) → Gaussian 3×3 → P1's dual median
+Final Pipeline decided: gray → ROI → histogram equalization (ROI pixels) → Gaussian 3×3 → Approach 1 dual median
 background (`dual_vertical`) → threshold 20 → opening 3×1 → connected components → size filter → count.
 Development MAE 4.75 (frames 401–800); test MAE 5.60 (frames 801–2000).
 
@@ -143,13 +142,12 @@ Development MAE 4.75 (frames 401–800); test MAE 5.60 (frames 801–2000).
 |---|---|
 | `P3_Final_Pipeline.ipynb` | The final P3 pipeline with frozen parameters, run once on development and test frames; saves the box, count and summary CSVs to `outputs/p3_final_pipeline/` and shows the error by crowd level. |
 | `P3_video_showing-development-frames-from-pipeline.py` | Runs the final pipeline frame by frame and makes a demo video: the frame with ROI, boxes, count and FPS on the left, the foreground mask on the right. |
-| `__init__.py` | Marks the folder as a Python package (empty). |
 
 ### source-experiment/
 | File | Description |
 |---|---|
-| `P3_Edges_P1-pipeline.ipynb` | Experiments on P1's original pipeline (no ROI, no equalization): Sobel/Canny, cutting the mask along vertical Canny edges, and perspective-weighted blob sizes. |
-| `P3_Edges_New-pipeline.ipynb` | The road to the final pipeline: ROI + equalization (with histograms), threshold choice, P1's split and the edge cut on top, four versions side by side, and erosion/dilation. |
+| `P3_Edges_P1-pipeline.ipynb` | Experiments on Approach 1 original pipeline (no ROI, no equalization): Sobel/Canny, cutting the mask along vertical Canny edges, and perspective-weighted blob sizes. |
+| `P3_Edges_New-pipeline.ipynb` | The road to the final pipeline: ROI + equalization (with histograms), threshold choice, Approach 1 split and the edge cut on top, four versions side by side, and erosion/dilation. |
 | `P3_MOG2_FrameDifferencing.ipynb` | Other ways to make the foreground mask, counted the same way: MOG2 (with a grid search) and two-/three-frame differencing, compared with the final pipeline. |
 | `canny_trackbar.py` | Interactive window with sliders (frame, Canny T1/T2, vertical edges only, ROI + equalization) to see how the Canny thresholds change the edges. |
 | `tune_pipeline.py` | Interactive window with sliders to try threshold and size-filter values of the simplified pipeline on development frames. |
@@ -163,7 +161,7 @@ Development MAE 4.75 (frames 401–800); test MAE 5.60 (frames 801–2000).
 | `background_A.png`, `background_B.png` | The two median backgrounds (frames 1–197 and 201–397), reused by the video script. |
 
 All parameters were chosen on development frames 401–800 only; test frames 801–2000 were used once, at the end.
-P1's `dual_vertical` method is the base of the final pipeline; YOLO and the shared evaluation are by P2 and P4.
+Approach 1 `dual_vertical` method is the base of the final pipeline decided for Traditional Methods
 
 ### 3.3. YOLO
 
